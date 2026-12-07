@@ -161,7 +161,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-
 if(b.dataset.go)return go(b.dataset.go);
 const a=b.dataset.act,id=+b.dataset.id;
 if(a=='ver'){S.vsel=id;go('salud')}
-else if(a=='addpet'){const n=$('#pn').value.trim(),age=parseFloat($('#pa').value),kg=parseFloat($('#pk').value),er=$('#e1');
+else if(a==='addpet'){const n=$('#pn').value.trim(),age=Number.parseFloat($('#pa').value),kg=Number.parseFloat($('#pk').value),er=$('#e1');
 if(!n)return er.textContent='Escribe el nombre de la mascota.';
 if(!(age>=0&&age<=30))return er.textContent='La edad debe estar entre 0 y 30 años.';
 if(!(kg>0))return er.textContent='El peso debe ser mayor que 0.';
