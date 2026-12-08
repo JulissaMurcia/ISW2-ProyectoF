@@ -1,0 +1,2001 @@
+id_registro,id_mascota,especie,raza_tipo,edad_meses,peso_kg,tipo_servicio,dias_desde_ultimo,frecuencia_anual,costo_servicio_lps,recordatorio_enviado,atraso_servicio
+1,PET-0063,Perro,Pelo Largo,107,5,Vitaminas,129,3,400,0,1
+2,PET-0239,Gato,Mestizo,140,2.2,Baño,30,12,450,1,0
+3,PET-0540,Gato,Mestizo,18,2.1,Inyeccion/Vacuna,319,1,850,1,0
+4,PET-0198,Perro,Pelo Largo,155,16.2,Vitaminas,171,2,600,0,1
+5,PET-0030,Perro,Pelo Largo,24,14.2,Baño,36,10,350,1,0
+6,PET-0209,Perro,Mestizo,49,23.6,Inyeccion/Vacuna,223,2,850,0,0
+7,PET-0063,Perro,Pelo Corto,21,33.5,Vitaminas,142,3,280,0,1
+8,PET-0057,Gato,Pelo Corto,3,3.8,Baño,56,7,450,0,1
+9,PET-0433,Perro,Pelo Largo,89,16.2,Vitaminas,118,3,400,0,1
+10,PET-0308,Perro,Pelo Corto,32,8.1,Baño,47,8,350,0,1
+11,PET-0466,Perro,Pelo Largo,131,27.2,Inyeccion/Vacuna,509,1,850,0,1
+12,PET-0107,Gato,Pelo Corto,79,5.9,Inyeccion/Vacuna,322,1,300,0,0
+13,PET-0301,Gato,Pelo Largo,5,6.8,Inyeccion/Vacuna,387,1,850,1,1
+14,PET-0046,Perro,Pelo Largo,142,12.7,Vitaminas,164,2,600,0,1
+15,PET-0077,Perro,Pelo Corto,129,9.6,Baño,70,5,450,1,1
+16,PET-0169,Perro,Pelo Corto,135,35.7,Inyeccion/Vacuna,358,1,300,1,0
+17,PET-0129,Perro,Pelo Largo,32,3.2,Baño,68,5,450,0,1
+18,PET-0268,Perro,Mestizo,139,18,Vitaminas,129,3,280,0,1
+19,PET-0419,Perro,Pelo Largo,22,3.3,Vitaminas,149,2,280,0,1
+20,PET-0161,Perro,Pelo Corto,24,19.7,Baño,49,7,550,1,1
+21,PET-0058,Perro,Mestizo,132,20.3,Baño,42,9,350,0,1
+22,PET-0384,Perro,Pelo Corto,149,13.9,Inyeccion/Vacuna,512,1,300,0,1
+23,PET-0510,Perro,Mestizo,30,7.2,Inyeccion/Vacuna,348,1,300,1,0
+24,PET-0430,Perro,Pelo Largo,106,15.9,Baño,66,6,450,0,1
+25,PET-0340,Perro,Pelo Corto,53,26.4,Baño,68,5,550,0,1
+26,PET-0026,Gato,Mestizo,116,3.8,Baño,58,6,450,0,1
+27,PET-0372,Perro,Mestizo,102,21.3,Inyeccion/Vacuna,375,1,850,1,0
+28,PET-0036,Perro,Mestizo,85,23.4,Baño,41,9,450,1,0
+29,PET-0531,Perro,Pelo Largo,62,9.6,Vitaminas,66,6,400,0,0
+30,PET-0267,Perro,Pelo Corto,126,12.7,Baño,31,12,350,0,0
+31,PET-0432,Perro,Pelo Largo,72,8.2,Vitaminas,123,3,400,1,1
+32,PET-0019,Perro,Pelo Corto,71,11.3,Baño,16,16,350,1,0
+33,PET-0339,Perro,Pelo Corto,140,10.5,Inyeccion/Vacuna,362,1,500,1,0
+34,PET-0140,Gato,Mestizo,109,6.9,Baño,67,5,550,0,1
+35,PET-0067,Gato,Pelo Corto,22,5.3,Vitaminas,100,4,280,1,0
+36,PET-0530,Gato,Mestizo,132,7.2,Baño,53,7,350,0,1
+37,PET-0369,Perro,Pelo Largo,83,9.4,Vitaminas,121,3,400,0,1
+38,PET-0261,Perro,Pelo Largo,89,25.3,Inyeccion/Vacuna,361,1,500,1,0
+39,PET-0203,Perro,Pelo Largo,112,31.5,Baño,35,10,550,0,0
+40,PET-0410,Perro,Pelo Largo,11,22.4,Inyeccion/Vacuna,390,1,300,1,1
+41,PET-0080,Perro,Mestizo,13,11.6,Vitaminas,43,8,280,0,0
+42,PET-0113,Perro,Pelo Corto,8,11.8,Baño,52,7,550,1,1
+43,PET-0137,Perro,Pelo Corto,146,3.9,Baño,36,10,550,0,1
+44,PET-0189,Gato,Pelo Largo,115,6.3,Baño,52,7,550,1,1
+45,PET-0277,Perro,Mestizo,27,28.9,Vitaminas,116,3,600,0,1
+46,PET-0103,Perro,Mestizo,16,4.2,Inyeccion/Vacuna,370,1,850,0,1
+47,PET-0107,Perro,Pelo Largo,34,10.3,Baño,40,9,450,1,0
+48,PET-0173,Perro,Mestizo,63,27.6,Vitaminas,111,3,600,0,1
+49,PET-0331,Perro,Pelo Corto,48,30.3,Inyeccion/Vacuna,468,1,500,0,1
+50,PET-0191,Perro,Pelo Largo,96,18.7,Inyeccion/Vacuna,383,1,850,0,1
+51,PET-0225,Gato,Mestizo,36,2.6,Vitaminas,113,3,600,1,1
+52,PET-0323,Gato,Pelo Largo,77,3.1,Inyeccion/Vacuna,304,1,500,0,0
+53,PET-0508,Gato,Mestizo,124,7,Vitaminas,103,4,280,0,1
+54,PET-0548,Gato,Pelo Largo,84,2,Baño,59,6,450,0,1
+55,PET-0134,Perro,Mestizo,26,23.1,Inyeccion/Vacuna,405,1,300,1,1
+56,PET-0037,Gato,Pelo Corto,58,3.6,Baño,21,16,450,0,0
+57,PET-0093,Perro,Pelo Corto,33,20.3,Baño,23,16,450,0,0
+58,PET-0075,Perro,Pelo Corto,64,20.5,Baño,26,14,350,1,0
+59,PET-0183,Perro,Pelo Corto,13,14.2,Inyeccion/Vacuna,439,1,500,1,1
+60,PET-0459,Perro,Pelo Corto,64,20.5,Inyeccion/Vacuna,432,1,300,0,1
+61,PET-0409,Perro,Pelo Largo,78,3.4,Baño,10,16,550,1,0
+62,PET-0207,Perro,Pelo Corto,93,13.6,Baño,36,10,450,0,1
+63,PET-0245,Gato,Mestizo,2,3.3,Baño,40,9,450,0,1
+64,PET-0333,Perro,Pelo Corto,71,22.2,Vitaminas,76,5,400,0,0
+65,PET-0525,Perro,Pelo Largo,137,18.5,Baño,32,11,450,1,0
+66,PET-0294,Perro,Mestizo,134,12.6,Inyeccion/Vacuna,459,1,850,0,1
+67,PET-0273,Perro,Pelo Largo,87,13.1,Baño,44,8,550,0,1
+68,PET-0379,Gato,Mestizo,40,3.7,Baño,30,12,550,0,0
+69,PET-0026,Perro,Pelo Largo,24,32.2,Baño,35,10,450,1,0
+70,PET-0544,Gato,Mestizo,69,3.4,Baño,34,11,350,0,0
+71,PET-0091,Gato,Pelo Corto,5,5.1,Inyeccion/Vacuna,396,1,300,0,1
+72,PET-0476,Perro,Pelo Corto,127,16.5,Baño,16,16,550,0,0
+73,PET-0188,Perro,Pelo Largo,22,32.6,Baño,27,14,550,1,0
+74,PET-0195,Gato,Pelo Largo,106,3.3,Baño,53,7,350,1,1
+75,PET-0534,Perro,Mestizo,67,22.1,Baño,36,10,550,0,1
+76,PET-0085,Gato,Pelo Largo,8,4.4,Baño,25,15,350,1,0
+77,PET-0077,Gato,Pelo Corto,50,7.1,Baño,25,15,450,0,0
+78,PET-0330,Perro,Pelo Corto,17,21.4,Vitaminas,126,3,400,1,1
+79,PET-0383,Perro,Mestizo,146,31.2,Vitaminas,89,4,280,0,0
+80,PET-0433,Perro,Mestizo,85,30.2,Baño,45,8,450,0,1
+81,PET-0377,Gato,Pelo Largo,88,4.6,Baño,28,13,350,1,0
+82,PET-0341,Perro,Pelo Largo,99,27.9,Inyeccion/Vacuna,312,1,850,1,0
+83,PET-0177,Perro,Pelo Corto,76,30.9,Baño,41,9,450,0,1
+84,PET-0426,Perro,Mestizo,35,14.8,Baño,36,10,550,0,1
+85,PET-0424,Perro,Pelo Corto,27,8.6,Baño,48,8,550,0,1
+86,PET-0174,Perro,Pelo Corto,67,2.6,Baño,51,7,350,1,1
+87,PET-0406,Gato,Pelo Corto,126,7.5,Inyeccion/Vacuna,358,1,850,0,0
+88,PET-0082,Perro,Pelo Corto,64,15,Baño,43,8,450,0,1
+89,PET-0021,Gato,Mestizo,88,5.2,Vitaminas,93,4,600,0,0
+90,PET-0398,Perro,Pelo Corto,42,9.2,Baño,47,8,550,1,0
+91,PET-0330,Perro,Mestizo,99,33,Baño,41,9,350,0,1
+92,PET-0225,Perro,Mestizo,125,11.7,Inyeccion/Vacuna,342,1,500,0,0
+93,PET-0402,Gato,Pelo Corto,80,4.1,Baño,27,14,350,0,0
+94,PET-0438,Perro,Pelo Corto,11,19.6,Vitaminas,113,3,400,0,1
+95,PET-0272,Gato,Pelo Corto,16,4.1,Baño,55,7,350,0,1
+96,PET-0280,Perro,Mestizo,43,10.1,Vitaminas,132,3,400,1,1
+97,PET-0223,Perro,Pelo Corto,94,12.2,Baño,23,16,550,1,0
+98,PET-0509,Perro,Pelo Corto,18,8.5,Inyeccion/Vacuna,329,1,850,0,0
+99,PET-0342,Perro,Mestizo,10,28,Baño,27,14,450,1,0
+100,PET-0042,Perro,Pelo Corto,115,29.8,Inyeccion/Vacuna,344,1,300,0,0
+101,PET-0176,Perro,Mestizo,37,18.9,Baño,10,16,550,0,0
+102,PET-0245,Perro,Pelo Corto,37,27.9,Vitaminas,128,3,280,1,1
+103,PET-0253,Perro,Pelo Largo,49,28.6,Baño,31,12,450,0,0
+104,PET-0274,Perro,Pelo Corto,52,7.4,Inyeccion/Vacuna,407,1,500,0,1
+105,PET-0334,Gato,Pelo Corto,98,4.1,Baño,33,11,550,1,0
+106,PET-0011,Perro,Pelo Largo,120,31.6,Baño,37,10,550,0,1
+107,PET-0152,Perro,Mestizo,96,9.8,Baño,27,14,350,1,0
+108,PET-0189,Gato,Pelo Corto,71,2.5,Baño,37,10,350,1,0
+109,PET-0211,Perro,Pelo Largo,75,7,Baño,24,15,550,0,0
+110,PET-0097,Perro,Mestizo,81,7.4,Inyeccion/Vacuna,378,1,500,0,1
+111,PET-0339,Perro,Pelo Largo,69,29.1,Inyeccion/Vacuna,467,1,850,0,1
+112,PET-0047,Perro,Pelo Largo,151,19.2,Baño,45,8,450,0,1
+113,PET-0057,Gato,Pelo Corto,78,4.5,Inyeccion/Vacuna,397,1,300,0,1
+114,PET-0075,Gato,Pelo Corto,117,4.4,Vitaminas,65,6,400,1,0
+115,PET-0254,Perro,Pelo Corto,7,24,Baño,46,8,450,0,1
+116,PET-0170,Gato,Pelo Corto,155,5.4,Vitaminas,124,3,280,0,1
+117,PET-0146,Gato,Mestizo,76,5.5,Vitaminas,113,3,280,0,1
+118,PET-0033,Perro,Pelo Corto,89,13.6,Inyeccion/Vacuna,392,1,500,0,1
+119,PET-0515,Gato,Pelo Corto,4,3.5,Baño,35,10,550,1,0
+120,PET-0257,Perro,Mestizo,53,2.8,Vitaminas,124,3,400,0,1
+121,PET-0126,Gato,Pelo Corto,75,4.4,Baño,58,6,550,1,1
+122,PET-0113,Gato,Pelo Largo,126,3.6,Baño,42,9,350,0,1
+123,PET-0342,Perro,Mestizo,66,26.8,Baño,23,16,450,0,0
+124,PET-0048,Perro,Pelo Corto,53,11.9,Inyeccion/Vacuna,326,1,300,0,0
+125,PET-0364,Perro,Mestizo,77,26.9,Inyeccion/Vacuna,423,1,500,0,1
+126,PET-0398,Perro,Pelo Corto,143,30.6,Inyeccion/Vacuna,322,1,500,0,0
+127,PET-0195,Gato,Pelo Largo,90,2,Vitaminas,111,3,600,0,1
+128,PET-0321,Gato,Mestizo,73,3.2,Baño,32,11,550,1,0
+129,PET-0138,Perro,Mestizo,69,35.6,Baño,21,16,350,0,0
+130,PET-0355,Perro,Pelo Corto,139,14.8,Baño,50,7,450,1,1
+131,PET-0070,Perro,Pelo Largo,116,6.3,Baño,48,8,550,0,1
+132,PET-0483,Perro,Pelo Largo,58,20,Inyeccion/Vacuna,298,1,500,0,0
+133,PET-0059,Perro,Pelo Corto,67,29.8,Vitaminas,119,3,600,0,1
+134,PET-0389,Perro,Pelo Corto,91,10.4,Baño,43,8,350,0,1
+135,PET-0351,Gato,Pelo Largo,51,4.7,Baño,50,7,550,1,1
+136,PET-0339,Perro,Mestizo,15,11.1,Baño,40,9,350,0,1
+137,PET-0436,Perro,Pelo Largo,17,37.7,Baño,59,6,450,0,1
+138,PET-0450,Perro,Mestizo,43,9.5,Inyeccion/Vacuna,372,1,300,0,1
+139,PET-0377,Perro,Pelo Largo,111,22.9,Vitaminas,96,4,280,0,1
+140,PET-0391,Gato,Pelo Largo,23,5.8,Inyeccion/Vacuna,321,1,500,1,0
+141,PET-0481,Gato,Pelo Corto,69,2.4,Baño,23,16,550,0,0
+142,PET-0114,Perro,Pelo Corto,20,37,Baño,22,16,550,1,0
+143,PET-0172,Perro,Mestizo,67,36.1,Baño,41,9,450,0,1
+144,PET-0018,Perro,Pelo Largo,74,33.9,Inyeccion/Vacuna,363,1,500,1,0
+145,PET-0235,Perro,Pelo Corto,148,10.1,Inyeccion/Vacuna,399,1,500,1,1
+146,PET-0310,Perro,Mestizo,145,25,Baño,19,16,450,0,0
+147,PET-0281,Perro,Pelo Corto,55,29.5,Vitaminas,79,5,280,0,0
+148,PET-0196,Perro,Pelo Corto,154,37.5,Baño,24,15,450,1,0
+149,PET-0115,Perro,Pelo Corto,113,8.9,Vitaminas,170,2,400,0,1
+150,PET-0397,Perro,Mestizo,19,29.7,Inyeccion/Vacuna,370,1,500,1,0
+151,PET-0418,Gato,Pelo Corto,152,2.4,Vitaminas,103,4,600,0,1
+152,PET-0284,Perro,Pelo Largo,118,8.7,Vitaminas,102,4,400,0,1
+153,PET-0328,Perro,Mestizo,86,17.5,Baño,61,6,350,1,1
+154,PET-0341,Perro,Mestizo,140,30.7,Baño,13,16,350,0,0
+155,PET-0221,Gato,Pelo Corto,40,3.5,Baño,37,10,550,0,1
+156,PET-0009,Perro,Pelo Largo,106,21.6,Baño,13,16,450,0,0
+157,PET-0082,Perro,Pelo Largo,69,37.8,Vitaminas,33,11,400,0,0
+158,PET-0294,Gato,Mestizo,26,6.7,Vitaminas,82,4,280,1,0
+159,PET-0375,Perro,Pelo Corto,124,24.3,Baño,44,8,450,1,0
+160,PET-0534,Gato,Pelo Largo,122,3.5,Inyeccion/Vacuna,332,1,300,1,0
+161,PET-0415,Perro,Pelo Corto,62,16.4,Baño,43,8,350,0,1
+162,PET-0099,Perro,Pelo Corto,101,27.2,Baño,39,9,550,0,1
+163,PET-0382,Perro,Pelo Corto,52,35.8,Baño,35,10,550,1,0
+164,PET-0504,Perro,Mestizo,99,21.8,Baño,56,7,450,0,1
+165,PET-0447,Perro,Pelo Corto,138,29.8,Baño,29,13,450,0,0
+166,PET-0344,Gato,Pelo Corto,3,6.8,Baño,43,8,350,1,0
+167,PET-0425,Perro,Pelo Corto,6,10,Baño,10,16,550,0,0
+168,PET-0306,Perro,Pelo Largo,87,20.3,Inyeccion/Vacuna,385,1,300,0,1
+169,PET-0148,Perro,Pelo Corto,134,3.2,Baño,34,11,350,0,0
+170,PET-0454,Perro,Pelo Largo,69,11.5,Baño,20,16,350,0,0
+171,PET-0033,Perro,Pelo Corto,10,20.9,Baño,43,8,450,0,1
+172,PET-0501,Perro,Pelo Largo,94,3,Vitaminas,82,4,400,1,0
+173,PET-0319,Perro,Pelo Largo,151,11.9,Baño,63,6,350,0,1
+174,PET-0193,Perro,Mestizo,139,20.7,Inyeccion/Vacuna,233,2,300,0,0
+175,PET-0180,Perro,Pelo Largo,126,22.8,Vitaminas,112,3,600,1,1
+176,PET-0518,Perro,Mestizo,62,35.4,Vitaminas,106,3,400,0,1
+177,PET-0391,Perro,Pelo Largo,52,25.4,Vitaminas,96,4,400,0,1
+178,PET-0521,Perro,Pelo Corto,11,17.2,Baño,30,12,550,0,0
+179,PET-0357,Gato,Pelo Corto,135,4.1,Baño,39,9,350,1,0
+180,PET-0464,Perro,Pelo Corto,63,30.4,Baño,53,7,450,0,1
+181,PET-0099,Perro,Pelo Largo,114,9.6,Vitaminas,54,7,600,0,0
+182,PET-0148,Perro,Pelo Largo,134,7.1,Baño,25,15,450,0,0
+183,PET-0316,Gato,Pelo Largo,123,7.5,Baño,22,16,550,0,0
+184,PET-0182,Gato,Pelo Corto,124,7.5,Inyeccion/Vacuna,314,1,300,0,0
+185,PET-0547,Perro,Pelo Corto,64,30.5,Baño,43,8,450,1,0
+186,PET-0303,Perro,Mestizo,112,28.7,Inyeccion/Vacuna,415,1,500,0,1
+187,PET-0004,Gato,Pelo Corto,90,4.4,Inyeccion/Vacuna,443,1,300,1,1
+188,PET-0107,Perro,Mestizo,52,37.5,Baño,47,8,450,0,1
+189,PET-0075,Perro,Mestizo,133,21.4,Baño,48,8,550,0,1
+190,PET-0040,Perro,Pelo Corto,105,6.5,Baño,16,16,350,0,0
+191,PET-0119,Perro,Pelo Largo,124,31.9,Vitaminas,149,2,600,1,1
+192,PET-0073,Gato,Mestizo,49,2.9,Vitaminas,98,4,600,1,0
+193,PET-0204,Gato,Pelo Corto,33,4.4,Inyeccion/Vacuna,441,1,300,1,1
+194,PET-0096,Perro,Pelo Corto,121,36.5,Inyeccion/Vacuna,297,1,850,1,0
+195,PET-0279,Perro,Pelo Largo,100,27.2,Vitaminas,97,4,400,1,0
+196,PET-0143,Perro,Pelo Corto,75,23.7,Baño,52,7,550,0,1
+197,PET-0115,Gato,Pelo Corto,35,3.1,Baño,38,10,450,0,1
+198,PET-0476,Gato,Pelo Corto,71,6.1,Inyeccion/Vacuna,334,1,500,0,0
+199,PET-0133,Gato,Pelo Corto,111,3.6,Baño,57,6,350,0,1
+200,PET-0168,Gato,Pelo Largo,17,7.1,Baño,20,16,550,0,0
+201,PET-0245,Perro,Mestizo,60,29.2,Vitaminas,104,4,600,0,1
+202,PET-0277,Perro,Pelo Largo,20,26.6,Baño,47,8,450,0,1
+203,PET-0259,Perro,Pelo Corto,96,9.5,Inyeccion/Vacuna,505,1,300,0,1
+204,PET-0046,Gato,Mestizo,114,6.5,Vitaminas,91,4,600,0,0
+205,PET-0346,Perro,Mestizo,42,30.6,Baño,33,11,350,0,0
+206,PET-0237,Perro,Mestizo,82,19.4,Inyeccion/Vacuna,353,1,850,1,0
+207,PET-0053,Perro,Pelo Largo,104,21.6,Baño,41,9,450,0,1
+208,PET-0148,Perro,Mestizo,55,29.9,Baño,46,8,350,0,1
+209,PET-0533,Perro,Pelo Largo,96,26,Baño,54,7,450,1,1
+210,PET-0090,Perro,Mestizo,148,17,Baño,49,7,350,0,1
+211,PET-0233,Perro,Mestizo,63,34.3,Baño,30,12,450,0,0
+212,PET-0051,Perro,Mestizo,100,8.3,Baño,50,7,350,0,1
+213,PET-0394,Perro,Pelo Largo,94,37.8,Baño,39,9,450,0,1
+214,PET-0214,Perro,Mestizo,66,6.7,Baño,49,7,550,0,1
+215,PET-0451,Perro,Mestizo,69,3,Inyeccion/Vacuna,428,1,850,0,1
+216,PET-0339,Perro,Pelo Largo,29,34.1,Inyeccion/Vacuna,477,1,300,0,1
+217,PET-0351,Perro,Mestizo,19,11.2,Baño,32,11,350,1,0
+218,PET-0285,Gato,Pelo Corto,27,2.3,Baño,29,13,350,0,0
+219,PET-0245,Perro,Mestizo,105,31.3,Baño,44,8,350,0,1
+220,PET-0226,Gato,Pelo Corto,148,1.9,Baño,55,7,450,0,1
+221,PET-0441,Perro,Mestizo,56,37.7,Inyeccion/Vacuna,383,1,850,0,1
+222,PET-0474,Perro,Pelo Corto,120,12.9,Vitaminas,142,3,600,1,1
+223,PET-0444,Perro,Pelo Largo,125,27.7,Baño,48,8,450,0,1
+224,PET-0412,Perro,Pelo Largo,135,6.6,Baño,34,11,450,1,0
+225,PET-0246,Perro,Pelo Largo,130,16.9,Baño,46,8,350,0,1
+226,PET-0500,Perro,Pelo Corto,9,32.6,Vitaminas,91,4,400,1,0
+227,PET-0117,Gato,Pelo Corto,52,6.4,Baño,41,9,350,0,1
+228,PET-0364,Perro,Pelo Corto,86,23.5,Inyeccion/Vacuna,315,1,500,0,0
+229,PET-0204,Gato,Pelo Corto,26,7.3,Inyeccion/Vacuna,375,1,850,1,0
+230,PET-0351,Perro,Pelo Largo,84,25.4,Baño,52,7,450,1,1
+231,PET-0319,Gato,Pelo Largo,94,6.9,Vitaminas,128,3,280,0,1
+232,PET-0359,Perro,Pelo Largo,118,20.3,Inyeccion/Vacuna,417,1,300,1,1
+233,PET-0517,Perro,Mestizo,139,22.9,Vitaminas,113,3,600,0,1
+234,PET-0489,Perro,Mestizo,57,33.1,Baño,40,9,450,0,1
+235,PET-0107,Perro,Pelo Corto,13,19.6,Baño,18,16,550,0,0
+236,PET-0172,Gato,Pelo Corto,121,4.8,Inyeccion/Vacuna,367,1,850,1,0
+237,PET-0519,Perro,Mestizo,72,22.4,Vitaminas,110,3,600,1,1
+238,PET-0528,Perro,Pelo Largo,18,14.3,Vitaminas,71,5,280,0,0
+239,PET-0320,Perro,Pelo Largo,123,8,Inyeccion/Vacuna,274,1,500,0,0
+240,PET-0037,Perro,Pelo Largo,125,32.6,Inyeccion/Vacuna,447,1,500,0,1
+241,PET-0499,Gato,Pelo Largo,11,1.9,Inyeccion/Vacuna,383,1,500,0,1
+242,PET-0265,Gato,Pelo Corto,32,6.4,Baño,41,9,450,0,1
+243,PET-0402,Gato,Mestizo,61,7.1,Vitaminas,121,3,400,0,1
+244,PET-0218,Perro,Mestizo,71,27.1,Vitaminas,75,5,400,0,0
+245,PET-0330,Perro,Mestizo,18,2.7,Inyeccion/Vacuna,355,1,500,0,0
+246,PET-0186,Gato,Mestizo,51,2.3,Vitaminas,150,2,400,0,1
+247,PET-0381,Perro,Pelo Largo,38,9.5,Baño,30,12,450,1,0
+248,PET-0209,Gato,Pelo Corto,119,5.4,Inyeccion/Vacuna,364,1,850,0,0
+249,PET-0288,Gato,Pelo Largo,81,5.4,Vitaminas,84,4,400,0,0
+250,PET-0088,Gato,Mestizo,12,7.4,Baño,26,14,450,0,0
+251,PET-0136,Perro,Pelo Largo,135,20.8,Baño,54,7,450,0,1
+252,PET-0158,Perro,Mestizo,124,11.8,Baño,10,16,450,0,0
+253,PET-0155,Gato,Pelo Corto,36,5.4,Baño,31,12,450,1,0
+254,PET-0463,Perro,Mestizo,34,23.8,Baño,41,9,350,1,0
+255,PET-0220,Perro,Mestizo,19,5.7,Baño,63,6,550,1,1
+256,PET-0459,Perro,Pelo Corto,14,4.6,Vitaminas,70,5,280,0,0
+257,PET-0167,Gato,Mestizo,91,4.2,Vitaminas,65,6,280,0,0
+258,PET-0322,Perro,Pelo Corto,111,28.1,Vitaminas,79,5,280,0,0
+259,PET-0512,Perro,Pelo Largo,2,22.2,Inyeccion/Vacuna,422,1,850,1,1
+260,PET-0087,Perro,Pelo Corto,64,17.5,Baño,39,9,450,1,0
+261,PET-0545,Perro,Mestizo,35,22.6,Baño,16,16,450,0,0
+262,PET-0275,Gato,Mestizo,104,2.8,Inyeccion/Vacuna,385,1,500,0,1
+263,PET-0141,Perro,Mestizo,11,35.7,Baño,61,6,450,1,1
+264,PET-0353,Perro,Pelo Corto,129,4.4,Inyeccion/Vacuna,395,1,850,0,1
+265,PET-0005,Gato,Pelo Largo,8,2.4,Inyeccion/Vacuna,389,1,500,1,1
+266,PET-0382,Gato,Pelo Corto,57,3.2,Vitaminas,111,3,280,1,1
+267,PET-0334,Perro,Pelo Corto,81,31,Inyeccion/Vacuna,404,1,500,0,1
+268,PET-0475,Perro,Mestizo,13,9,Baño,18,16,450,1,0
+269,PET-0030,Perro,Pelo Largo,146,13,Baño,34,11,450,1,0
+270,PET-0347,Perro,Pelo Corto,49,28,Vitaminas,99,4,280,1,0
+271,PET-0493,Gato,Pelo Largo,27,2.1,Baño,30,12,350,0,0
+272,PET-0495,Gato,Mestizo,113,2.5,Inyeccion/Vacuna,421,1,850,0,1
+273,PET-0388,Gato,Pelo Corto,123,4.6,Baño,28,13,450,0,0
+274,PET-0253,Gato,Pelo Corto,13,3.7,Vitaminas,94,4,280,0,0
+275,PET-0030,Perro,Mestizo,150,6.1,Vitaminas,67,5,600,0,0
+276,PET-0342,Perro,Pelo Corto,43,20.3,Vitaminas,116,3,400,0,1
+277,PET-0287,Gato,Pelo Corto,62,6.9,Baño,52,7,550,1,1
+278,PET-0397,Perro,Pelo Corto,59,32,Baño,32,11,550,0,0
+279,PET-0509,Perro,Pelo Corto,35,4,Inyeccion/Vacuna,428,1,500,0,1
+280,PET-0244,Gato,Pelo Corto,8,2.2,Baño,35,10,550,0,0
+281,PET-0221,Gato,Pelo Corto,110,7.4,Inyeccion/Vacuna,228,2,500,1,0
+282,PET-0156,Perro,Pelo Corto,36,7.8,Vitaminas,103,4,400,0,1
+283,PET-0383,Perro,Pelo Corto,16,20.3,Inyeccion/Vacuna,369,1,300,0,1
+284,PET-0320,Perro,Pelo Largo,26,35.1,Vitaminas,108,3,280,1,1
+285,PET-0373,Perro,Pelo Largo,60,16.4,Baño,41,9,350,0,1
+286,PET-0531,Perro,Pelo Largo,80,32.5,Vitaminas,84,4,280,0,0
+287,PET-0215,Perro,Mestizo,87,2.5,Inyeccion/Vacuna,468,1,500,1,1
+288,PET-0367,Perro,Pelo Largo,135,8.5,Baño,37,10,550,1,0
+289,PET-0114,Perro,Pelo Corto,89,3.6,Inyeccion/Vacuna,368,1,850,0,1
+290,PET-0200,Perro,Pelo Largo,150,14.1,Baño,49,7,450,1,1
+291,PET-0025,Perro,Pelo Corto,72,34.7,Baño,38,10,550,1,0
+292,PET-0121,Perro,Pelo Largo,122,5.9,Baño,76,5,350,0,1
+293,PET-0003,Gato,Pelo Largo,94,7,Inyeccion/Vacuna,367,1,300,0,1
+294,PET-0445,Perro,Pelo Corto,97,18.5,Baño,43,8,350,0,1
+295,PET-0254,Perro,Pelo Largo,33,35.8,Inyeccion/Vacuna,335,1,500,0,0
+296,PET-0020,Perro,Pelo Largo,54,6.8,Inyeccion/Vacuna,432,1,500,0,1
+297,PET-0204,Gato,Pelo Corto,60,7.5,Baño,42,9,350,1,0
+298,PET-0357,Perro,Pelo Largo,70,3.5,Baño,32,11,350,0,0
+299,PET-0128,Perro,Pelo Largo,133,17.9,Vitaminas,78,5,400,1,0
+300,PET-0358,Perro,Pelo Largo,87,12.4,Baño,18,16,550,0,0
+301,PET-0292,Perro,Mestizo,19,33.4,Inyeccion/Vacuna,405,1,500,0,1
+302,PET-0174,Perro,Pelo Corto,82,24,Baño,17,16,350,0,0
+303,PET-0355,Perro,Pelo Corto,115,24.3,Baño,57,6,350,0,1
+304,PET-0037,Perro,Pelo Largo,25,21.4,Inyeccion/Vacuna,304,1,500,0,0
+305,PET-0310,Gato,Mestizo,67,4.4,Baño,35,10,350,1,0
+306,PET-0084,Gato,Pelo Corto,142,1.8,Baño,24,15,550,0,0
+307,PET-0510,Perro,Pelo Largo,63,38,Baño,38,10,450,0,1
+308,PET-0444,Perro,Pelo Corto,55,32.2,Baño,38,10,450,1,0
+309,PET-0420,Gato,Mestizo,144,3.2,Vitaminas,118,3,600,0,1
+310,PET-0205,Perro,Pelo Largo,132,31.7,Inyeccion/Vacuna,288,1,300,0,0
+311,PET-0488,Perro,Pelo Corto,38,6.2,Baño,26,14,450,0,0
+312,PET-0088,Perro,Mestizo,38,10.6,Vitaminas,134,3,600,1,1
+313,PET-0252,Perro,Pelo Corto,132,2.6,Vitaminas,124,3,600,0,1
+314,PET-0031,Gato,Mestizo,36,4,Baño,10,16,350,0,0
+315,PET-0421,Gato,Mestizo,125,2.9,Baño,43,8,550,0,1
+316,PET-0061,Perro,Pelo Largo,19,19.3,Inyeccion/Vacuna,318,1,500,1,0
+317,PET-0226,Perro,Pelo Largo,123,26.5,Vitaminas,87,4,400,0,0
+318,PET-0335,Perro,Pelo Corto,155,33.5,Vitaminas,98,4,600,1,0
+319,PET-0111,Perro,Pelo Corto,49,29.1,Vitaminas,151,2,400,1,1
+320,PET-0491,Perro,Pelo Corto,18,35.8,Baño,22,16,350,0,0
+321,PET-0272,Perro,Mestizo,136,4.4,Vitaminas,62,6,400,1,0
+322,PET-0034,Perro,Mestizo,58,2.9,Vitaminas,118,3,400,1,1
+323,PET-0212,Perro,Pelo Corto,9,26,Vitaminas,104,4,600,0,1
+324,PET-0300,Perro,Pelo Largo,129,12.8,Baño,56,7,550,0,1
+325,PET-0373,Gato,Mestizo,118,6.5,Baño,32,11,550,0,0
+326,PET-0125,Gato,Mestizo,57,3.7,Baño,56,7,450,0,1
+327,PET-0103,Perro,Mestizo,127,12.1,Inyeccion/Vacuna,380,1,850,1,1
+328,PET-0120,Perro,Pelo Largo,60,20.7,Baño,45,8,450,0,1
+329,PET-0547,Perro,Pelo Corto,59,18.1,Baño,62,6,550,0,1
+330,PET-0331,Perro,Pelo Largo,141,20.7,Baño,35,10,550,1,0
+331,PET-0309,Perro,Pelo Largo,109,26.4,Baño,53,7,350,0,1
+332,PET-0412,Gato,Pelo Corto,75,2.1,Vitaminas,86,4,600,0,0
+333,PET-0399,Perro,Pelo Corto,149,11.4,Vitaminas,111,3,600,1,1
+334,PET-0306,Perro,Pelo Corto,102,8.4,Vitaminas,61,6,400,0,0
+335,PET-0163,Perro,Pelo Largo,49,14.9,Baño,30,12,350,1,0
+336,PET-0065,Perro,Pelo Corto,72,28.8,Vitaminas,73,5,400,0,0
+337,PET-0216,Gato,Pelo Largo,117,7.2,Baño,56,7,450,0,1
+338,PET-0026,Perro,Pelo Corto,123,26.2,Baño,64,6,450,0,1
+339,PET-0044,Perro,Pelo Largo,79,10.8,Baño,32,11,550,0,0
+340,PET-0090,Perro,Pelo Corto,30,23.4,Baño,26,14,550,1,0
+341,PET-0133,Perro,Mestizo,94,22.8,Baño,18,16,350,1,0
+342,PET-0161,Perro,Pelo Largo,74,19.7,Vitaminas,112,3,400,1,1
+343,PET-0380,Perro,Pelo Largo,101,22,Vitaminas,86,4,400,0,0
+344,PET-0261,Perro,Pelo Corto,75,20,Inyeccion/Vacuna,347,1,500,1,0
+345,PET-0383,Perro,Mestizo,96,22.6,Baño,62,6,450,1,1
+346,PET-0369,Perro,Pelo Corto,18,27.9,Baño,33,11,550,0,0
+347,PET-0111,Perro,Pelo Corto,138,6.4,Baño,46,8,550,1,0
+348,PET-0077,Perro,Pelo Corto,98,29.1,Inyeccion/Vacuna,383,1,300,0,1
+349,PET-0209,Perro,Pelo Corto,10,7.3,Vitaminas,64,6,400,0,0
+350,PET-0013,Perro,Pelo Largo,136,4.9,Vitaminas,49,7,400,1,0
+351,PET-0548,Perro,Pelo Corto,145,37.2,Baño,45,8,550,0,1
+352,PET-0025,Gato,Pelo Largo,20,4,Vitaminas,156,2,400,0,1
+353,PET-0546,Perro,Pelo Corto,135,4.6,Baño,42,9,550,0,1
+354,PET-0140,Perro,Mestizo,115,18.2,Vitaminas,123,3,600,1,1
+355,PET-0275,Perro,Mestizo,140,9.1,Inyeccion/Vacuna,325,1,850,0,0
+356,PET-0370,Perro,Pelo Largo,126,19.7,Inyeccion/Vacuna,440,1,300,0,1
+357,PET-0222,Perro,Mestizo,62,32,Vitaminas,135,3,280,0,1
+358,PET-0037,Perro,Pelo Largo,43,36.2,Baño,27,14,450,0,0
+359,PET-0129,Gato,Pelo Largo,14,3.4,Inyeccion/Vacuna,412,1,850,1,1
+360,PET-0316,Perro,Pelo Largo,141,15.1,Vitaminas,52,7,400,0,0
+361,PET-0323,Perro,Pelo Largo,86,23.9,Baño,48,8,550,0,1
+362,PET-0433,Perro,Pelo Corto,21,13.6,Baño,29,13,350,0,0
+363,PET-0218,Perro,Pelo Largo,51,34.8,Baño,19,16,450,1,0
+364,PET-0248,Perro,Pelo Corto,93,33.4,Baño,44,8,550,0,1
+365,PET-0111,Gato,Pelo Corto,89,5.2,Baño,11,16,550,1,0
+366,PET-0147,Perro,Pelo Largo,70,14,Vitaminas,115,3,280,0,1
+367,PET-0344,Gato,Pelo Corto,38,2.8,Baño,21,16,450,0,0
+368,PET-0509,Gato,Pelo Corto,141,4.4,Baño,17,16,450,1,0
+369,PET-0505,Perro,Pelo Largo,100,31.5,Vitaminas,106,3,600,1,0
+370,PET-0134,Perro,Mestizo,126,18.5,Inyeccion/Vacuna,369,1,850,1,0
+371,PET-0464,Perro,Pelo Corto,55,14,Vitaminas,148,2,280,1,1
+372,PET-0191,Perro,Mestizo,131,19.2,Baño,18,16,550,1,0
+373,PET-0163,Perro,Pelo Corto,42,31.6,Inyeccion/Vacuna,462,1,500,1,1
+374,PET-0456,Perro,Pelo Corto,46,6.9,Inyeccion/Vacuna,311,1,300,1,0
+375,PET-0061,Perro,Pelo Corto,104,32.9,Baño,51,7,450,0,1
+376,PET-0005,Perro,Pelo Largo,107,20.3,Baño,54,7,550,0,1
+377,PET-0037,Gato,Pelo Corto,138,3.6,Vitaminas,114,3,280,0,1
+378,PET-0460,Perro,Mestizo,129,16.6,Inyeccion/Vacuna,332,1,300,1,0
+379,PET-0217,Gato,Pelo Corto,87,3.6,Inyeccion/Vacuna,288,1,500,0,0
+380,PET-0139,Perro,Mestizo,48,15.8,Inyeccion/Vacuna,262,1,850,1,0
+381,PET-0099,Perro,Mestizo,6,14.3,Vitaminas,160,2,400,0,1
+382,PET-0264,Perro,Mestizo,2,8.8,Vitaminas,96,4,400,0,1
+383,PET-0224,Perro,Mestizo,45,24.1,Baño,21,16,550,0,0
+384,PET-0011,Gato,Pelo Largo,151,4.8,Baño,20,16,450,0,0
+385,PET-0327,Gato,Mestizo,39,7.1,Baño,40,9,350,0,1
+386,PET-0350,Gato,Pelo Largo,20,4.2,Vitaminas,93,4,280,0,0
+387,PET-0379,Perro,Pelo Corto,116,25.4,Vitaminas,47,8,400,1,0
+388,PET-0231,Perro,Pelo Corto,88,29.6,Vitaminas,130,3,280,0,1
+389,PET-0141,Gato,Pelo Corto,124,7.4,Baño,43,8,450,0,1
+390,PET-0049,Gato,Pelo Corto,83,7.3,Vitaminas,160,2,280,0,1
+391,PET-0451,Gato,Pelo Corto,155,3.7,Baño,55,7,550,1,1
+392,PET-0491,Perro,Pelo Largo,142,35.4,Baño,10,16,350,0,0
+393,PET-0205,Perro,Pelo Corto,59,14.3,Inyeccion/Vacuna,465,1,850,0,1
+394,PET-0409,Gato,Pelo Corto,147,3,Vitaminas,141,3,400,0,1
+395,PET-0407,Perro,Mestizo,68,3,Inyeccion/Vacuna,335,1,500,0,0
+396,PET-0051,Gato,Mestizo,123,2.2,Baño,31,12,550,1,0
+397,PET-0175,Gato,Pelo Corto,88,6.6,Baño,44,8,450,1,0
+398,PET-0261,Perro,Pelo Largo,132,6.1,Baño,22,16,550,0,0
+399,PET-0480,Gato,Pelo Corto,56,2.2,Baño,34,11,550,0,0
+400,PET-0223,Gato,Pelo Corto,90,4.1,Inyeccion/Vacuna,440,1,850,0,1
+401,PET-0269,Perro,Pelo Largo,59,3.5,Vitaminas,120,3,280,0,1
+402,PET-0318,Gato,Pelo Largo,64,6.7,Inyeccion/Vacuna,339,1,500,1,0
+403,PET-0385,Perro,Pelo Corto,92,2.8,Baño,53,7,350,0,1
+404,PET-0219,Gato,Pelo Corto,53,4.3,Inyeccion/Vacuna,398,1,300,0,1
+405,PET-0054,Perro,Pelo Corto,127,7.9,Baño,42,9,550,0,1
+406,PET-0200,Gato,Pelo Largo,25,6.1,Inyeccion/Vacuna,349,1,500,1,0
+407,PET-0339,Perro,Pelo Corto,73,34.2,Baño,37,10,450,1,0
+408,PET-0305,Perro,Pelo Largo,10,25.7,Baño,26,14,350,1,0
+409,PET-0245,Gato,Pelo Corto,111,3.6,Vitaminas,46,8,280,0,0
+410,PET-0208,Perro,Pelo Corto,95,2.7,Inyeccion/Vacuna,363,1,850,0,0
+411,PET-0511,Perro,Pelo Corto,118,37.5,Baño,36,10,350,0,1
+412,PET-0259,Gato,Pelo Corto,84,6.1,Baño,40,9,450,0,1
+413,PET-0380,Gato,Pelo Largo,81,4.9,Inyeccion/Vacuna,452,1,300,0,1
+414,PET-0163,Perro,Pelo Largo,153,25.9,Baño,28,13,550,0,0
+415,PET-0341,Perro,Pelo Corto,150,14.7,Baño,32,11,550,0,0
+416,PET-0530,Perro,Mestizo,101,34.2,Baño,49,7,550,1,1
+417,PET-0034,Perro,Pelo Corto,41,12.8,Baño,26,14,550,0,0
+418,PET-0323,Perro,Pelo Largo,104,22.5,Inyeccion/Vacuna,389,1,850,0,1
+419,PET-0181,Perro,Pelo Largo,63,6,Inyeccion/Vacuna,355,1,300,0,0
+420,PET-0347,Gato,Pelo Corto,70,5.4,Vitaminas,97,4,600,0,1
+421,PET-0192,Gato,Pelo Corto,143,3.8,Inyeccion/Vacuna,425,1,850,0,1
+422,PET-0246,Gato,Mestizo,110,6.6,Baño,32,11,450,0,0
+423,PET-0245,Perro,Mestizo,5,22.3,Baño,49,7,350,0,1
+424,PET-0133,Perro,Pelo Corto,73,29.6,Baño,10,16,450,0,0
+425,PET-0197,Perro,Pelo Largo,18,24.5,Baño,16,16,350,0,0
+426,PET-0347,Perro,Mestizo,115,10.7,Baño,10,16,550,0,0
+427,PET-0049,Perro,Pelo Largo,86,2.5,Inyeccion/Vacuna,310,1,850,0,0
+428,PET-0064,Gato,Pelo Corto,58,6.4,Inyeccion/Vacuna,491,1,850,0,1
+429,PET-0104,Perro,Pelo Largo,108,37.5,Baño,37,10,550,0,1
+430,PET-0213,Perro,Mestizo,49,31.3,Vitaminas,83,4,400,1,0
+431,PET-0517,Perro,Pelo Corto,118,18.8,Vitaminas,128,3,280,0,1
+432,PET-0119,Gato,Pelo Largo,32,5.5,Inyeccion/Vacuna,435,1,500,0,1
+433,PET-0242,Perro,Mestizo,113,17,Inyeccion/Vacuna,306,1,500,1,0
+434,PET-0280,Perro,Pelo Largo,48,21.1,Vitaminas,179,2,280,1,1
+435,PET-0424,Perro,Mestizo,135,19.4,Inyeccion/Vacuna,396,1,850,1,1
+436,PET-0363,Perro,Pelo Corto,109,18.4,Vitaminas,117,3,280,1,1
+437,PET-0306,Perro,Pelo Corto,73,30,Vitaminas,119,3,400,0,1
+438,PET-0486,Gato,Mestizo,72,2.5,Baño,45,8,450,0,1
+439,PET-0314,Perro,Pelo Corto,109,13.7,Baño,28,13,550,1,0
+440,PET-0513,Perro,Pelo Largo,54,11.7,Vitaminas,168,2,600,1,1
+441,PET-0167,Perro,Pelo Corto,143,3.8,Baño,33,11,350,0,0
+442,PET-0394,Gato,Mestizo,17,5.1,Baño,52,7,550,1,1
+443,PET-0063,Perro,Mestizo,117,20.3,Vitaminas,90,4,400,0,0
+444,PET-0272,Perro,Mestizo,74,7.8,Baño,28,13,450,0,0
+445,PET-0037,Gato,Pelo Corto,75,4.2,Vitaminas,162,2,280,1,1
+446,PET-0016,Gato,Mestizo,82,3.7,Vitaminas,101,4,280,1,0
+447,PET-0343,Gato,Pelo Corto,13,7.4,Inyeccion/Vacuna,377,1,300,1,0
+448,PET-0346,Gato,Mestizo,129,4.4,Baño,42,9,450,1,0
+449,PET-0539,Perro,Pelo Largo,71,34.2,Baño,77,5,550,0,1
+450,PET-0233,Perro,Pelo Largo,148,35.7,Vitaminas,170,2,400,0,1
+451,PET-0416,Gato,Pelo Corto,42,4.2,Inyeccion/Vacuna,457,1,500,1,1
+452,PET-0267,Perro,Mestizo,60,25.1,Inyeccion/Vacuna,551,1,300,0,1
+453,PET-0326,Perro,Pelo Corto,90,13.3,Baño,23,16,550,0,0
+454,PET-0443,Gato,Mestizo,25,4.1,Baño,47,8,550,0,1
+455,PET-0076,Perro,Pelo Corto,145,12.2,Inyeccion/Vacuna,384,1,850,0,1
+456,PET-0247,Perro,Pelo Largo,81,9.7,Baño,11,16,350,0,0
+457,PET-0313,Perro,Pelo Corto,135,18.2,Vitaminas,118,3,600,1,1
+458,PET-0343,Perro,Pelo Corto,133,4.5,Baño,30,12,450,0,0
+459,PET-0182,Perro,Pelo Corto,93,37.2,Baño,61,6,350,0,1
+460,PET-0399,Perro,Pelo Corto,93,23.4,Baño,32,11,450,1,0
+461,PET-0241,Perro,Mestizo,82,22.3,Baño,31,12,450,0,0
+462,PET-0292,Perro,Mestizo,143,25.8,Vitaminas,150,2,600,1,1
+463,PET-0054,Gato,Mestizo,72,3,Inyeccion/Vacuna,376,1,500,0,1
+464,PET-0145,Perro,Pelo Corto,66,3.6,Baño,55,7,450,1,1
+465,PET-0356,Gato,Pelo Largo,53,3.4,Inyeccion/Vacuna,405,1,850,0,1
+466,PET-0477,Perro,Pelo Largo,31,27.9,Baño,44,8,550,0,1
+467,PET-0022,Perro,Pelo Corto,100,17.3,Vitaminas,97,4,600,1,0
+468,PET-0331,Gato,Pelo Corto,99,5.3,Baño,45,8,450,1,0
+469,PET-0292,Perro,Pelo Corto,43,10.6,Inyeccion/Vacuna,372,1,300,0,1
+470,PET-0236,Gato,Mestizo,140,3.4,Inyeccion/Vacuna,331,1,500,1,0
+471,PET-0029,Perro,Pelo Largo,28,8.2,Vitaminas,101,4,280,0,1
+472,PET-0160,Gato,Mestizo,153,2.6,Inyeccion/Vacuna,457,1,850,1,1
+473,PET-0530,Perro,Mestizo,73,32.6,Vitaminas,121,3,400,0,1
+474,PET-0101,Gato,Pelo Corto,19,5.3,Inyeccion/Vacuna,426,1,500,0,1
+475,PET-0290,Perro,Pelo Corto,78,16.1,Vitaminas,105,3,400,0,1
+476,PET-0377,Gato,Pelo Corto,46,2.8,Inyeccion/Vacuna,263,1,850,0,0
+477,PET-0173,Perro,Pelo Largo,116,28.1,Vitaminas,68,5,400,0,0
+478,PET-0343,Perro,Mestizo,88,11.1,Baño,33,11,350,0,0
+479,PET-0191,Gato,Pelo Largo,141,5.6,Vitaminas,70,5,400,0,0
+480,PET-0439,Perro,Mestizo,93,37,Baño,30,12,550,0,0
+481,PET-0343,Perro,Pelo Largo,23,24.4,Vitaminas,88,4,400,0,0
+482,PET-0125,Perro,Mestizo,93,37.3,Baño,30,12,350,1,0
+483,PET-0360,Perro,Mestizo,78,14.5,Vitaminas,148,2,280,0,1
+484,PET-0503,Perro,Pelo Largo,26,27.5,Baño,37,10,450,1,0
+485,PET-0173,Perro,Pelo Corto,109,10.4,Baño,52,7,450,1,1
+486,PET-0394,Gato,Pelo Largo,136,6.1,Baño,40,9,450,0,1
+487,PET-0461,Perro,Pelo Corto,110,20.7,Inyeccion/Vacuna,464,1,300,1,1
+488,PET-0120,Perro,Mestizo,135,13.8,Baño,53,7,350,0,1
+489,PET-0273,Gato,Mestizo,25,2.9,Baño,29,13,550,0,0
+490,PET-0358,Gato,Pelo Largo,20,2.4,Vitaminas,163,2,280,0,1
+491,PET-0386,Perro,Pelo Largo,84,3.8,Vitaminas,91,4,280,0,0
+492,PET-0319,Perro,Pelo Largo,116,27.5,Baño,41,9,550,1,0
+493,PET-0261,Perro,Mestizo,10,20,Baño,43,8,450,0,1
+494,PET-0281,Perro,Pelo Corto,113,5.8,Baño,45,8,350,0,1
+495,PET-0329,Perro,Pelo Corto,103,8.6,Inyeccion/Vacuna,427,1,500,1,1
+496,PET-0124,Perro,Pelo Corto,153,6.1,Baño,26,14,450,0,0
+497,PET-0476,Perro,Pelo Corto,49,24.2,Baño,48,8,550,0,1
+498,PET-0278,Perro,Mestizo,70,5.8,Baño,46,8,450,0,1
+499,PET-0093,Gato,Pelo Corto,120,6.1,Baño,38,10,550,1,0
+500,PET-0547,Gato,Pelo Corto,46,3.8,Inyeccion/Vacuna,368,1,850,1,0
+501,PET-0128,Perro,Mestizo,126,11.4,Baño,25,15,450,0,0
+502,PET-0532,Perro,Mestizo,15,34.1,Baño,45,8,350,0,1
+503,PET-0167,Perro,Pelo Corto,135,28,Baño,28,13,450,0,0
+504,PET-0236,Gato,Pelo Corto,136,3.7,Baño,41,9,350,0,1
+505,PET-0032,Perro,Pelo Largo,38,31.6,Baño,36,10,450,1,0
+506,PET-0231,Perro,Pelo Largo,54,20,Inyeccion/Vacuna,299,1,850,0,0
+507,PET-0191,Gato,Pelo Largo,19,7.4,Inyeccion/Vacuna,323,1,300,0,0
+508,PET-0508,Gato,Pelo Corto,39,5.6,Inyeccion/Vacuna,404,1,300,1,1
+509,PET-0457,Gato,Pelo Largo,130,4.4,Inyeccion/Vacuna,348,1,850,1,0
+510,PET-0255,Gato,Mestizo,45,5.3,Vitaminas,88,4,280,0,0
+511,PET-0279,Perro,Pelo Largo,48,10.7,Baño,26,14,450,0,0
+512,PET-0056,Perro,Mestizo,36,24.7,Inyeccion/Vacuna,336,1,300,0,0
+513,PET-0106,Gato,Pelo Corto,61,2.4,Inyeccion/Vacuna,478,1,500,0,1
+514,PET-0192,Gato,Pelo Largo,91,2.5,Inyeccion/Vacuna,312,1,500,0,0
+515,PET-0278,Perro,Pelo Corto,53,3,Vitaminas,149,2,600,0,1
+516,PET-0544,Perro,Mestizo,9,6.7,Baño,33,11,550,1,0
+517,PET-0175,Perro,Pelo Largo,108,25.5,Inyeccion/Vacuna,340,1,850,1,0
+518,PET-0085,Gato,Mestizo,132,2.4,Vitaminas,116,3,400,0,1
+519,PET-0216,Gato,Pelo Corto,143,6.7,Inyeccion/Vacuna,383,1,300,0,1
+520,PET-0014,Perro,Mestizo,97,3.6,Baño,35,10,450,1,0
+521,PET-0037,Perro,Pelo Corto,27,19.2,Baño,41,9,550,1,0
+522,PET-0027,Perro,Pelo Largo,112,35.3,Baño,38,10,550,1,0
+523,PET-0070,Gato,Mestizo,124,2.8,Inyeccion/Vacuna,367,1,300,0,1
+524,PET-0154,Gato,Pelo Largo,52,4.5,Baño,52,7,350,0,1
+525,PET-0438,Gato,Mestizo,124,5.5,Baño,16,16,450,1,0
+526,PET-0271,Perro,Pelo Largo,6,30.3,Inyeccion/Vacuna,325,1,300,1,0
+527,PET-0541,Perro,Pelo Largo,78,20.9,Baño,26,14,350,0,0
+528,PET-0074,Perro,Mestizo,2,33,Inyeccion/Vacuna,316,1,300,0,0
+529,PET-0149,Perro,Pelo Largo,12,16.4,Baño,39,9,550,1,0
+530,PET-0506,Gato,Pelo Corto,9,4.2,Inyeccion/Vacuna,410,1,500,0,1
+531,PET-0010,Gato,Pelo Corto,154,4.6,Vitaminas,46,8,400,1,0
+532,PET-0502,Gato,Pelo Corto,33,2.6,Inyeccion/Vacuna,351,1,850,0,0
+533,PET-0062,Gato,Pelo Corto,29,5.6,Inyeccion/Vacuna,360,1,500,1,0
+534,PET-0388,Perro,Pelo Largo,132,30.7,Baño,33,11,450,0,0
+535,PET-0232,Gato,Pelo Largo,129,3.5,Baño,18,16,550,0,0
+536,PET-0528,Gato,Pelo Largo,63,4.4,Baño,33,11,350,1,0
+537,PET-0445,Gato,Pelo Corto,28,2.2,Vitaminas,77,5,280,1,0
+538,PET-0321,Perro,Pelo Largo,46,34.5,Inyeccion/Vacuna,359,1,300,1,0
+539,PET-0083,Perro,Mestizo,106,32.1,Baño,12,16,350,0,0
+540,PET-0434,Perro,Mestizo,93,22.2,Vitaminas,95,4,280,1,0
+541,PET-0017,Gato,Pelo Corto,26,5.4,Baño,27,14,550,0,0
+542,PET-0369,Perro,Mestizo,45,19.3,Inyeccion/Vacuna,364,1,850,0,0
+543,PET-0255,Perro,Mestizo,143,16.4,Inyeccion/Vacuna,398,1,500,1,1
+544,PET-0456,Perro,Pelo Corto,137,35,Baño,37,10,550,0,1
+545,PET-0533,Perro,Pelo Largo,143,7,Baño,49,7,350,0,1
+546,PET-0392,Perro,Pelo Corto,81,17.4,Baño,32,11,550,0,0
+547,PET-0320,Perro,Pelo Largo,83,14.7,Vitaminas,123,3,600,0,1
+548,PET-0220,Perro,Pelo Corto,136,20.2,Vitaminas,138,3,400,1,1
+549,PET-0414,Perro,Pelo Corto,89,18.7,Baño,42,9,350,0,1
+550,PET-0032,Gato,Mestizo,128,3.9,Baño,37,10,450,0,1
+551,PET-0016,Perro,Pelo Largo,56,7.5,Baño,44,8,350,1,0
+552,PET-0409,Gato,Pelo Corto,142,2,Vitaminas,114,3,280,0,1
+553,PET-0173,Perro,Mestizo,57,11.1,Vitaminas,135,3,600,0,1
+554,PET-0179,Perro,Mestizo,16,9,Baño,49,7,550,0,1
+555,PET-0497,Gato,Pelo Corto,59,5.7,Inyeccion/Vacuna,428,1,300,0,1
+556,PET-0104,Perro,Mestizo,89,29.6,Vitaminas,106,3,400,0,1
+557,PET-0317,Perro,Pelo Corto,98,17.7,Baño,43,8,550,1,0
+558,PET-0181,Perro,Pelo Largo,145,24.7,Baño,42,9,550,0,1
+559,PET-0132,Gato,Mestizo,9,4.4,Inyeccion/Vacuna,307,1,850,0,0
+560,PET-0155,Perro,Pelo Corto,41,26.6,Inyeccion/Vacuna,444,1,850,0,1
+561,PET-0359,Perro,Mestizo,15,19.2,Baño,12,16,350,0,0
+562,PET-0235,Perro,Mestizo,54,16.3,Baño,48,8,350,1,1
+563,PET-0165,Perro,Pelo Largo,128,15.8,Baño,42,9,550,0,1
+564,PET-0427,Perro,Pelo Largo,81,25.2,Vitaminas,96,4,600,1,0
+565,PET-0488,Perro,Pelo Corto,116,20.1,Baño,43,8,550,0,1
+566,PET-0213,Perro,Pelo Largo,135,32.6,Baño,44,8,450,0,1
+567,PET-0157,Perro,Pelo Largo,56,33.6,Vitaminas,65,6,600,0,0
+568,PET-0075,Perro,Pelo Largo,45,8.6,Vitaminas,147,2,600,1,1
+569,PET-0435,Gato,Pelo Corto,19,4.3,Baño,39,9,350,0,1
+570,PET-0178,Perro,Mestizo,17,24.9,Baño,72,5,350,0,1
+571,PET-0312,Perro,Pelo Corto,13,13.2,Vitaminas,128,3,600,1,1
+572,PET-0127,Gato,Pelo Largo,149,7.2,Baño,38,10,550,1,0
+573,PET-0377,Perro,Pelo Largo,46,34,Baño,27,14,450,0,0
+574,PET-0345,Perro,Pelo Corto,94,20.3,Inyeccion/Vacuna,373,1,850,1,0
+575,PET-0225,Gato,Mestizo,23,4.4,Baño,40,9,350,1,0
+576,PET-0017,Gato,Pelo Corto,98,6.4,Vitaminas,148,2,600,0,1
+577,PET-0497,Perro,Mestizo,48,29.6,Inyeccion/Vacuna,453,1,300,0,1
+578,PET-0473,Gato,Pelo Corto,30,4.4,Baño,44,8,550,0,1
+579,PET-0311,Perro,Pelo Corto,46,10.8,Baño,64,6,350,0,1
+580,PET-0137,Perro,Pelo Corto,78,21,Vitaminas,44,8,600,1,0
+581,PET-0475,Perro,Pelo Largo,10,8.6,Inyeccion/Vacuna,407,1,300,0,1
+582,PET-0217,Gato,Pelo Corto,25,2.5,Inyeccion/Vacuna,455,1,500,0,1
+583,PET-0196,Perro,Pelo Corto,16,13.9,Vitaminas,121,3,600,1,1
+584,PET-0201,Perro,Pelo Corto,14,8.2,Baño,18,16,550,0,0
+585,PET-0366,Perro,Pelo Corto,92,9.8,Vitaminas,146,2,600,1,1
+586,PET-0528,Perro,Pelo Corto,102,30.5,Baño,49,7,550,1,1
+587,PET-0400,Perro,Pelo Largo,72,8.4,Baño,43,8,450,1,0
+588,PET-0525,Perro,Pelo Corto,123,20.3,Baño,39,9,450,1,0
+589,PET-0214,Perro,Pelo Largo,77,24.8,Baño,67,5,350,0,1
+590,PET-0341,Perro,Mestizo,117,37.1,Inyeccion/Vacuna,406,1,850,0,1
+591,PET-0329,Perro,Mestizo,62,14.3,Baño,34,11,350,0,0
+592,PET-0119,Perro,Mestizo,127,6.7,Baño,25,15,450,0,0
+593,PET-0425,Perro,Pelo Corto,2,22.7,Baño,49,7,550,0,1
+594,PET-0373,Perro,Pelo Corto,69,34.7,Inyeccion/Vacuna,439,1,500,0,1
+595,PET-0179,Gato,Pelo Corto,89,4.3,Vitaminas,106,3,280,1,0
+596,PET-0432,Perro,Mestizo,22,24.6,Baño,29,13,350,1,0
+597,PET-0402,Perro,Pelo Largo,136,13.7,Baño,57,6,450,0,1
+598,PET-0394,Perro,Pelo Corto,4,21.7,Baño,24,15,550,0,0
+599,PET-0079,Perro,Pelo Largo,52,5.7,Inyeccion/Vacuna,498,1,500,0,1
+600,PET-0424,Perro,Pelo Largo,80,26.6,Vitaminas,82,4,600,1,0
+601,PET-0118,Perro,Pelo Corto,96,28.2,Vitaminas,66,6,600,1,0
+602,PET-0368,Perro,Pelo Largo,124,36.8,Vitaminas,70,5,280,0,0
+603,PET-0106,Perro,Mestizo,7,11.7,Baño,21,16,450,0,0
+604,PET-0105,Perro,Pelo Largo,18,3.2,Inyeccion/Vacuna,365,1,850,0,0
+605,PET-0303,Perro,Pelo Largo,118,21.9,Vitaminas,90,4,600,1,0
+606,PET-0148,Perro,Pelo Corto,61,27.6,Baño,53,7,450,0,1
+607,PET-0150,Perro,Pelo Largo,151,30.6,Baño,51,7,550,0,1
+608,PET-0256,Perro,Pelo Largo,153,9.4,Vitaminas,98,4,600,1,0
+609,PET-0082,Perro,Mestizo,126,11.8,Inyeccion/Vacuna,566,1,850,1,1
+610,PET-0016,Perro,Pelo Largo,82,20.7,Baño,34,11,550,1,0
+611,PET-0193,Perro,Mestizo,86,14.2,Inyeccion/Vacuna,373,1,300,0,1
+612,PET-0074,Gato,Pelo Corto,52,2.4,Inyeccion/Vacuna,303,1,850,1,0
+613,PET-0277,Perro,Pelo Largo,140,19.3,Baño,36,10,350,0,1
+614,PET-0061,Perro,Mestizo,72,20.3,Baño,42,9,450,0,1
+615,PET-0536,Gato,Pelo Corto,40,7.3,Baño,20,16,450,0,0
+616,PET-0535,Gato,Pelo Corto,70,6.2,Vitaminas,90,4,600,0,0
+617,PET-0343,Perro,Pelo Corto,49,14.3,Baño,42,9,350,0,1
+618,PET-0395,Perro,Pelo Largo,126,32,Baño,30,12,550,1,0
+619,PET-0258,Gato,Pelo Corto,58,7.5,Vitaminas,82,4,400,0,0
+620,PET-0198,Gato,Mestizo,22,2.4,Vitaminas,128,3,400,1,1
+621,PET-0053,Perro,Mestizo,83,10.1,Baño,18,16,350,0,0
+622,PET-0271,Perro,Mestizo,100,19.4,Baño,21,16,350,0,0
+623,PET-0201,Perro,Pelo Corto,149,13.8,Baño,40,9,350,0,1
+624,PET-0396,Perro,Mestizo,16,12,Vitaminas,130,3,280,1,1
+625,PET-0378,Perro,Pelo Corto,70,36.8,Inyeccion/Vacuna,398,1,500,0,1
+626,PET-0535,Perro,Mestizo,77,8.2,Baño,34,11,550,1,0
+627,PET-0088,Perro,Pelo Largo,63,30.5,Inyeccion/Vacuna,361,1,300,0,0
+628,PET-0398,Gato,Pelo Largo,120,3,Vitaminas,135,3,400,1,1
+629,PET-0182,Perro,Pelo Corto,38,3.2,Vitaminas,130,3,280,0,1
+630,PET-0283,Perro,Pelo Corto,135,27.3,Vitaminas,106,3,600,1,0
+631,PET-0533,Perro,Pelo Corto,27,11.5,Baño,33,11,450,0,0
+632,PET-0190,Gato,Pelo Corto,9,4.4,Baño,38,10,450,1,0
+633,PET-0205,Perro,Pelo Largo,5,16.8,Vitaminas,83,4,280,1,0
+634,PET-0044,Perro,Pelo Largo,22,35.7,Vitaminas,100,4,600,0,1
+635,PET-0300,Perro,Mestizo,150,2.9,Vitaminas,90,4,280,1,0
+636,PET-0279,Perro,Pelo Corto,26,23.4,Baño,36,10,550,0,1
+637,PET-0385,Perro,Mestizo,144,20.3,Inyeccion/Vacuna,352,1,500,0,0
+638,PET-0311,Perro,Mestizo,44,33.5,Vitaminas,120,3,280,1,1
+639,PET-0528,Perro,Mestizo,38,5.5,Baño,50,7,550,0,1
+640,PET-0274,Perro,Mestizo,43,26.7,Baño,32,11,550,0,0
+641,PET-0482,Perro,Pelo Largo,93,26.6,Inyeccion/Vacuna,331,1,300,0,0
+642,PET-0451,Perro,Pelo Largo,62,26.3,Inyeccion/Vacuna,422,1,850,1,1
+643,PET-0532,Perro,Mestizo,143,36,Baño,40,9,450,0,1
+644,PET-0531,Perro,Pelo Corto,69,31.7,Inyeccion/Vacuna,357,1,850,0,0
+645,PET-0525,Perro,Pelo Largo,54,4,Baño,58,6,550,1,1
+646,PET-0017,Gato,Pelo Largo,85,2,Baño,29,13,450,1,0
+647,PET-0030,Perro,Mestizo,35,16.6,Inyeccion/Vacuna,260,1,300,1,0
+648,PET-0470,Perro,Pelo Corto,77,13.5,Inyeccion/Vacuna,337,1,850,1,0
+649,PET-0304,Gato,Mestizo,98,2.5,Vitaminas,153,2,280,1,1
+650,PET-0093,Perro,Pelo Corto,153,16.1,Inyeccion/Vacuna,360,1,500,0,0
+651,PET-0162,Perro,Pelo Largo,149,17.8,Baño,30,12,450,0,0
+652,PET-0328,Perro,Pelo Corto,31,37.3,Inyeccion/Vacuna,381,1,500,1,1
+653,PET-0254,Perro,Pelo Corto,89,5.6,Baño,53,7,550,1,1
+654,PET-0440,Gato,Mestizo,8,3.7,Baño,36,10,550,1,0
+655,PET-0544,Perro,Mestizo,37,20.3,Baño,46,8,450,0,1
+656,PET-0120,Perro,Pelo Corto,39,24.6,Baño,35,10,550,0,0
+657,PET-0514,Perro,Mestizo,53,32,Baño,46,8,350,0,1
+658,PET-0549,Perro,Mestizo,144,15.3,Baño,40,9,450,1,0
+659,PET-0097,Perro,Pelo Largo,152,17.8,Baño,32,11,450,1,0
+660,PET-0370,Perro,Pelo Corto,141,17,Baño,41,9,350,0,1
+661,PET-0417,Perro,Pelo Corto,144,15.8,Vitaminas,88,4,400,0,0
+662,PET-0257,Gato,Pelo Largo,94,3,Baño,17,16,550,1,0
+663,PET-0128,Perro,Pelo Largo,108,31.9,Baño,37,10,550,1,0
+664,PET-0359,Perro,Pelo Corto,127,6.4,Vitaminas,66,6,400,0,0
+665,PET-0156,Perro,Pelo Corto,50,6.3,Inyeccion/Vacuna,415,1,500,0,1
+666,PET-0057,Perro,Pelo Largo,22,17.7,Inyeccion/Vacuna,377,1,850,1,0
+667,PET-0076,Perro,Pelo Largo,16,6,Baño,59,6,450,1,1
+668,PET-0158,Perro,Pelo Corto,15,24.5,Vitaminas,95,4,600,0,0
+669,PET-0085,Perro,Mestizo,43,7.6,Baño,37,10,550,0,1
+670,PET-0322,Perro,Pelo Largo,16,21,Baño,15,16,350,0,0
+671,PET-0309,Perro,Pelo Corto,64,2.8,Baño,21,16,550,0,0
+672,PET-0530,Gato,Mestizo,28,4.4,Inyeccion/Vacuna,279,1,850,0,0
+673,PET-0284,Perro,Mestizo,94,26.5,Baño,54,7,450,0,1
+674,PET-0042,Perro,Pelo Largo,106,19.7,Baño,31,12,350,0,0
+675,PET-0134,Perro,Mestizo,54,20.3,Baño,57,6,350,1,1
+676,PET-0404,Gato,Mestizo,53,4.4,Inyeccion/Vacuna,219,2,850,0,0
+677,PET-0493,Perro,Pelo Corto,64,15.2,Vitaminas,151,2,400,0,1
+678,PET-0222,Perro,Pelo Largo,58,4.1,Baño,36,10,550,0,1
+679,PET-0229,Gato,Pelo Largo,121,4,Vitaminas,115,3,400,0,1
+680,PET-0452,Gato,Pelo Largo,53,7.2,Vitaminas,73,5,280,0,0
+681,PET-0306,Gato,Pelo Corto,108,5.2,Vitaminas,120,3,600,0,1
+682,PET-0119,Perro,Mestizo,44,7,Baño,32,11,450,1,0
+683,PET-0324,Perro,Pelo Largo,136,37.9,Inyeccion/Vacuna,308,1,300,1,0
+684,PET-0159,Perro,Pelo Corto,118,11.7,Baño,19,16,450,1,0
+685,PET-0239,Gato,Mestizo,5,3.4,Vitaminas,68,5,280,1,0
+686,PET-0396,Perro,Pelo Largo,134,34.7,Baño,43,8,450,1,0
+687,PET-0320,Perro,Pelo Largo,81,10.9,Baño,28,13,550,0,0
+688,PET-0189,Perro,Pelo Corto,42,34.7,Baño,13,16,550,1,0
+689,PET-0309,Gato,Pelo Largo,133,5.9,Vitaminas,116,3,400,0,1
+690,PET-0249,Perro,Pelo Corto,3,37.2,Baño,10,16,450,0,0
+691,PET-0538,Perro,Pelo Corto,150,12.5,Inyeccion/Vacuna,459,1,500,0,1
+692,PET-0506,Perro,Pelo Corto,44,36.3,Baño,67,5,450,1,1
+693,PET-0394,Perro,Pelo Largo,83,4.4,Vitaminas,65,6,400,1,0
+694,PET-0406,Perro,Pelo Corto,109,20.3,Inyeccion/Vacuna,443,1,300,1,1
+695,PET-0181,Perro,Mestizo,138,21.4,Vitaminas,115,3,600,0,1
+696,PET-0021,Perro,Pelo Corto,27,19.5,Vitaminas,89,4,400,0,0
+697,PET-0155,Perro,Pelo Corto,83,10.4,Vitaminas,91,4,600,1,0
+698,PET-0194,Perro,Pelo Largo,84,27.5,Baño,47,8,350,1,0
+699,PET-0224,Perro,Mestizo,132,9.3,Inyeccion/Vacuna,377,1,850,1,0
+700,PET-0399,Perro,Mestizo,74,22.1,Baño,10,16,550,0,0
+701,PET-0280,Perro,Pelo Corto,101,11.5,Vitaminas,167,2,280,0,1
+702,PET-0010,Perro,Mestizo,50,36.4,Vitaminas,117,3,400,1,1
+703,PET-0376,Perro,Pelo Largo,146,3.5,Baño,37,10,450,0,1
+704,PET-0472,Perro,Pelo Largo,64,9.6,Baño,27,14,550,1,0
+705,PET-0152,Perro,Mestizo,56,11.1,Baño,35,10,350,0,0
+706,PET-0124,Gato,Pelo Corto,152,6.3,Inyeccion/Vacuna,456,1,500,1,1
+707,PET-0424,Perro,Pelo Largo,35,10.8,Inyeccion/Vacuna,395,1,850,0,1
+708,PET-0523,Gato,Pelo Corto,106,7,Vitaminas,116,3,600,1,1
+709,PET-0513,Perro,Pelo Largo,106,33.5,Vitaminas,67,5,280,0,0
+710,PET-0171,Perro,Pelo Largo,70,27.8,Inyeccion/Vacuna,359,1,500,0,0
+711,PET-0125,Gato,Pelo Corto,16,7.4,Baño,38,10,450,0,1
+712,PET-0175,Perro,Pelo Corto,4,5.7,Baño,48,8,350,1,1
+713,PET-0504,Perro,Pelo Largo,4,27.1,Vitaminas,92,4,280,1,0
+714,PET-0385,Perro,Pelo Corto,103,8.4,Inyeccion/Vacuna,435,1,300,0,1
+715,PET-0106,Perro,Pelo Largo,5,30.4,Inyeccion/Vacuna,311,1,500,1,0
+716,PET-0528,Gato,Pelo Corto,89,2.9,Baño,39,9,450,0,1
+717,PET-0038,Gato,Pelo Largo,46,4.7,Baño,36,10,550,0,1
+718,PET-0395,Gato,Mestizo,46,6.3,Baño,15,16,350,0,0
+719,PET-0477,Perro,Mestizo,76,20.3,Baño,37,10,450,1,0
+720,PET-0467,Gato,Mestizo,10,5.6,Baño,29,13,550,0,0
+721,PET-0505,Gato,Pelo Corto,146,3.6,Inyeccion/Vacuna,464,1,850,0,1
+722,PET-0315,Perro,Mestizo,119,7.5,Baño,31,12,450,1,0
+723,PET-0285,Perro,Mestizo,66,27.5,Inyeccion/Vacuna,401,1,850,1,1
+724,PET-0464,Gato,Pelo Corto,132,4.5,Baño,19,16,350,0,0
+725,PET-0264,Perro,Pelo Corto,27,17.9,Vitaminas,112,3,280,1,1
+726,PET-0429,Gato,Pelo Corto,27,2.7,Baño,31,12,450,1,0
+727,PET-0365,Perro,Pelo Largo,24,35.4,Baño,26,14,450,0,0
+728,PET-0181,Gato,Mestizo,31,2.2,Baño,80,5,550,1,1
+729,PET-0244,Perro,Pelo Largo,11,19.8,Inyeccion/Vacuna,358,1,500,0,0
+730,PET-0313,Perro,Pelo Corto,73,20.3,Inyeccion/Vacuna,367,1,300,1,0
+731,PET-0076,Perro,Mestizo,65,20.3,Baño,51,7,350,0,1
+732,PET-0262,Gato,Pelo Corto,151,3.2,Baño,26,14,550,1,0
+733,PET-0231,Perro,Pelo Largo,144,31.6,Inyeccion/Vacuna,404,1,850,0,1
+734,PET-0380,Perro,Mestizo,124,18,Baño,45,8,350,1,0
+735,PET-0309,Perro,Mestizo,106,5.1,Baño,41,9,450,0,1
+736,PET-0388,Gato,Pelo Corto,75,6.4,Vitaminas,173,2,600,0,1
+737,PET-0325,Perro,Mestizo,149,15.9,Inyeccion/Vacuna,331,1,300,0,0
+738,PET-0456,Gato,Pelo Corto,106,2.6,Baño,61,6,350,1,1
+739,PET-0512,Perro,Mestizo,48,25,Baño,45,8,450,0,1
+740,PET-0343,Perro,Pelo Largo,88,33.7,Inyeccion/Vacuna,434,1,850,0,1
+741,PET-0516,Perro,Pelo Corto,54,34,Baño,43,8,350,0,1
+742,PET-0442,Perro,Pelo Largo,130,36.5,Baño,66,6,350,1,1
+743,PET-0549,Gato,Pelo Corto,3,2.1,Vitaminas,95,4,400,0,0
+744,PET-0262,Perro,Pelo Largo,59,2.6,Inyeccion/Vacuna,409,1,300,1,1
+745,PET-0463,Perro,Pelo Corto,148,16,Baño,57,6,550,0,1
+746,PET-0227,Gato,Pelo Corto,73,6.5,Inyeccion/Vacuna,346,1,300,0,0
+747,PET-0523,Perro,Pelo Corto,141,15.5,Vitaminas,135,3,280,0,1
+748,PET-0189,Perro,Pelo Largo,155,23.9,Baño,37,10,350,1,0
+749,PET-0209,Gato,Pelo Corto,28,6.6,Inyeccion/Vacuna,305,1,300,0,0
+750,PET-0013,Perro,Pelo Corto,30,15.5,Baño,16,16,350,0,0
+751,PET-0162,Perro,Pelo Corto,16,34.6,Baño,36,10,350,0,1
+752,PET-0493,Gato,Pelo Corto,130,3.9,Vitaminas,134,3,280,0,1
+753,PET-0435,Perro,Pelo Largo,61,19,Baño,10,16,450,0,0
+754,PET-0005,Perro,Pelo Largo,108,37.9,Baño,41,9,550,1,0
+755,PET-0202,Perro,Mestizo,4,20,Baño,51,7,550,0,1
+756,PET-0416,Gato,Mestizo,116,2.2,Baño,18,16,450,0,0
+757,PET-0012,Perro,Pelo Corto,147,20.7,Inyeccion/Vacuna,341,1,850,0,0
+758,PET-0397,Perro,Mestizo,53,31.4,Vitaminas,122,3,280,0,1
+759,PET-0341,Gato,Pelo Corto,61,6.9,Inyeccion/Vacuna,430,1,500,1,1
+760,PET-0373,Gato,Mestizo,35,3.6,Baño,62,6,550,0,1
+761,PET-0378,Perro,Pelo Largo,97,27.6,Baño,29,13,350,1,0
+762,PET-0225,Perro,Pelo Largo,90,11.5,Baño,25,15,550,0,0
+763,PET-0182,Perro,Pelo Corto,61,33.1,Baño,62,6,550,1,1
+764,PET-0297,Gato,Pelo Corto,155,4.4,Baño,26,14,450,0,0
+765,PET-0307,Perro,Pelo Largo,20,20.3,Inyeccion/Vacuna,410,1,850,0,1
+766,PET-0431,Perro,Mestizo,112,7.1,Inyeccion/Vacuna,510,1,850,1,1
+767,PET-0118,Gato,Mestizo,23,4.4,Inyeccion/Vacuna,425,1,850,1,1
+768,PET-0352,Gato,Pelo Corto,129,7.3,Baño,49,7,450,0,1
+769,PET-0046,Perro,Pelo Corto,36,34.2,Inyeccion/Vacuna,456,1,500,0,1
+770,PET-0227,Gato,Pelo Corto,108,5.7,Baño,45,8,350,0,1
+771,PET-0356,Perro,Pelo Largo,129,21.7,Baño,49,7,350,1,1
+772,PET-0294,Gato,Pelo Corto,84,5.6,Inyeccion/Vacuna,359,1,300,0,0
+773,PET-0240,Perro,Mestizo,139,21.9,Vitaminas,139,3,600,1,1
+774,PET-0348,Perro,Pelo Corto,144,4.3,Baño,44,8,350,0,1
+775,PET-0141,Gato,Pelo Corto,140,3.9,Baño,15,16,450,0,0
+776,PET-0204,Perro,Pelo Corto,112,20.4,Baño,41,9,450,0,1
+777,PET-0269,Perro,Pelo Largo,91,25.5,Vitaminas,39,9,400,0,0
+778,PET-0313,Gato,Pelo Corto,25,4.9,Baño,48,8,550,0,1
+779,PET-0418,Gato,Pelo Corto,78,3.1,Inyeccion/Vacuna,365,1,300,0,0
+780,PET-0137,Perro,Pelo Largo,102,8.6,Baño,66,6,550,1,1
+781,PET-0351,Perro,Pelo Largo,133,12.4,Baño,45,8,450,0,1
+782,PET-0161,Perro,Mestizo,14,8.1,Baño,51,7,550,1,1
+783,PET-0173,Perro,Mestizo,99,9.4,Vitaminas,73,5,280,0,0
+784,PET-0130,Perro,Mestizo,121,37,Baño,48,8,350,1,1
+785,PET-0079,Perro,Mestizo,38,7.9,Vitaminas,85,4,600,1,0
+786,PET-0057,Gato,Pelo Corto,49,2,Inyeccion/Vacuna,445,1,850,1,1
+787,PET-0400,Perro,Mestizo,2,23.5,Inyeccion/Vacuna,312,1,850,1,0
+788,PET-0363,Perro,Pelo Largo,61,24.2,Inyeccion/Vacuna,386,1,500,0,1
+789,PET-0335,Perro,Mestizo,141,8,Inyeccion/Vacuna,310,1,300,1,0
+790,PET-0134,Gato,Pelo Corto,150,5.5,Vitaminas,108,3,400,1,1
+791,PET-0014,Perro,Mestizo,140,30.4,Inyeccion/Vacuna,501,1,850,0,1
+792,PET-0283,Perro,Mestizo,45,10.9,Baño,48,8,550,0,1
+793,PET-0421,Perro,Pelo Corto,116,12.7,Baño,37,10,450,0,1
+794,PET-0127,Perro,Pelo Largo,109,35.8,Baño,10,16,450,0,0
+795,PET-0218,Perro,Pelo Corto,45,31.8,Baño,29,13,350,0,0
+796,PET-0489,Gato,Pelo Corto,79,2.4,Baño,45,8,350,0,1
+797,PET-0260,Gato,Pelo Corto,26,5.1,Inyeccion/Vacuna,349,1,300,0,0
+798,PET-0218,Perro,Pelo Corto,133,17.3,Baño,59,6,550,1,1
+799,PET-0489,Perro,Mestizo,117,22.4,Baño,39,9,350,0,1
+800,PET-0443,Gato,Pelo Largo,120,7.4,Vitaminas,137,3,400,1,1
+801,PET-0099,Perro,Mestizo,145,18.4,Baño,41,9,350,0,1
+802,PET-0182,Perro,Mestizo,11,23.8,Baño,33,11,450,0,0
+803,PET-0169,Perro,Mestizo,110,14.1,Baño,30,12,450,0,0
+804,PET-0233,Perro,Mestizo,36,30.2,Baño,22,16,350,0,0
+805,PET-0093,Perro,Pelo Corto,135,32.3,Baño,54,7,350,0,1
+806,PET-0472,Gato,Pelo Largo,20,4.4,Inyeccion/Vacuna,354,1,500,0,0
+807,PET-0516,Gato,Pelo Corto,9,5.2,Vitaminas,120,3,600,0,1
+808,PET-0085,Gato,Mestizo,11,3.3,Baño,30,12,450,0,0
+809,PET-0519,Perro,Pelo Corto,30,20.3,Baño,21,16,550,0,0
+810,PET-0381,Perro,Mestizo,16,7.9,Baño,46,8,550,0,1
+811,PET-0407,Gato,Pelo Corto,88,2.1,Inyeccion/Vacuna,335,1,850,0,0
+812,PET-0232,Gato,Mestizo,24,6.9,Baño,31,12,350,0,0
+813,PET-0251,Perro,Pelo Corto,47,19.3,Baño,19,16,450,0,0
+814,PET-0085,Gato,Pelo Largo,29,3.2,Inyeccion/Vacuna,350,1,300,0,0
+815,PET-0319,Gato,Mestizo,27,7.2,Baño,38,10,550,0,1
+816,PET-0193,Perro,Mestizo,11,12.7,Baño,33,11,550,0,0
+817,PET-0300,Perro,Pelo Corto,5,20.3,Baño,50,7,550,0,1
+818,PET-0358,Perro,Pelo Largo,56,18.7,Inyeccion/Vacuna,388,1,850,0,1
+819,PET-0453,Perro,Pelo Largo,67,14.7,Inyeccion/Vacuna,565,1,500,1,1
+820,PET-0506,Perro,Pelo Corto,68,27.1,Vitaminas,117,3,280,0,1
+821,PET-0065,Gato,Pelo Corto,136,5.3,Baño,11,16,450,0,0
+822,PET-0222,Perro,Pelo Largo,56,32.8,Vitaminas,98,4,280,1,0
+823,PET-0466,Perro,Pelo Corto,32,37,Inyeccion/Vacuna,372,1,850,1,0
+824,PET-0072,Perro,Pelo Largo,75,12,Inyeccion/Vacuna,343,1,300,0,0
+825,PET-0474,Perro,Pelo Largo,20,27.9,Baño,39,9,550,1,0
+826,PET-0019,Gato,Pelo Corto,82,4.7,Inyeccion/Vacuna,341,1,850,0,0
+827,PET-0522,Perro,Mestizo,148,26.5,Baño,42,9,550,0,1
+828,PET-0415,Perro,Pelo Largo,88,19.4,Baño,10,16,450,1,0
+829,PET-0364,Gato,Pelo Corto,21,3.6,Vitaminas,139,3,400,1,1
+830,PET-0528,Perro,Pelo Largo,14,28.4,Baño,14,16,450,0,0
+831,PET-0080,Perro,Pelo Corto,78,36.3,Inyeccion/Vacuna,364,1,300,1,0
+832,PET-0190,Perro,Pelo Corto,44,32.1,Baño,27,14,450,1,0
+833,PET-0148,Perro,Pelo Largo,140,34.6,Vitaminas,114,3,280,0,1
+834,PET-0443,Perro,Pelo Largo,144,31.4,Inyeccion/Vacuna,369,1,850,0,1
+835,PET-0265,Perro,Pelo Corto,146,18.8,Inyeccion/Vacuna,395,1,300,0,1
+836,PET-0509,Perro,Mestizo,51,11.4,Baño,54,7,350,1,1
+837,PET-0301,Gato,Pelo Corto,29,4.5,Baño,49,7,450,0,1
+838,PET-0466,Perro,Pelo Largo,5,3.2,Vitaminas,106,3,280,1,0
+839,PET-0365,Perro,Mestizo,23,21.1,Baño,44,8,350,0,1
+840,PET-0399,Perro,Pelo Corto,120,20.4,Inyeccion/Vacuna,497,1,300,0,1
+841,PET-0493,Perro,Pelo Corto,102,21.1,Inyeccion/Vacuna,428,1,850,0,1
+842,PET-0542,Perro,Mestizo,40,37.1,Baño,33,11,450,1,0
+843,PET-0480,Perro,Mestizo,35,34.9,Baño,57,6,450,0,1
+844,PET-0168,Gato,Pelo Corto,98,3.5,Baño,43,8,450,0,1
+845,PET-0091,Perro,Pelo Corto,45,15.6,Inyeccion/Vacuna,322,1,500,0,0
+846,PET-0300,Perro,Pelo Corto,41,17.6,Baño,35,10,550,0,0
+847,PET-0174,Perro,Mestizo,98,15.3,Baño,15,16,450,0,0
+848,PET-0373,Gato,Pelo Corto,141,4.9,Baño,10,16,550,1,0
+849,PET-0024,Perro,Pelo Corto,131,21.1,Vitaminas,76,5,280,0,0
+850,PET-0201,Perro,Pelo Corto,75,22.8,Baño,39,9,450,0,1
+851,PET-0007,Perro,Pelo Corto,87,32.8,Baño,39,9,350,0,1
+852,PET-0006,Gato,Pelo Corto,91,3.5,Inyeccion/Vacuna,295,1,300,1,0
+853,PET-0161,Perro,Pelo Largo,68,7.2,Inyeccion/Vacuna,237,2,500,0,0
+854,PET-0248,Gato,Pelo Corto,77,5.7,Inyeccion/Vacuna,468,1,300,0,1
+855,PET-0166,Perro,Pelo Largo,93,18,Baño,39,9,550,0,1
+856,PET-0428,Perro,Pelo Corto,11,13,Baño,61,6,350,0,1
+857,PET-0145,Perro,Pelo Largo,87,4.3,Vitaminas,149,2,400,0,1
+858,PET-0511,Perro,Pelo Largo,103,19.8,Baño,49,7,450,0,1
+859,PET-0543,Perro,Pelo Largo,109,20.3,Inyeccion/Vacuna,383,1,850,1,1
+860,PET-0509,Perro,Pelo Largo,92,11.4,Vitaminas,93,4,280,0,0
+861,PET-0220,Gato,Pelo Largo,80,6.7,Baño,48,8,350,0,1
+862,PET-0076,Perro,Pelo Largo,87,29.8,Inyeccion/Vacuna,370,1,300,0,1
+863,PET-0319,Perro,Mestizo,108,11.2,Inyeccion/Vacuna,344,1,500,0,0
+864,PET-0038,Perro,Pelo Corto,102,4.3,Baño,10,16,450,0,0
+865,PET-0514,Perro,Pelo Corto,109,32.6,Vitaminas,102,4,400,1,0
+866,PET-0246,Perro,Pelo Corto,61,2.9,Baño,54,7,550,1,1
+867,PET-0140,Perro,Pelo Corto,49,35.8,Baño,56,7,350,1,1
+868,PET-0258,Perro,Mestizo,118,24.8,Baño,38,10,450,0,1
+869,PET-0381,Gato,Pelo Largo,107,4.4,Vitaminas,78,5,280,1,0
+870,PET-0478,Gato,Mestizo,148,6.4,Inyeccion/Vacuna,434,1,500,0,1
+871,PET-0185,Perro,Mestizo,34,2.8,Vitaminas,104,4,280,1,0
+872,PET-0303,Perro,Mestizo,45,10.9,Baño,32,11,350,1,0
+873,PET-0494,Perro,Mestizo,113,20.3,Vitaminas,61,6,600,0,0
+874,PET-0164,Perro,Pelo Corto,90,24.2,Baño,69,5,350,0,1
+875,PET-0203,Perro,Mestizo,37,20.3,Inyeccion/Vacuna,424,1,300,0,1
+876,PET-0408,Perro,Pelo Corto,82,21.3,Baño,50,7,350,1,1
+877,PET-0210,Perro,Pelo Corto,89,23.4,Baño,25,15,450,0,0
+878,PET-0101,Perro,Pelo Largo,150,13.1,Baño,39,9,550,1,0
+879,PET-0446,Perro,Pelo Corto,131,3.7,Inyeccion/Vacuna,375,1,300,0,1
+880,PET-0368,Perro,Pelo Largo,32,3.8,Baño,49,7,350,0,1
+881,PET-0239,Perro,Pelo Largo,109,3.4,Inyeccion/Vacuna,461,1,500,0,1
+882,PET-0291,Perro,Mestizo,31,20.3,Baño,16,16,350,1,0
+883,PET-0372,Perro,Pelo Largo,13,13.8,Baño,21,16,450,0,0
+884,PET-0431,Perro,Pelo Largo,52,30.8,Baño,47,8,450,0,1
+885,PET-0280,Gato,Pelo Corto,122,7.4,Inyeccion/Vacuna,349,1,850,0,0
+886,PET-0467,Perro,Mestizo,153,18.6,Inyeccion/Vacuna,428,1,500,0,1
+887,PET-0316,Perro,Pelo Corto,153,20.7,Baño,32,11,550,1,0
+888,PET-0077,Perro,Pelo Corto,140,27.8,Baño,19,16,450,0,0
+889,PET-0151,Perro,Mestizo,14,12.2,Baño,11,16,550,1,0
+890,PET-0396,Perro,Mestizo,92,6.8,Vitaminas,119,3,600,1,1
+891,PET-0496,Gato,Pelo Corto,75,7.4,Baño,45,8,450,0,1
+892,PET-0297,Gato,Pelo Corto,21,2.7,Inyeccion/Vacuna,438,1,300,1,1
+893,PET-0407,Gato,Pelo Largo,73,4.7,Inyeccion/Vacuna,399,1,300,1,1
+894,PET-0287,Perro,Pelo Corto,74,25.5,Baño,10,16,450,1,0
+895,PET-0493,Perro,Pelo Largo,72,20,Baño,45,8,350,1,0
+896,PET-0536,Perro,Mestizo,79,24.5,Inyeccion/Vacuna,292,1,850,0,0
+897,PET-0456,Perro,Pelo Corto,29,21.8,Inyeccion/Vacuna,267,1,300,0,0
+898,PET-0492,Gato,Pelo Corto,131,4.2,Baño,10,16,550,0,0
+899,PET-0009,Perro,Pelo Corto,122,27.6,Baño,10,16,350,1,0
+900,PET-0132,Perro,Pelo Largo,44,20.3,Baño,42,9,550,1,0
+901,PET-0077,Perro,Pelo Largo,9,26.6,Baño,27,14,350,0,0
+902,PET-0131,Perro,Mestizo,14,33.5,Baño,15,16,450,0,0
+903,PET-0412,Perro,Pelo Largo,112,17.8,Baño,38,10,550,0,1
+904,PET-0090,Perro,Pelo Corto,36,17.2,Vitaminas,71,5,600,1,0
+905,PET-0498,Perro,Pelo Corto,24,29.6,Baño,52,7,350,0,1
+906,PET-0354,Gato,Pelo Corto,47,1.9,Baño,59,6,350,0,1
+907,PET-0271,Gato,Mestizo,16,1.8,Baño,34,11,450,0,0
+908,PET-0392,Perro,Pelo Largo,131,34.2,Inyeccion/Vacuna,462,1,300,0,1
+909,PET-0432,Perro,Pelo Largo,62,3.6,Inyeccion/Vacuna,462,1,850,0,1
+910,PET-0472,Perro,Pelo Largo,116,29.1,Baño,39,9,450,1,0
+911,PET-0308,Perro,Pelo Largo,65,29.4,Baño,64,6,550,0,1
+912,PET-0508,Perro,Pelo Largo,53,36.3,Inyeccion/Vacuna,342,1,500,1,0
+913,PET-0055,Perro,Mestizo,70,4.4,Baño,10,16,450,0,0
+914,PET-0037,Perro,Mestizo,68,23.7,Baño,14,16,450,0,0
+915,PET-0055,Perro,Pelo Largo,84,17.7,Baño,27,14,350,0,0
+916,PET-0524,Perro,Pelo Corto,3,14.2,Baño,46,8,450,1,0
+917,PET-0463,Perro,Mestizo,79,5.7,Baño,20,16,350,1,0
+918,PET-0478,Gato,Pelo Corto,29,3.3,Inyeccion/Vacuna,339,1,300,0,0
+919,PET-0211,Gato,Mestizo,55,2.3,Vitaminas,67,5,600,1,0
+920,PET-0226,Perro,Pelo Largo,68,6.2,Baño,28,13,350,0,0
+921,PET-0007,Gato,Mestizo,103,4.2,Inyeccion/Vacuna,460,1,850,0,1
+922,PET-0540,Perro,Mestizo,121,28.7,Baño,43,8,350,0,1
+923,PET-0212,Gato,Pelo Largo,154,3,Baño,29,13,350,1,0
+924,PET-0189,Gato,Mestizo,49,3.3,Vitaminas,141,3,280,0,1
+925,PET-0075,Perro,Pelo Corto,48,17,Vitaminas,105,3,280,0,1
+926,PET-0114,Perro,Mestizo,22,36.3,Baño,40,9,450,0,1
+927,PET-0151,Perro,Mestizo,93,33.2,Baño,55,7,550,0,1
+928,PET-0436,Perro,Mestizo,122,13,Vitaminas,94,4,280,0,0
+929,PET-0084,Perro,Mestizo,117,8.2,Vitaminas,132,3,280,0,1
+930,PET-0212,Perro,Pelo Corto,155,18,Vitaminas,130,3,600,0,1
+931,PET-0461,Perro,Pelo Corto,151,16.8,Baño,35,10,350,1,0
+932,PET-0177,Gato,Pelo Corto,150,3.4,Baño,17,16,550,0,0
+933,PET-0312,Gato,Mestizo,2,5.6,Baño,38,10,550,0,1
+934,PET-0159,Perro,Pelo Corto,78,29.1,Baño,55,7,450,0,1
+935,PET-0186,Perro,Mestizo,86,20.6,Inyeccion/Vacuna,429,1,500,0,1
+936,PET-0471,Perro,Pelo Largo,47,6.2,Baño,63,6,550,1,1
+937,PET-0309,Perro,Mestizo,138,33,Baño,30,12,350,0,0
+938,PET-0246,Gato,Pelo Largo,146,6.8,Inyeccion/Vacuna,426,1,500,1,1
+939,PET-0384,Perro,Mestizo,48,37,Baño,22,16,350,1,0
+940,PET-0042,Perro,Pelo Largo,60,6.7,Baño,41,9,450,1,0
+941,PET-0285,Perro,Pelo Largo,55,36.5,Inyeccion/Vacuna,446,1,850,0,1
+942,PET-0300,Perro,Pelo Corto,87,5.7,Inyeccion/Vacuna,434,1,500,0,1
+943,PET-0436,Perro,Pelo Largo,13,10.7,Vitaminas,108,3,280,0,1
+944,PET-0369,Gato,Pelo Corto,7,4,Baño,33,11,350,1,0
+945,PET-0486,Perro,Mestizo,54,27.5,Vitaminas,75,5,600,0,0
+946,PET-0436,Perro,Pelo Largo,145,32.7,Inyeccion/Vacuna,366,1,500,0,1
+947,PET-0428,Perro,Pelo Corto,91,17.9,Baño,18,16,550,0,0
+948,PET-0181,Gato,Pelo Largo,6,5.1,Baño,32,11,550,1,0
+949,PET-0340,Gato,Mestizo,74,2.5,Inyeccion/Vacuna,271,1,500,1,0
+950,PET-0491,Perro,Mestizo,15,24.9,Baño,18,16,350,0,0
+951,PET-0495,Perro,Mestizo,107,32.5,Inyeccion/Vacuna,431,1,850,0,1
+952,PET-0163,Perro,Pelo Corto,53,13,Baño,49,7,550,0,1
+953,PET-0456,Perro,Mestizo,117,15.1,Baño,33,11,550,0,0
+954,PET-0092,Gato,Pelo Largo,27,5.2,Baño,38,10,550,1,0
+955,PET-0105,Perro,Mestizo,54,34.5,Inyeccion/Vacuna,391,1,850,1,1
+956,PET-0439,Perro,Pelo Corto,110,37.2,Baño,44,8,550,0,1
+957,PET-0498,Perro,Mestizo,30,34.5,Vitaminas,115,3,280,0,1
+958,PET-0328,Perro,Mestizo,20,7,Vitaminas,64,6,600,1,0
+959,PET-0541,Perro,Pelo Largo,48,31.7,Vitaminas,31,12,280,1,0
+960,PET-0509,Gato,Pelo Largo,137,6.4,Inyeccion/Vacuna,318,1,300,1,0
+961,PET-0251,Perro,Pelo Largo,24,37.7,Vitaminas,100,4,400,1,0
+962,PET-0191,Perro,Pelo Largo,118,19.3,Baño,52,7,450,0,1
+963,PET-0047,Perro,Pelo Largo,107,22.2,Inyeccion/Vacuna,394,1,500,1,1
+964,PET-0251,Perro,Mestizo,54,21.3,Vitaminas,121,3,280,1,1
+965,PET-0064,Perro,Mestizo,97,13.9,Baño,24,15,550,1,0
+966,PET-0320,Perro,Mestizo,6,5.2,Baño,36,10,550,0,1
+967,PET-0524,Perro,Mestizo,17,34.3,Inyeccion/Vacuna,383,1,850,1,1
+968,PET-0292,Perro,Pelo Corto,18,31,Baño,26,14,550,0,0
+969,PET-0029,Perro,Mestizo,103,7.5,Vitaminas,72,5,400,0,0
+970,PET-0437,Perro,Pelo Corto,21,30.1,Baño,34,11,350,0,0
+971,PET-0047,Perro,Pelo Corto,113,24.7,Baño,47,8,550,0,1
+972,PET-0417,Gato,Mestizo,121,4,Vitaminas,77,5,280,0,0
+973,PET-0451,Gato,Pelo Largo,112,4.2,Baño,34,11,550,0,0
+974,PET-0074,Perro,Mestizo,2,33,Baño,58,6,350,1,1
+975,PET-0053,Perro,Pelo Corto,59,27.4,Vitaminas,89,4,280,1,0
+976,PET-0233,Perro,Pelo Largo,94,21.9,Baño,38,10,550,1,0
+977,PET-0200,Perro,Mestizo,7,24.1,Vitaminas,101,4,400,0,1
+978,PET-0549,Perro,Pelo Largo,109,5.7,Inyeccion/Vacuna,368,1,850,1,0
+979,PET-0097,Perro,Mestizo,104,19.3,Inyeccion/Vacuna,480,1,500,0,1
+980,PET-0049,Perro,Mestizo,51,9.4,Baño,42,9,550,0,1
+981,PET-0522,Perro,Pelo Corto,119,9.9,Baño,14,16,450,0,0
+982,PET-0040,Gato,Pelo Corto,111,4.5,Vitaminas,150,2,600,1,1
+983,PET-0153,Perro,Mestizo,89,34.8,Inyeccion/Vacuna,396,1,500,0,1
+984,PET-0106,Perro,Mestizo,21,16.8,Inyeccion/Vacuna,357,1,300,0,0
+985,PET-0211,Gato,Pelo Largo,15,4.4,Inyeccion/Vacuna,460,1,850,0,1
+986,PET-0202,Perro,Mestizo,134,25.5,Baño,26,14,450,0,0
+987,PET-0433,Perro,Pelo Largo,41,33.4,Baño,63,6,350,1,1
+988,PET-0147,Perro,Pelo Corto,35,29.1,Baño,39,9,550,1,0
+989,PET-0499,Perro,Mestizo,125,33.3,Baño,53,7,550,0,1
+990,PET-0282,Gato,Mestizo,46,3.3,Baño,84,4,450,0,1
+991,PET-0310,Gato,Mestizo,81,2,Inyeccion/Vacuna,390,1,850,0,1
+992,PET-0051,Perro,Mestizo,72,7.5,Baño,36,10,550,1,0
+993,PET-0495,Perro,Pelo Corto,79,14.9,Baño,21,16,450,0,0
+994,PET-0409,Perro,Pelo Corto,79,16.3,Baño,36,10,350,0,1
+995,PET-0273,Perro,Pelo Largo,34,20.7,Inyeccion/Vacuna,317,1,850,0,0
+996,PET-0458,Perro,Mestizo,34,35.5,Vitaminas,99,4,400,0,1
+997,PET-0120,Gato,Pelo Corto,45,2.6,Vitaminas,191,2,400,0,1
+998,PET-0046,Perro,Pelo Largo,21,7.3,Inyeccion/Vacuna,387,1,500,0,1
+999,PET-0243,Gato,Mestizo,112,5.4,Baño,29,13,550,0,0
+1000,PET-0311,Perro,Mestizo,8,15.2,Vitaminas,98,4,280,0,1
+1001,PET-0331,Perro,Pelo Corto,25,12.8,Baño,31,12,450,1,0
+1002,PET-0011,Perro,Mestizo,71,24.3,Baño,53,7,450,0,1
+1003,PET-0424,Gato,Mestizo,113,2.9,Inyeccion/Vacuna,374,1,850,0,1
+1004,PET-0048,Gato,Pelo Corto,105,3.6,Inyeccion/Vacuna,476,1,300,1,1
+1005,PET-0377,Gato,Mestizo,55,3.2,Baño,33,11,450,1,0
+1006,PET-0008,Perro,Mestizo,39,32.3,Baño,34,11,350,0,0
+1007,PET-0526,Perro,Mestizo,75,21.1,Vitaminas,78,5,280,1,0
+1008,PET-0370,Gato,Mestizo,81,5.1,Baño,32,11,550,0,0
+1009,PET-0440,Perro,Pelo Corto,33,21.1,Baño,11,16,550,1,0
+1010,PET-0484,Perro,Pelo Largo,46,22.2,Baño,10,16,350,1,0
+1011,PET-0273,Perro,Pelo Corto,62,28.9,Baño,47,8,350,0,1
+1012,PET-0131,Gato,Pelo Largo,54,2.2,Inyeccion/Vacuna,275,1,850,0,0
+1013,PET-0521,Gato,Pelo Largo,129,4.9,Baño,44,8,350,0,1
+1014,PET-0114,Perro,Pelo Corto,77,15.4,Baño,30,12,550,0,0
+1015,PET-0532,Perro,Pelo Corto,28,36.6,Vitaminas,133,3,600,0,1
+1016,PET-0499,Gato,Pelo Corto,63,5.9,Inyeccion/Vacuna,276,1,300,1,0
+1017,PET-0339,Perro,Mestizo,19,29.3,Baño,46,8,550,0,1
+1018,PET-0021,Perro,Pelo Corto,128,29.2,Baño,42,9,450,0,1
+1019,PET-0033,Gato,Pelo Largo,110,6.1,Baño,43,8,450,0,1
+1020,PET-0133,Perro,Mestizo,104,22.8,Vitaminas,138,3,280,0,1
+1021,PET-0026,Perro,Pelo Largo,78,34.2,Vitaminas,107,3,400,0,1
+1022,PET-0364,Perro,Pelo Corto,118,19.4,Inyeccion/Vacuna,233,2,300,0,0
+1023,PET-0092,Gato,Mestizo,105,7.5,Inyeccion/Vacuna,406,1,850,1,1
+1024,PET-0545,Gato,Pelo Largo,50,3.8,Inyeccion/Vacuna,399,1,850,0,1
+1025,PET-0238,Gato,Mestizo,117,4.1,Vitaminas,97,4,600,1,0
+1026,PET-0018,Perro,Pelo Corto,142,34.1,Baño,25,15,450,0,0
+1027,PET-0274,Gato,Pelo Corto,101,3,Baño,32,11,550,1,0
+1028,PET-0289,Gato,Pelo Corto,126,5.8,Inyeccion/Vacuna,467,1,300,1,1
+1029,PET-0027,Perro,Pelo Corto,26,26.6,Baño,24,15,450,0,0
+1030,PET-0434,Gato,Pelo Corto,129,4,Baño,11,16,350,0,0
+1031,PET-0108,Perro,Pelo Largo,101,31.9,Vitaminas,60,6,600,0,0
+1032,PET-0324,Perro,Pelo Corto,147,32.5,Baño,37,10,450,1,0
+1033,PET-0531,Perro,Mestizo,6,22.7,Vitaminas,155,2,400,0,1
+1034,PET-0104,Perro,Pelo Largo,20,16.1,Vitaminas,171,2,400,0,1
+1035,PET-0332,Perro,Pelo Largo,19,35.7,Baño,47,8,550,0,1
+1036,PET-0362,Perro,Pelo Largo,122,17.8,Inyeccion/Vacuna,321,1,500,1,0
+1037,PET-0289,Perro,Pelo Corto,33,21.6,Baño,24,15,550,0,0
+1038,PET-0444,Gato,Mestizo,150,4.9,Baño,51,7,450,0,1
+1039,PET-0037,Perro,Pelo Largo,11,22.6,Vitaminas,144,3,400,0,1
+1040,PET-0348,Perro,Pelo Corto,38,19.2,Vitaminas,85,4,280,0,0
+1041,PET-0043,Perro,Pelo Largo,87,4.2,Inyeccion/Vacuna,465,1,500,0,1
+1042,PET-0126,Gato,Pelo Largo,14,5.6,Baño,34,11,350,0,0
+1043,PET-0009,Perro,Pelo Largo,146,18.3,Vitaminas,126,3,400,1,1
+1044,PET-0526,Perro,Pelo Corto,10,23.4,Baño,55,7,550,1,1
+1045,PET-0131,Gato,Pelo Largo,89,4.4,Inyeccion/Vacuna,291,1,850,1,0
+1046,PET-0325,Perro,Mestizo,47,2.6,Baño,44,8,450,0,1
+1047,PET-0184,Perro,Pelo Corto,137,11.2,Vitaminas,147,2,280,1,1
+1048,PET-0282,Perro,Pelo Largo,120,27.5,Baño,29,13,450,0,0
+1049,PET-0053,Gato,Pelo Corto,20,2.4,Baño,22,16,450,0,0
+1050,PET-0533,Perro,Pelo Largo,95,34.8,Baño,45,8,550,1,0
+1051,PET-0377,Gato,Pelo Corto,27,2.3,Inyeccion/Vacuna,388,1,850,1,1
+1052,PET-0295,Perro,Pelo Corto,47,9.8,Vitaminas,95,4,600,0,0
+1053,PET-0208,Gato,Pelo Corto,119,2.1,Inyeccion/Vacuna,379,1,500,1,1
+1054,PET-0477,Gato,Pelo Corto,47,3.7,Baño,12,16,550,1,0
+1055,PET-0069,Gato,Pelo Corto,15,6.1,Baño,44,8,350,0,1
+1056,PET-0437,Perro,Mestizo,86,33.6,Baño,61,6,550,0,1
+1057,PET-0301,Gato,Pelo Corto,64,6.2,Inyeccion/Vacuna,337,1,850,1,0
+1058,PET-0027,Perro,Pelo Largo,73,9.2,Baño,25,15,450,0,0
+1059,PET-0106,Perro,Pelo Largo,4,12.6,Inyeccion/Vacuna,390,1,300,0,1
+1060,PET-0011,Perro,Mestizo,29,19.4,Inyeccion/Vacuna,550,1,300,1,1
+1061,PET-0216,Gato,Mestizo,126,6.1,Inyeccion/Vacuna,445,1,850,0,1
+1062,PET-0321,Gato,Mestizo,88,4.1,Vitaminas,102,4,600,0,1
+1063,PET-0460,Gato,Pelo Largo,147,3,Vitaminas,106,3,280,0,1
+1064,PET-0526,Perro,Pelo Corto,78,18.1,Inyeccion/Vacuna,451,1,500,0,1
+1065,PET-0160,Perro,Pelo Corto,77,13.1,Baño,24,15,550,1,0
+1066,PET-0464,Gato,Pelo Corto,115,5.4,Vitaminas,123,3,600,1,1
+1067,PET-0522,Perro,Pelo Largo,134,5,Baño,21,16,450,0,0
+1068,PET-0273,Perro,Mestizo,76,30.9,Baño,51,7,350,1,1
+1069,PET-0241,Perro,Pelo Largo,60,20.3,Baño,33,11,350,1,0
+1070,PET-0167,Perro,Pelo Corto,60,28.3,Baño,41,9,350,0,1
+1071,PET-0327,Perro,Mestizo,48,4.9,Baño,32,11,550,1,0
+1072,PET-0529,Perro,Pelo Corto,96,20.3,Baño,48,8,550,0,1
+1073,PET-0273,Perro,Pelo Largo,142,9.4,Vitaminas,99,4,400,0,1
+1074,PET-0376,Perro,Pelo Largo,79,33.8,Baño,70,5,550,0,1
+1075,PET-0375,Gato,Mestizo,114,5.3,Vitaminas,147,2,600,1,1
+1076,PET-0334,Perro,Mestizo,110,36.9,Baño,18,16,450,0,0
+1077,PET-0003,Perro,Mestizo,107,19.5,Vitaminas,110,3,400,1,1
+1078,PET-0243,Perro,Pelo Largo,90,28.3,Vitaminas,127,3,400,1,1
+1079,PET-0051,Perro,Pelo Largo,34,15.7,Vitaminas,91,4,400,0,0
+1080,PET-0350,Gato,Pelo Corto,98,4.6,Vitaminas,141,3,400,0,1
+1081,PET-0174,Gato,Pelo Corto,80,3.3,Baño,54,7,550,0,1
+1082,PET-0116,Perro,Mestizo,17,8.4,Inyeccion/Vacuna,374,1,300,0,1
+1083,PET-0361,Perro,Pelo Largo,45,37.4,Baño,52,7,450,0,1
+1084,PET-0355,Gato,Pelo Corto,121,2.6,Baño,10,16,450,0,0
+1085,PET-0076,Gato,Pelo Corto,135,6.8,Vitaminas,145,3,600,0,1
+1086,PET-0081,Perro,Pelo Corto,109,24.7,Baño,51,7,550,0,1
+1087,PET-0229,Perro,Pelo Corto,144,21.6,Vitaminas,72,5,280,0,0
+1088,PET-0072,Perro,Pelo Largo,5,26,Vitaminas,112,3,600,1,1
+1089,PET-0403,Gato,Pelo Largo,57,3.7,Baño,10,16,550,1,0
+1090,PET-0218,Perro,Pelo Largo,65,22.2,Baño,26,14,550,1,0
+1091,PET-0452,Gato,Pelo Corto,96,2.8,Baño,54,7,550,0,1
+1092,PET-0367,Perro,Mestizo,57,35.9,Inyeccion/Vacuna,379,1,500,0,1
+1093,PET-0312,Perro,Pelo Corto,33,29.6,Vitaminas,102,4,280,1,0
+1094,PET-0298,Perro,Mestizo,117,37,Baño,38,10,450,1,0
+1095,PET-0024,Perro,Pelo Largo,10,3.8,Baño,36,10,550,0,1
+1096,PET-0110,Perro,Pelo Corto,106,12.6,Vitaminas,134,3,400,0,1
+1097,PET-0052,Perro,Mestizo,79,9.4,Inyeccion/Vacuna,342,1,300,0,0
+1098,PET-0290,Perro,Pelo Largo,88,2.9,Baño,44,8,550,1,0
+1099,PET-0444,Gato,Pelo Corto,22,2.1,Baño,20,16,550,0,0
+1100,PET-0467,Perro,Pelo Corto,56,26.6,Inyeccion/Vacuna,424,1,300,0,1
+1101,PET-0259,Perro,Pelo Largo,77,20.3,Baño,33,11,350,1,0
+1102,PET-0324,Gato,Pelo Largo,131,7,Baño,37,10,550,0,1
+1103,PET-0338,Gato,Pelo Largo,142,7,Inyeccion/Vacuna,358,1,300,0,0
+1104,PET-0422,Gato,Pelo Corto,127,5.8,Vitaminas,97,4,280,0,1
+1105,PET-0259,Gato,Pelo Corto,133,7.1,Baño,22,16,350,0,0
+1106,PET-0065,Perro,Pelo Corto,85,15.7,Baño,42,9,550,0,1
+1107,PET-0163,Perro,Mestizo,116,18.7,Baño,46,8,550,0,1
+1108,PET-0164,Gato,Pelo Corto,49,5,Baño,18,16,350,0,0
+1109,PET-0039,Perro,Pelo Corto,124,25,Inyeccion/Vacuna,344,1,500,1,0
+1110,PET-0320,Perro,Pelo Corto,79,15.4,Baño,38,10,550,1,0
+1111,PET-0360,Gato,Mestizo,31,3.7,Vitaminas,87,4,280,0,0
+1112,PET-0269,Perro,Pelo Largo,30,29.4,Inyeccion/Vacuna,366,1,500,0,1
+1113,PET-0324,Perro,Mestizo,137,24.2,Baño,62,6,550,1,1
+1114,PET-0326,Perro,Pelo Largo,141,15.4,Baño,22,16,550,0,0
+1115,PET-0257,Perro,Pelo Largo,42,10,Vitaminas,35,10,400,0,0
+1116,PET-0200,Perro,Mestizo,27,30.1,Inyeccion/Vacuna,344,1,500,0,0
+1117,PET-0438,Perro,Mestizo,51,19.8,Inyeccion/Vacuna,360,1,300,0,0
+1118,PET-0104,Gato,Pelo Corto,3,7.1,Baño,30,12,450,0,0
+1119,PET-0372,Perro,Pelo Largo,56,9.4,Vitaminas,113,3,600,1,1
+1120,PET-0164,Perro,Pelo Largo,105,8.4,Vitaminas,74,5,600,0,0
+1121,PET-0113,Gato,Pelo Corto,15,5.1,Inyeccion/Vacuna,309,1,300,1,0
+1122,PET-0549,Gato,Mestizo,135,4.6,Baño,27,14,450,0,0
+1123,PET-0106,Gato,Pelo Corto,129,2.9,Vitaminas,85,4,400,1,0
+1124,PET-0364,Gato,Pelo Corto,105,6.9,Inyeccion/Vacuna,507,1,500,0,1
+1125,PET-0021,Perro,Mestizo,96,23.1,Baño,61,6,550,0,1
+1126,PET-0129,Perro,Pelo Corto,82,33.6,Baño,12,16,350,0,0
+1127,PET-0483,Perro,Pelo Corto,62,33.3,Baño,10,16,450,0,0
+1128,PET-0199,Perro,Pelo Largo,13,18.5,Baño,36,10,550,1,0
+1129,PET-0521,Perro,Mestizo,14,3,Baño,66,6,350,0,1
+1130,PET-0420,Perro,Mestizo,148,17.6,Inyeccion/Vacuna,419,1,300,0,1
+1131,PET-0226,Gato,Pelo Largo,90,2.6,Baño,37,10,550,0,1
+1132,PET-0209,Perro,Mestizo,96,20.3,Baño,31,12,350,1,0
+1133,PET-0245,Perro,Mestizo,60,25.6,Vitaminas,137,3,600,0,1
+1134,PET-0288,Perro,Pelo Corto,38,8,Baño,40,9,450,1,0
+1135,PET-0066,Perro,Pelo Largo,26,25.5,Baño,63,6,550,1,1
+1136,PET-0153,Perro,Pelo Corto,17,9,Vitaminas,54,7,400,1,0
+1137,PET-0491,Gato,Pelo Largo,88,6.8,Inyeccion/Vacuna,405,1,850,0,1
+1138,PET-0435,Perro,Mestizo,143,14.5,Vitaminas,88,4,280,0,0
+1139,PET-0218,Perro,Pelo Corto,135,20.3,Vitaminas,117,3,600,0,1
+1140,PET-0429,Perro,Pelo Largo,24,4.2,Baño,41,9,450,1,0
+1141,PET-0502,Gato,Pelo Largo,127,5.3,Inyeccion/Vacuna,410,1,300,1,1
+1142,PET-0221,Perro,Mestizo,61,27.5,Baño,52,7,550,0,1
+1143,PET-0435,Perro,Pelo Corto,141,10.6,Inyeccion/Vacuna,463,1,300,1,1
+1144,PET-0280,Perro,Pelo Corto,142,30.7,Baño,67,5,450,0,1
+1145,PET-0092,Perro,Pelo Largo,101,24.9,Inyeccion/Vacuna,380,1,300,0,1
+1146,PET-0524,Gato,Mestizo,104,5.4,Vitaminas,88,4,280,0,0
+1147,PET-0139,Gato,Pelo Largo,135,7.1,Inyeccion/Vacuna,306,1,850,1,0
+1148,PET-0023,Perro,Pelo Corto,64,19.6,Baño,44,8,550,1,0
+1149,PET-0417,Gato,Pelo Largo,39,3.8,Baño,50,7,550,1,1
+1150,PET-0348,Gato,Pelo Corto,129,4.4,Vitaminas,64,6,400,1,0
+1151,PET-0237,Perro,Pelo Corto,51,27.3,Inyeccion/Vacuna,448,1,300,0,1
+1152,PET-0183,Gato,Pelo Corto,41,2.8,Baño,36,10,350,1,0
+1153,PET-0508,Perro,Mestizo,9,9.7,Inyeccion/Vacuna,304,1,300,0,0
+1154,PET-0198,Perro,Pelo Corto,9,10.1,Inyeccion/Vacuna,329,1,850,1,0
+1155,PET-0123,Perro,Pelo Corto,105,2.7,Baño,23,16,450,1,0
+1156,PET-0546,Gato,Pelo Corto,35,2.8,Inyeccion/Vacuna,324,1,500,0,0
+1157,PET-0381,Perro,Mestizo,58,29.1,Vitaminas,122,3,400,0,1
+1158,PET-0515,Gato,Mestizo,23,6.1,Baño,50,7,450,0,1
+1159,PET-0006,Gato,Pelo Corto,88,4.5,Baño,63,6,550,1,1
+1160,PET-0304,Perro,Pelo Largo,41,36.5,Vitaminas,84,4,280,0,0
+1161,PET-0192,Gato,Pelo Largo,87,6.9,Vitaminas,115,3,280,0,1
+1162,PET-0376,Perro,Pelo Largo,134,35.1,Baño,28,13,550,1,0
+1163,PET-0525,Perro,Pelo Largo,96,27.6,Vitaminas,105,3,600,0,1
+1164,PET-0036,Gato,Pelo Corto,14,4.9,Vitaminas,60,6,280,0,0
+1165,PET-0070,Perro,Pelo Largo,29,5.5,Vitaminas,71,5,280,0,0
+1166,PET-0289,Gato,Mestizo,85,2,Baño,50,7,550,0,1
+1167,PET-0105,Gato,Pelo Corto,63,7.4,Inyeccion/Vacuna,290,1,500,1,0
+1168,PET-0313,Perro,Pelo Largo,94,27.9,Baño,47,8,550,0,1
+1169,PET-0055,Perro,Mestizo,88,14.7,Baño,27,14,550,0,0
+1170,PET-0107,Perro,Pelo Corto,25,30.4,Baño,10,16,450,0,0
+1171,PET-0307,Perro,Pelo Corto,99,14.5,Baño,10,16,450,0,0
+1172,PET-0036,Gato,Pelo Largo,8,6.3,Inyeccion/Vacuna,467,1,500,1,1
+1173,PET-0133,Perro,Pelo Largo,38,7.1,Baño,10,16,350,1,0
+1174,PET-0025,Perro,Pelo Largo,69,8.7,Vitaminas,103,4,400,0,1
+1175,PET-0037,Perro,Pelo Largo,87,14.6,Baño,43,8,450,0,1
+1176,PET-0019,Perro,Pelo Largo,134,17,Baño,18,16,450,0,0
+1177,PET-0035,Gato,Mestizo,88,4.5,Inyeccion/Vacuna,346,1,300,0,0
+1178,PET-0363,Perro,Mestizo,16,29.6,Inyeccion/Vacuna,408,1,850,0,1
+1179,PET-0418,Gato,Pelo Largo,124,4.3,Baño,42,9,350,1,0
+1180,PET-0430,Perro,Pelo Corto,108,15,Vitaminas,91,4,400,0,0
+1181,PET-0518,Gato,Pelo Corto,154,2.1,Baño,41,9,350,0,1
+1182,PET-0467,Perro,Pelo Largo,90,4.9,Baño,36,10,350,0,1
+1183,PET-0199,Perro,Pelo Largo,126,36,Inyeccion/Vacuna,321,1,500,0,0
+1184,PET-0546,Gato,Mestizo,114,6.5,Inyeccion/Vacuna,452,1,300,1,1
+1185,PET-0211,Perro,Pelo Corto,138,5.6,Baño,41,9,450,0,1
+1186,PET-0501,Gato,Mestizo,151,3.2,Inyeccion/Vacuna,269,1,500,0,0
+1187,PET-0241,Perro,Pelo Corto,108,15.7,Vitaminas,120,3,400,0,1
+1188,PET-0170,Perro,Pelo Corto,88,30.1,Baño,28,13,350,1,0
+1189,PET-0294,Perro,Mestizo,69,23.7,Vitaminas,96,4,600,0,1
+1190,PET-0315,Perro,Mestizo,16,25.4,Vitaminas,105,3,600,1,0
+1191,PET-0127,Perro,Pelo Largo,66,29.4,Vitaminas,81,5,280,0,0
+1192,PET-0468,Perro,Mestizo,55,6.7,Baño,65,6,350,1,1
+1193,PET-0367,Perro,Mestizo,94,32.1,Vitaminas,60,6,280,1,0
+1194,PET-0021,Perro,Pelo Largo,21,27.5,Baño,38,10,450,0,1
+1195,PET-0316,Perro,Pelo Corto,34,23,Inyeccion/Vacuna,402,1,850,1,1
+1196,PET-0090,Gato,Mestizo,101,6.3,Vitaminas,106,3,600,1,0
+1197,PET-0404,Gato,Pelo Largo,78,7.3,Baño,35,10,450,0,0
+1198,PET-0518,Gato,Pelo Corto,136,4.2,Inyeccion/Vacuna,357,1,850,0,0
+1199,PET-0451,Gato,Pelo Corto,137,4.7,Inyeccion/Vacuna,331,1,850,0,0
+1200,PET-0150,Perro,Pelo Corto,108,20,Inyeccion/Vacuna,330,1,300,1,0
+1201,PET-0446,Gato,Pelo Corto,121,4.9,Baño,55,7,350,1,1
+1202,PET-0080,Perro,Pelo Corto,75,36.4,Baño,31,12,450,1,0
+1203,PET-0017,Perro,Pelo Largo,12,7.1,Vitaminas,168,2,280,1,1
+1204,PET-0138,Perro,Mestizo,32,27.3,Baño,48,8,550,1,1
+1205,PET-0508,Perro,Pelo Corto,13,20.5,Inyeccion/Vacuna,219,2,300,0,0
+1206,PET-0074,Gato,Pelo Corto,125,6.2,Baño,51,7,550,0,1
+1207,PET-0074,Perro,Mestizo,79,35.3,Baño,37,10,550,1,0
+1208,PET-0050,Perro,Mestizo,97,32.7,Baño,17,16,350,0,0
+1209,PET-0010,Perro,Pelo Corto,51,21.1,Baño,57,6,450,0,1
+1210,PET-0103,Gato,Pelo Corto,118,3.8,Inyeccion/Vacuna,353,1,300,1,0
+1211,PET-0388,Perro,Pelo Largo,18,20.3,Baño,30,12,350,0,0
+1212,PET-0385,Perro,Pelo Corto,130,15.4,Baño,43,8,350,0,1
+1213,PET-0299,Perro,Pelo Largo,65,11.6,Baño,55,7,350,0,1
+1214,PET-0339,Gato,Mestizo,133,3.5,Vitaminas,108,3,600,0,1
+1215,PET-0389,Perro,Pelo Largo,88,36.8,Baño,38,10,450,1,0
+1216,PET-0474,Perro,Pelo Largo,17,22.9,Vitaminas,84,4,600,0,0
+1217,PET-0142,Perro,Pelo Largo,64,34.1,Vitaminas,138,3,400,0,1
+1218,PET-0170,Perro,Pelo Largo,77,25.6,Vitaminas,108,3,400,0,1
+1219,PET-0013,Perro,Mestizo,86,19.4,Inyeccion/Vacuna,366,1,850,0,1
+1220,PET-0449,Perro,Mestizo,110,32.8,Inyeccion/Vacuna,359,1,500,0,0
+1221,PET-0174,Gato,Pelo Corto,18,5.1,Inyeccion/Vacuna,441,1,850,0,1
+1222,PET-0132,Perro,Pelo Largo,142,33.3,Baño,34,11,350,0,0
+1223,PET-0540,Perro,Pelo Largo,59,12.9,Baño,53,7,450,0,1
+1224,PET-0269,Gato,Pelo Corto,80,4.4,Baño,30,12,350,0,0
+1225,PET-0251,Perro,Pelo Largo,62,32.9,Inyeccion/Vacuna,423,1,850,1,1
+1226,PET-0370,Perro,Mestizo,114,23.4,Inyeccion/Vacuna,392,1,300,1,1
+1227,PET-0526,Perro,Pelo Largo,122,34.1,Inyeccion/Vacuna,322,1,300,1,0
+1228,PET-0506,Perro,Pelo Corto,35,35.8,Baño,36,10,450,0,1
+1229,PET-0178,Gato,Pelo Corto,71,4.7,Inyeccion/Vacuna,248,1,300,0,0
+1230,PET-0547,Perro,Pelo Largo,18,20.3,Baño,26,14,450,1,0
+1231,PET-0259,Gato,Pelo Largo,21,4.1,Baño,14,16,350,0,0
+1232,PET-0260,Perro,Pelo Corto,60,24.7,Baño,67,5,350,1,1
+1233,PET-0135,Perro,Pelo Largo,70,30.7,Baño,14,16,450,1,0
+1234,PET-0461,Perro,Pelo Largo,103,12.5,Vitaminas,182,2,280,1,1
+1235,PET-0489,Perro,Pelo Corto,121,22.3,Baño,45,8,450,1,0
+1236,PET-0081,Perro,Pelo Largo,146,27.7,Baño,30,12,550,1,0
+1237,PET-0367,Gato,Pelo Largo,58,5.4,Vitaminas,129,3,400,1,1
+1238,PET-0059,Perro,Mestizo,84,31.4,Inyeccion/Vacuna,341,1,500,0,0
+1239,PET-0074,Gato,Pelo Corto,130,3,Vitaminas,62,6,400,1,0
+1240,PET-0239,Perro,Pelo Corto,14,36.2,Baño,39,9,350,0,1
+1241,PET-0129,Gato,Mestizo,7,7.3,Inyeccion/Vacuna,422,1,500,1,1
+1242,PET-0412,Gato,Pelo Corto,98,4.8,Inyeccion/Vacuna,456,1,500,0,1
+1243,PET-0315,Gato,Pelo Largo,95,4.1,Baño,45,8,450,0,1
+1244,PET-0374,Gato,Mestizo,111,4.8,Vitaminas,89,4,400,1,0
+1245,PET-0437,Gato,Pelo Largo,152,6.2,Baño,58,6,450,0,1
+1246,PET-0138,Perro,Pelo Largo,139,3.9,Baño,55,7,550,1,1
+1247,PET-0455,Perro,Pelo Corto,52,29.2,Vitaminas,113,3,600,0,1
+1248,PET-0009,Perro,Pelo Corto,148,21.1,Inyeccion/Vacuna,452,1,500,1,1
+1249,PET-0232,Gato,Pelo Corto,52,5.6,Baño,70,5,450,1,1
+1250,PET-0397,Perro,Pelo Corto,88,4.8,Inyeccion/Vacuna,347,1,850,1,0
+1251,PET-0318,Gato,Pelo Corto,69,6.8,Inyeccion/Vacuna,326,1,850,0,0
+1252,PET-0507,Perro,Pelo Largo,85,23.3,Inyeccion/Vacuna,345,1,500,0,0
+1253,PET-0522,Perro,Pelo Corto,43,12.5,Baño,17,16,350,1,0
+1254,PET-0087,Perro,Pelo Largo,58,34.8,Inyeccion/Vacuna,415,1,500,0,1
+1255,PET-0318,Perro,Pelo Largo,63,13.3,Baño,13,16,350,0,0
+1256,PET-0333,Perro,Pelo Largo,8,18.5,Vitaminas,142,3,400,0,1
+1257,PET-0360,Perro,Pelo Corto,113,20.3,Baño,27,14,350,0,0
+1258,PET-0241,Perro,Pelo Largo,27,6.1,Baño,58,6,350,0,1
+1259,PET-0056,Perro,Pelo Corto,155,35.6,Vitaminas,28,13,600,0,0
+1260,PET-0110,Perro,Mestizo,20,15.8,Baño,32,11,350,0,0
+1261,PET-0049,Perro,Pelo Largo,10,5.4,Baño,18,16,450,1,0
+1262,PET-0016,Gato,Mestizo,62,5,Baño,58,6,350,0,1
+1263,PET-0073,Perro,Pelo Corto,21,23.8,Vitaminas,155,2,600,1,1
+1264,PET-0202,Perro,Pelo Largo,107,20.7,Baño,10,16,350,0,0
+1265,PET-0093,Perro,Mestizo,51,20.3,Inyeccion/Vacuna,431,1,850,0,1
+1266,PET-0033,Perro,Pelo Largo,82,4.5,Baño,54,7,350,0,1
+1267,PET-0419,Perro,Pelo Corto,151,12.6,Baño,42,9,350,0,1
+1268,PET-0203,Perro,Pelo Corto,142,31.6,Baño,46,8,450,0,1
+1269,PET-0312,Perro,Pelo Corto,141,5.3,Baño,45,8,350,1,0
+1270,PET-0469,Perro,Pelo Corto,11,32.9,Baño,51,7,350,0,1
+1271,PET-0394,Perro,Pelo Largo,66,20.3,Baño,21,16,350,1,0
+1272,PET-0211,Gato,Pelo Corto,9,2.8,Inyeccion/Vacuna,452,1,300,0,1
+1273,PET-0156,Gato,Pelo Corto,150,7.4,Vitaminas,111,3,280,0,1
+1274,PET-0322,Perro,Pelo Corto,23,24.2,Baño,40,9,350,0,1
+1275,PET-0435,Perro,Mestizo,19,7.9,Baño,46,8,550,1,0
+1276,PET-0040,Perro,Mestizo,10,4.8,Inyeccion/Vacuna,303,1,300,0,0
+1277,PET-0040,Perro,Mestizo,55,10.2,Baño,14,16,350,1,0
+1278,PET-0453,Gato,Pelo Corto,27,6.9,Baño,36,10,450,0,1
+1279,PET-0190,Perro,Pelo Largo,95,13.6,Inyeccion/Vacuna,472,1,850,0,1
+1280,PET-0015,Perro,Mestizo,101,20.8,Vitaminas,69,5,600,0,0
+1281,PET-0124,Perro,Pelo Corto,27,23.4,Vitaminas,110,3,280,1,1
+1282,PET-0280,Perro,Pelo Largo,35,30.5,Baño,27,14,450,1,0
+1283,PET-0048,Perro,Mestizo,9,20.3,Baño,25,15,350,0,0
+1284,PET-0189,Perro,Mestizo,139,24.1,Vitaminas,120,3,280,1,1
+1285,PET-0304,Perro,Pelo Corto,49,17.1,Baño,49,7,550,0,1
+1286,PET-0105,Perro,Pelo Largo,108,19.3,Vitaminas,81,5,400,1,0
+1287,PET-0369,Perro,Pelo Corto,55,17.2,Vitaminas,146,2,400,1,1
+1288,PET-0501,Perro,Mestizo,120,32.4,Baño,44,8,450,1,0
+1289,PET-0460,Perro,Mestizo,144,10.7,Inyeccion/Vacuna,365,1,850,1,0
+1290,PET-0247,Perro,Pelo Largo,82,2.7,Inyeccion/Vacuna,400,1,300,0,1
+1291,PET-0264,Perro,Pelo Largo,147,25.6,Vitaminas,166,2,400,1,1
+1292,PET-0206,Perro,Mestizo,97,9.7,Baño,49,7,550,0,1
+1293,PET-0507,Perro,Pelo Corto,103,34.1,Baño,27,14,550,0,0
+1294,PET-0530,Perro,Pelo Corto,152,33,Baño,37,10,550,0,1
+1295,PET-0364,Gato,Mestizo,63,4.6,Baño,39,9,450,0,1
+1296,PET-0340,Perro,Pelo Largo,47,6.3,Inyeccion/Vacuna,419,1,850,0,1
+1297,PET-0407,Perro,Pelo Corto,88,20.1,Baño,41,9,550,0,1
+1298,PET-0453,Perro,Pelo Largo,100,24.1,Baño,66,6,450,0,1
+1299,PET-0150,Perro,Pelo Corto,40,12.3,Baño,34,11,450,0,0
+1300,PET-0193,Perro,Mestizo,144,27.9,Vitaminas,53,7,400,1,0
+1301,PET-0147,Perro,Pelo Corto,54,23.6,Baño,41,9,450,0,1
+1302,PET-0406,Gato,Pelo Corto,81,4.2,Baño,31,12,550,1,0
+1303,PET-0183,Perro,Pelo Corto,17,3.4,Baño,15,16,550,0,0
+1304,PET-0106,Perro,Pelo Largo,105,29.1,Inyeccion/Vacuna,337,1,300,0,0
+1305,PET-0236,Perro,Pelo Largo,71,10.1,Baño,32,11,550,0,0
+1306,PET-0179,Gato,Pelo Largo,142,4.3,Inyeccion/Vacuna,448,1,300,0,1
+1307,PET-0432,Perro,Pelo Corto,109,17.4,Inyeccion/Vacuna,291,1,300,0,0
+1308,PET-0401,Gato,Pelo Corto,48,5.4,Baño,43,8,350,0,1
+1309,PET-0525,Perro,Pelo Corto,10,33.5,Inyeccion/Vacuna,513,1,500,0,1
+1310,PET-0540,Gato,Mestizo,35,4.4,Baño,35,10,450,0,0
+1311,PET-0323,Perro,Mestizo,87,15.7,Inyeccion/Vacuna,367,1,850,1,0
+1312,PET-0261,Gato,Pelo Largo,116,4.8,Vitaminas,126,3,280,0,1
+1313,PET-0399,Perro,Mestizo,65,30,Baño,45,8,550,0,1
+1314,PET-0337,Gato,Mestizo,153,5.6,Baño,59,6,550,1,1
+1315,PET-0300,Perro,Pelo Largo,35,9.3,Baño,35,10,550,0,0
+1316,PET-0119,Perro,Pelo Corto,13,20.3,Inyeccion/Vacuna,422,1,300,1,1
+1317,PET-0413,Perro,Pelo Corto,152,9.5,Baño,48,8,350,0,1
+1318,PET-0384,Gato,Mestizo,98,2.8,Vitaminas,94,4,400,0,0
+1319,PET-0480,Perro,Mestizo,122,3.2,Baño,36,10,450,0,1
+1320,PET-0305,Perro,Mestizo,142,24.6,Inyeccion/Vacuna,379,1,300,0,1
+1321,PET-0196,Perro,Pelo Corto,88,26,Baño,19,16,450,0,0
+1322,PET-0333,Perro,Pelo Largo,103,13.5,Vitaminas,93,4,400,1,0
+1323,PET-0020,Gato,Pelo Corto,97,6.1,Baño,60,6,550,0,1
+1324,PET-0433,Perro,Pelo Corto,115,14.6,Vitaminas,136,3,600,0,1
+1325,PET-0426,Gato,Pelo Corto,48,3.6,Baño,29,13,550,0,0
+1326,PET-0229,Perro,Mestizo,59,4.6,Baño,37,10,550,0,1
+1327,PET-0524,Perro,Mestizo,134,35.5,Baño,52,7,550,0,1
+1328,PET-0217,Gato,Pelo Corto,122,6.8,Vitaminas,118,3,600,0,1
+1329,PET-0375,Perro,Pelo Largo,119,38,Baño,49,7,350,0,1
+1330,PET-0036,Perro,Pelo Corto,6,8.6,Vitaminas,121,3,280,0,1
+1331,PET-0028,Perro,Pelo Corto,97,29.9,Baño,41,9,450,0,1
+1332,PET-0372,Perro,Mestizo,22,10.4,Inyeccion/Vacuna,370,1,850,0,1
+1333,PET-0086,Perro,Pelo Largo,153,5.4,Inyeccion/Vacuna,308,1,500,0,0
+1334,PET-0188,Gato,Pelo Corto,129,4.2,Vitaminas,125,3,600,0,1
+1335,PET-0305,Gato,Mestizo,125,5.8,Baño,34,11,350,0,0
+1336,PET-0422,Perro,Mestizo,147,16.8,Baño,13,16,350,1,0
+1337,PET-0080,Perro,Mestizo,22,27.4,Baño,29,13,450,1,0
+1338,PET-0186,Perro,Mestizo,55,22.3,Baño,50,7,450,1,1
+1339,PET-0005,Perro,Pelo Corto,139,32.8,Vitaminas,47,8,280,1,0
+1340,PET-0497,Perro,Pelo Corto,153,13.7,Vitaminas,74,5,280,1,0
+1341,PET-0509,Perro,Mestizo,105,21.1,Inyeccion/Vacuna,388,1,300,1,1
+1342,PET-0002,Perro,Pelo Corto,112,19.7,Baño,59,6,350,1,1
+1343,PET-0217,Gato,Pelo Corto,117,2.9,Vitaminas,134,3,280,1,1
+1344,PET-0537,Gato,Pelo Corto,58,2.1,Baño,60,6,450,1,1
+1345,PET-0257,Gato,Mestizo,129,3.2,Vitaminas,111,3,400,0,1
+1346,PET-0453,Perro,Mestizo,152,7.8,Baño,34,11,450,0,0
+1347,PET-0424,Perro,Pelo Largo,151,23,Baño,50,7,550,1,1
+1348,PET-0324,Perro,Pelo Largo,121,25.8,Baño,24,15,450,0,0
+1349,PET-0499,Gato,Pelo Corto,71,3.2,Vitaminas,75,5,400,1,0
+1350,PET-0197,Perro,Pelo Largo,96,16.4,Inyeccion/Vacuna,310,1,500,0,0
+1351,PET-0504,Gato,Pelo Largo,100,7.1,Baño,54,7,350,0,1
+1352,PET-0272,Perro,Pelo Corto,43,11.3,Baño,25,15,550,1,0
+1353,PET-0018,Perro,Mestizo,152,26.2,Baño,53,7,350,1,1
+1354,PET-0107,Gato,Pelo Largo,71,7.4,Vitaminas,109,3,400,0,1
+1355,PET-0529,Perro,Pelo Largo,3,18.4,Baño,54,7,450,1,1
+1356,PET-0125,Gato,Pelo Corto,153,2.2,Inyeccion/Vacuna,313,1,500,1,0
+1357,PET-0483,Gato,Pelo Corto,146,2,Inyeccion/Vacuna,342,1,850,0,0
+1358,PET-0004,Perro,Pelo Corto,110,18.8,Inyeccion/Vacuna,407,1,850,0,1
+1359,PET-0351,Perro,Mestizo,66,22.7,Baño,31,12,450,0,0
+1360,PET-0351,Perro,Pelo Corto,71,27.1,Inyeccion/Vacuna,230,2,500,0,0
+1361,PET-0228,Gato,Pelo Largo,70,4.7,Vitaminas,63,6,600,0,0
+1362,PET-0016,Perro,Pelo Largo,122,33.7,Baño,21,16,550,0,0
+1363,PET-0425,Perro,Pelo Corto,110,15.2,Vitaminas,73,5,600,0,0
+1364,PET-0464,Perro,Pelo Largo,61,13.1,Inyeccion/Vacuna,420,1,850,1,1
+1365,PET-0246,Gato,Pelo Largo,94,7,Baño,43,8,550,0,1
+1366,PET-0177,Perro,Pelo Corto,13,3.8,Baño,40,9,550,0,1
+1367,PET-0543,Perro,Pelo Largo,104,4,Baño,68,5,350,0,1
+1368,PET-0509,Gato,Pelo Corto,113,4.4,Vitaminas,140,3,400,1,1
+1369,PET-0233,Perro,Pelo Largo,66,26.6,Baño,50,7,550,1,1
+1370,PET-0038,Perro,Pelo Corto,49,25.9,Inyeccion/Vacuna,290,1,850,0,0
+1371,PET-0491,Gato,Pelo Corto,89,4.8,Vitaminas,106,3,280,1,0
+1372,PET-0444,Perro,Pelo Corto,63,32.6,Vitaminas,113,3,280,1,1
+1373,PET-0020,Gato,Pelo Corto,45,2.4,Baño,31,12,550,1,0
+1374,PET-0111,Perro,Pelo Corto,148,33.4,Vitaminas,156,2,280,1,1
+1375,PET-0487,Perro,Mestizo,137,15.3,Baño,38,10,450,0,1
+1376,PET-0089,Gato,Mestizo,56,5.7,Baño,19,16,350,0,0
+1377,PET-0319,Perro,Mestizo,109,27.3,Vitaminas,75,5,400,0,0
+1378,PET-0118,Perro,Pelo Largo,48,11.6,Baño,72,5,550,0,1
+1379,PET-0434,Perro,Pelo Largo,3,22.5,Vitaminas,92,4,600,0,0
+1380,PET-0239,Perro,Pelo Corto,114,21.4,Baño,10,16,450,1,0
+1381,PET-0072,Perro,Pelo Corto,12,7.4,Baño,29,13,450,0,0
+1382,PET-0399,Perro,Pelo Corto,139,23.5,Baño,10,16,350,1,0
+1383,PET-0404,Gato,Pelo Corto,113,3.9,Inyeccion/Vacuna,435,1,300,0,1
+1384,PET-0251,Perro,Pelo Largo,91,4.4,Vitaminas,46,8,280,0,0
+1385,PET-0195,Perro,Pelo Largo,56,36.2,Vitaminas,62,6,280,0,0
+1386,PET-0222,Perro,Mestizo,149,25.3,Baño,38,10,450,0,1
+1387,PET-0182,Gato,Pelo Corto,18,7.3,Baño,54,7,550,1,1
+1388,PET-0256,Perro,Pelo Corto,69,26.5,Inyeccion/Vacuna,375,1,850,1,0
+1389,PET-0088,Gato,Pelo Largo,134,2.8,Baño,19,16,350,0,0
+1390,PET-0492,Perro,Pelo Corto,152,20.7,Baño,40,9,550,1,0
+1391,PET-0336,Perro,Pelo Largo,53,26.5,Vitaminas,90,4,600,1,0
+1392,PET-0538,Perro,Mestizo,139,36.6,Baño,54,7,550,0,1
+1393,PET-0407,Perro,Mestizo,98,11.5,Inyeccion/Vacuna,431,1,850,1,1
+1394,PET-0289,Perro,Pelo Largo,155,33.6,Vitaminas,88,4,600,0,0
+1395,PET-0362,Perro,Mestizo,49,35.3,Baño,49,7,550,0,1
+1396,PET-0441,Gato,Pelo Corto,30,6.6,Baño,42,9,550,1,0
+1397,PET-0030,Perro,Mestizo,28,35.6,Baño,58,6,550,0,1
+1398,PET-0548,Perro,Mestizo,147,16.6,Inyeccion/Vacuna,424,1,850,0,1
+1399,PET-0223,Perro,Pelo Largo,105,36.3,Vitaminas,121,3,280,0,1
+1400,PET-0124,Perro,Pelo Corto,61,27.4,Baño,57,6,350,1,1
+1401,PET-0215,Perro,Pelo Largo,107,4,Baño,38,10,350,1,0
+1402,PET-0118,Perro,Pelo Largo,70,34.7,Vitaminas,81,5,600,0,0
+1403,PET-0227,Perro,Mestizo,115,20.3,Vitaminas,111,3,280,0,1
+1404,PET-0444,Gato,Pelo Corto,22,4.9,Baño,32,11,550,0,0
+1405,PET-0549,Perro,Mestizo,153,22.6,Baño,47,8,350,1,0
+1406,PET-0437,Perro,Mestizo,103,7.8,Baño,38,10,550,0,1
+1407,PET-0012,Gato,Mestizo,132,2.9,Vitaminas,117,3,600,1,1
+1408,PET-0122,Gato,Pelo Corto,96,2.9,Inyeccion/Vacuna,307,1,300,1,0
+1409,PET-0547,Perro,Pelo Largo,106,3,Baño,45,8,450,1,0
+1410,PET-0489,Gato,Pelo Largo,126,3.5,Vitaminas,66,6,280,0,0
+1411,PET-0251,Perro,Pelo Corto,3,2.6,Baño,52,7,550,0,1
+1412,PET-0482,Perro,Pelo Largo,67,17.3,Baño,52,7,450,0,1
+1413,PET-0280,Perro,Pelo Largo,114,28.4,Baño,43,8,450,0,1
+1414,PET-0337,Perro,Pelo Corto,43,30.9,Inyeccion/Vacuna,398,1,300,1,1
+1415,PET-0168,Perro,Mestizo,21,36.1,Baño,34,11,450,0,0
+1416,PET-0328,Gato,Pelo Corto,98,4.4,Vitaminas,86,4,400,0,0
+1417,PET-0246,Perro,Pelo Largo,69,11.5,Baño,37,10,450,1,0
+1418,PET-0301,Perro,Pelo Corto,76,35.3,Baño,67,5,550,0,1
+1419,PET-0200,Perro,Pelo Largo,126,20.3,Baño,41,9,550,0,1
+1420,PET-0500,Gato,Pelo Corto,48,4.2,Vitaminas,64,6,400,1,0
+1421,PET-0013,Perro,Mestizo,6,27.2,Baño,12,16,450,0,0
+1422,PET-0366,Perro,Pelo Corto,50,35.3,Vitaminas,61,6,400,1,0
+1423,PET-0097,Perro,Mestizo,125,27.8,Baño,32,11,350,1,0
+1424,PET-0071,Perro,Pelo Largo,38,15.6,Baño,56,7,550,1,1
+1425,PET-0357,Gato,Pelo Corto,147,5.5,Baño,22,16,550,0,0
+1426,PET-0544,Gato,Pelo Largo,20,2.8,Baño,59,6,350,0,1
+1427,PET-0250,Perro,Pelo Corto,41,16.2,Baño,40,9,350,0,1
+1428,PET-0254,Gato,Pelo Corto,18,7.4,Baño,45,8,550,0,1
+1429,PET-0182,Perro,Mestizo,100,8.4,Vitaminas,118,3,280,1,1
+1430,PET-0166,Gato,Pelo Largo,94,7.1,Vitaminas,122,3,600,1,1
+1431,PET-0004,Perro,Pelo Corto,43,7.2,Baño,31,12,450,0,0
+1432,PET-0463,Perro,Mestizo,124,25.7,Baño,10,16,550,1,0
+1433,PET-0145,Perro,Mestizo,108,31,Baño,29,13,350,1,0
+1434,PET-0165,Perro,Pelo Corto,73,37.6,Baño,24,15,450,0,0
+1435,PET-0344,Perro,Mestizo,66,14.8,Baño,42,9,450,0,1
+1436,PET-0105,Perro,Pelo Corto,110,23.8,Inyeccion/Vacuna,393,1,850,0,1
+1437,PET-0548,Perro,Pelo Largo,54,35.8,Baño,33,11,450,1,0
+1438,PET-0314,Perro,Pelo Corto,136,8.4,Baño,64,6,350,0,1
+1439,PET-0169,Perro,Mestizo,134,28,Baño,28,13,550,1,0
+1440,PET-0520,Perro,Mestizo,25,29.3,Baño,10,16,450,0,0
+1441,PET-0436,Gato,Pelo Corto,29,3.4,Vitaminas,108,3,280,1,1
+1442,PET-0512,Perro,Pelo Corto,63,33.1,Baño,55,7,350,0,1
+1443,PET-0409,Perro,Pelo Largo,18,31.4,Baño,42,9,450,1,0
+1444,PET-0436,Perro,Mestizo,21,3.7,Vitaminas,94,4,400,1,0
+1445,PET-0315,Gato,Pelo Corto,4,5.2,Baño,41,9,350,0,1
+1446,PET-0542,Perro,Pelo Corto,144,4.2,Vitaminas,160,2,280,1,1
+1447,PET-0063,Perro,Mestizo,52,14.4,Vitaminas,78,5,600,1,0
+1448,PET-0032,Gato,Pelo Largo,137,7,Baño,38,10,550,1,0
+1449,PET-0211,Gato,Pelo Largo,142,5.6,Vitaminas,125,3,280,0,1
+1450,PET-0463,Perro,Pelo Largo,4,12,Baño,41,9,450,0,1
+1451,PET-0080,Perro,Pelo Corto,74,34.9,Vitaminas,97,4,600,1,0
+1452,PET-0343,Perro,Pelo Corto,106,15.6,Baño,31,12,350,1,0
+1453,PET-0232,Gato,Pelo Corto,119,4.9,Baño,33,11,350,0,0
+1454,PET-0129,Perro,Pelo Corto,155,13.2,Vitaminas,120,3,600,1,1
+1455,PET-0019,Perro,Mestizo,35,21.4,Inyeccion/Vacuna,408,1,850,0,1
+1456,PET-0357,Gato,Pelo Corto,138,6.5,Inyeccion/Vacuna,505,1,500,1,1
+1457,PET-0419,Perro,Pelo Corto,63,12.2,Vitaminas,58,6,280,0,0
+1458,PET-0081,Perro,Pelo Corto,121,7.2,Baño,64,6,550,0,1
+1459,PET-0118,Perro,Pelo Corto,116,31.6,Baño,34,11,350,0,0
+1460,PET-0494,Perro,Pelo Corto,14,37.9,Baño,36,10,550,0,1
+1461,PET-0492,Perro,Pelo Largo,70,14.2,Baño,50,7,550,0,1
+1462,PET-0225,Perro,Pelo Largo,78,16,Baño,50,7,550,0,1
+1463,PET-0419,Perro,Pelo Corto,2,24.4,Inyeccion/Vacuna,449,1,850,0,1
+1464,PET-0137,Perro,Pelo Corto,90,28,Baño,58,6,550,0,1
+1465,PET-0226,Gato,Pelo Corto,48,1.8,Baño,37,10,550,1,0
+1466,PET-0334,Perro,Mestizo,5,34.6,Baño,58,6,450,0,1
+1467,PET-0229,Gato,Mestizo,11,7.3,Inyeccion/Vacuna,342,1,300,0,0
+1468,PET-0323,Perro,Pelo Corto,29,18.5,Vitaminas,95,4,280,0,0
+1469,PET-0108,Gato,Mestizo,122,4.4,Vitaminas,99,4,280,1,0
+1470,PET-0445,Gato,Pelo Corto,127,2.9,Baño,30,12,450,1,0
+1471,PET-0007,Perro,Pelo Largo,135,30.7,Inyeccion/Vacuna,383,1,850,0,1
+1472,PET-0128,Gato,Pelo Corto,141,2.8,Baño,51,7,550,1,1
+1473,PET-0353,Gato,Pelo Corto,63,2.4,Inyeccion/Vacuna,419,1,500,1,1
+1474,PET-0267,Perro,Pelo Corto,68,19.2,Vitaminas,86,4,600,0,0
+1475,PET-0214,Perro,Mestizo,75,13.7,Baño,27,14,550,1,0
+1476,PET-0247,Perro,Mestizo,96,27.4,Baño,25,15,450,0,0
+1477,PET-0374,Gato,Pelo Corto,144,2.1,Vitaminas,107,3,400,0,1
+1478,PET-0421,Gato,Pelo Largo,37,3.7,Baño,14,16,450,0,0
+1479,PET-0041,Gato,Mestizo,143,4.4,Inyeccion/Vacuna,326,1,850,1,0
+1480,PET-0348,Perro,Pelo Corto,113,12.2,Baño,31,12,550,0,0
+1481,PET-0143,Gato,Mestizo,132,3.5,Baño,53,7,450,0,1
+1482,PET-0141,Perro,Pelo Corto,114,29.7,Baño,36,10,550,0,1
+1483,PET-0107,Perro,Pelo Largo,111,20.3,Baño,53,7,450,0,1
+1484,PET-0033,Perro,Mestizo,115,28.6,Baño,40,9,550,0,1
+1485,PET-0200,Perro,Pelo Corto,68,6.2,Baño,30,12,550,0,0
+1486,PET-0119,Perro,Pelo Corto,127,30.5,Vitaminas,92,4,400,0,0
+1487,PET-0229,Perro,Pelo Corto,87,21.4,Baño,20,16,450,1,0
+1488,PET-0185,Perro,Pelo Largo,20,12.9,Inyeccion/Vacuna,524,1,850,0,1
+1489,PET-0215,Perro,Pelo Largo,70,25.8,Vitaminas,138,3,280,0,1
+1490,PET-0130,Perro,Pelo Corto,11,25.3,Inyeccion/Vacuna,416,1,300,0,1
+1491,PET-0272,Perro,Pelo Largo,142,9.9,Baño,18,16,550,0,0
+1492,PET-0008,Perro,Pelo Corto,129,3.6,Baño,31,12,350,0,0
+1493,PET-0403,Perro,Mestizo,100,17.9,Baño,23,16,550,0,0
+1494,PET-0369,Perro,Mestizo,33,22.7,Vitaminas,108,3,600,1,1
+1495,PET-0537,Perro,Pelo Corto,113,33.6,Inyeccion/Vacuna,324,1,500,0,0
+1496,PET-0053,Perro,Pelo Largo,25,35.5,Baño,27,14,550,0,0
+1497,PET-0247,Perro,Mestizo,36,20.3,Baño,24,15,350,0,0
+1498,PET-0337,Perro,Mestizo,84,29.3,Inyeccion/Vacuna,365,1,500,1,0
+1499,PET-0281,Perro,Pelo Largo,71,18.1,Baño,39,9,450,1,0
+1500,PET-0033,Gato,Pelo Largo,110,5.5,Vitaminas,98,4,600,0,1
+1501,PET-0548,Perro,Pelo Largo,100,9.8,Vitaminas,150,2,280,0,1
+1502,PET-0343,Perro,Mestizo,34,15.7,Inyeccion/Vacuna,428,1,850,1,1
+1503,PET-0239,Perro,Mestizo,57,25,Baño,26,14,450,0,0
+1504,PET-0492,Perro,Pelo Largo,148,3.1,Baño,42,9,450,0,1
+1505,PET-0177,Perro,Mestizo,13,28.1,Vitaminas,83,4,600,0,0
+1506,PET-0044,Perro,Pelo Corto,12,32.2,Inyeccion/Vacuna,356,1,850,0,0
+1507,PET-0304,Perro,Mestizo,71,16.7,Baño,45,8,350,1,0
+1508,PET-0269,Perro,Pelo Corto,141,18.4,Baño,47,8,450,1,0
+1509,PET-0400,Perro,Mestizo,42,32.7,Vitaminas,87,4,280,1,0
+1510,PET-0431,Gato,Pelo Corto,154,5.6,Inyeccion/Vacuna,313,1,850,0,0
+1511,PET-0421,Gato,Pelo Corto,107,2.8,Inyeccion/Vacuna,385,1,300,0,1
+1512,PET-0131,Perro,Pelo Largo,4,14,Inyeccion/Vacuna,406,1,850,0,1
+1513,PET-0410,Gato,Mestizo,4,4.1,Baño,28,13,450,1,0
+1514,PET-0225,Perro,Mestizo,85,22.5,Baño,50,7,550,1,1
+1515,PET-0143,Perro,Mestizo,152,8.3,Vitaminas,124,3,600,0,1
+1516,PET-0540,Perro,Mestizo,108,13.5,Inyeccion/Vacuna,340,1,500,0,0
+1517,PET-0125,Perro,Pelo Largo,135,34.4,Baño,54,7,550,0,1
+1518,PET-0212,Gato,Mestizo,21,6.8,Baño,55,7,550,1,1
+1519,PET-0428,Perro,Pelo Largo,140,37.5,Inyeccion/Vacuna,504,1,500,0,1
+1520,PET-0437,Gato,Pelo Largo,97,7.2,Baño,63,6,550,0,1
+1521,PET-0238,Perro,Pelo Largo,125,35.9,Baño,24,15,350,0,0
+1522,PET-0328,Gato,Pelo Largo,22,4,Vitaminas,132,3,600,0,1
+1523,PET-0119,Perro,Pelo Largo,115,29.9,Vitaminas,131,3,600,1,1
+1524,PET-0046,Perro,Pelo Largo,14,3.2,Vitaminas,94,4,280,1,0
+1525,PET-0084,Perro,Pelo Largo,87,26.3,Baño,44,8,450,1,0
+1526,PET-0352,Perro,Pelo Largo,36,19.2,Vitaminas,48,8,280,1,0
+1527,PET-0013,Perro,Mestizo,48,14.8,Vitaminas,47,8,400,0,0
+1528,PET-0172,Perro,Mestizo,150,33.1,Vitaminas,53,7,280,0,0
+1529,PET-0234,Gato,Pelo Corto,147,6.1,Vitaminas,116,3,280,0,1
+1530,PET-0181,Perro,Pelo Corto,126,3.3,Baño,44,8,450,1,0
+1531,PET-0051,Perro,Pelo Largo,111,24.1,Baño,33,11,450,0,0
+1532,PET-0395,Perro,Mestizo,38,15.6,Baño,63,6,550,1,1
+1533,PET-0429,Perro,Pelo Largo,22,17.3,Baño,52,7,350,0,1
+1534,PET-0274,Perro,Pelo Largo,15,32,Vitaminas,57,6,400,0,0
+1535,PET-0207,Perro,Pelo Largo,92,13.5,Inyeccion/Vacuna,369,1,300,1,0
+1536,PET-0148,Perro,Pelo Largo,61,36,Vitaminas,76,5,280,1,0
+1537,PET-0300,Perro,Pelo Largo,125,8.9,Inyeccion/Vacuna,404,1,300,0,1
+1538,PET-0453,Perro,Pelo Corto,24,26,Baño,37,10,450,0,1
+1539,PET-0549,Perro,Pelo Corto,112,26.4,Baño,24,15,550,1,0
+1540,PET-0383,Perro,Pelo Largo,125,11.5,Baño,63,6,350,1,1
+1541,PET-0534,Perro,Pelo Largo,31,14,Baño,38,10,550,0,1
+1542,PET-0233,Perro,Mestizo,116,32.1,Baño,31,12,450,0,0
+1543,PET-0129,Perro,Pelo Largo,91,29.5,Vitaminas,97,4,280,0,1
+1544,PET-0237,Perro,Pelo Largo,39,14.2,Inyeccion/Vacuna,477,1,300,0,1
+1545,PET-0485,Gato,Pelo Largo,84,2.1,Baño,51,7,550,1,1
+1546,PET-0241,Perro,Pelo Largo,28,4.7,Baño,35,10,350,0,0
+1547,PET-0223,Gato,Pelo Corto,105,2.9,Inyeccion/Vacuna,320,1,850,0,0
+1548,PET-0099,Perro,Pelo Corto,117,19.7,Baño,25,15,550,0,0
+1549,PET-0273,Perro,Pelo Largo,16,5.6,Inyeccion/Vacuna,351,1,300,0,0
+1550,PET-0399,Perro,Pelo Corto,4,32.4,Vitaminas,120,3,600,0,1
+1551,PET-0517,Gato,Pelo Corto,11,4.3,Inyeccion/Vacuna,425,1,300,0,1
+1552,PET-0430,Perro,Pelo Largo,121,36,Baño,27,14,450,0,0
+1553,PET-0523,Gato,Mestizo,146,6.6,Vitaminas,129,3,400,0,1
+1554,PET-0348,Gato,Pelo Largo,129,3.1,Baño,24,15,550,0,0
+1555,PET-0451,Perro,Pelo Largo,12,22.2,Vitaminas,86,4,400,0,0
+1556,PET-0042,Perro,Pelo Corto,134,23.8,Baño,16,16,350,0,0
+1557,PET-0094,Perro,Pelo Largo,70,37.2,Baño,15,16,450,0,0
+1558,PET-0486,Perro,Pelo Corto,65,25.3,Vitaminas,77,5,600,0,0
+1559,PET-0517,Gato,Pelo Corto,15,4.5,Vitaminas,104,4,280,0,1
+1560,PET-0150,Gato,Pelo Largo,51,2.3,Inyeccion/Vacuna,320,1,500,1,0
+1561,PET-0499,Perro,Pelo Largo,155,34.6,Vitaminas,149,2,600,1,1
+1562,PET-0371,Perro,Mestizo,73,30.7,Vitaminas,77,5,400,0,0
+1563,PET-0485,Gato,Pelo Corto,70,2.9,Baño,40,9,550,1,0
+1564,PET-0383,Perro,Pelo Corto,136,26.3,Vitaminas,144,3,400,0,1
+1565,PET-0192,Gato,Mestizo,128,6.6,Vitaminas,107,3,600,0,1
+1566,PET-0221,Perro,Mestizo,17,5.7,Inyeccion/Vacuna,358,1,500,0,0
+1567,PET-0047,Perro,Pelo Corto,79,26.2,Inyeccion/Vacuna,388,1,850,0,1
+1568,PET-0127,Perro,Pelo Corto,102,12.6,Baño,29,13,350,0,0
+1569,PET-0007,Perro,Mestizo,57,25.2,Inyeccion/Vacuna,319,1,300,1,0
+1570,PET-0116,Perro,Mestizo,106,24.1,Baño,47,8,450,1,0
+1571,PET-0366,Perro,Pelo Largo,133,7.9,Baño,29,13,350,0,0
+1572,PET-0046,Perro,Pelo Corto,49,9.8,Vitaminas,133,3,400,0,1
+1573,PET-0393,Gato,Mestizo,18,5,Baño,49,7,550,0,1
+1574,PET-0023,Gato,Pelo Largo,112,5,Vitaminas,109,3,400,0,1
+1575,PET-0131,Perro,Mestizo,71,11.9,Baño,52,7,450,1,1
+1576,PET-0127,Perro,Pelo Corto,81,32.2,Baño,29,13,450,1,0
+1577,PET-0445,Perro,Pelo Largo,94,14.1,Vitaminas,128,3,400,1,1
+1578,PET-0309,Perro,Pelo Corto,39,19.8,Vitaminas,128,3,600,1,1
+1579,PET-0433,Perro,Mestizo,102,35.9,Inyeccion/Vacuna,361,1,850,0,0
+1580,PET-0473,Perro,Pelo Corto,63,10.6,Vitaminas,92,4,280,0,0
+1581,PET-0048,Perro,Pelo Corto,122,16.3,Vitaminas,114,3,600,0,1
+1582,PET-0082,Perro,Mestizo,49,24,Baño,67,5,450,0,1
+1583,PET-0109,Perro,Pelo Corto,11,29.3,Baño,34,11,450,1,0
+1584,PET-0263,Perro,Mestizo,37,34.5,Baño,31,12,450,0,0
+1585,PET-0031,Gato,Pelo Corto,5,7,Vitaminas,140,3,600,0,1
+1586,PET-0358,Perro,Pelo Largo,45,30.1,Vitaminas,107,3,280,1,0
+1587,PET-0480,Perro,Pelo Corto,57,10.6,Baño,50,7,350,1,1
+1588,PET-0189,Perro,Mestizo,43,3.4,Vitaminas,149,2,600,0,1
+1589,PET-0005,Perro,Pelo Largo,115,16.1,Vitaminas,47,8,280,1,0
+1590,PET-0286,Perro,Pelo Largo,142,7.5,Baño,37,10,550,0,1
+1591,PET-0394,Perro,Mestizo,22,27.7,Baño,34,11,450,0,0
+1592,PET-0455,Gato,Pelo Largo,80,2.9,Inyeccion/Vacuna,322,1,500,0,0
+1593,PET-0426,Perro,Pelo Corto,70,4.1,Vitaminas,47,8,280,0,0
+1594,PET-0027,Perro,Pelo Corto,71,32.2,Inyeccion/Vacuna,284,1,500,0,0
+1595,PET-0127,Gato,Pelo Corto,68,4.4,Baño,39,9,350,0,1
+1596,PET-0135,Perro,Pelo Corto,49,17.8,Inyeccion/Vacuna,347,1,300,1,0
+1597,PET-0535,Perro,Pelo Largo,37,26.2,Baño,25,15,350,1,0
+1598,PET-0331,Perro,Pelo Corto,150,17.7,Baño,39,9,350,0,1
+1599,PET-0392,Perro,Pelo Corto,28,18.2,Inyeccion/Vacuna,338,1,850,1,0
+1600,PET-0008,Gato,Pelo Largo,73,4.2,Baño,57,6,450,0,1
+1601,PET-0261,Perro,Pelo Largo,102,16.8,Vitaminas,86,4,400,0,0
+1602,PET-0199,Perro,Pelo Corto,97,29.7,Baño,60,6,350,1,1
+1603,PET-0386,Perro,Pelo Largo,129,35,Vitaminas,104,4,600,0,1
+1604,PET-0472,Perro,Pelo Largo,27,17.2,Inyeccion/Vacuna,340,1,300,0,0
+1605,PET-0179,Perro,Pelo Largo,67,17.5,Baño,27,14,550,1,0
+1606,PET-0450,Perro,Pelo Largo,141,27.4,Vitaminas,150,2,400,0,1
+1607,PET-0240,Perro,Mestizo,23,36,Baño,48,8,450,1,1
+1608,PET-0524,Gato,Mestizo,18,2.4,Vitaminas,82,4,400,0,0
+1609,PET-0183,Perro,Mestizo,8,18.1,Baño,39,9,450,0,1
+1610,PET-0358,Perro,Mestizo,108,30.8,Baño,10,16,350,0,0
+1611,PET-0376,Gato,Pelo Corto,69,4.3,Baño,18,16,450,0,0
+1612,PET-0538,Perro,Pelo Largo,129,6.4,Baño,26,14,350,0,0
+1613,PET-0082,Perro,Pelo Corto,38,24.8,Inyeccion/Vacuna,333,1,500,1,0
+1614,PET-0358,Perro,Mestizo,39,9.1,Baño,56,7,450,0,1
+1615,PET-0185,Perro,Pelo Corto,97,20.6,Baño,10,16,550,0,0
+1616,PET-0288,Perro,Pelo Largo,140,21.3,Baño,16,16,450,0,0
+1617,PET-0062,Gato,Mestizo,2,5.8,Baño,44,8,350,0,1
+1618,PET-0507,Perro,Mestizo,154,18.9,Vitaminas,111,3,400,1,1
+1619,PET-0462,Perro,Mestizo,43,12.4,Inyeccion/Vacuna,359,1,500,1,0
+1620,PET-0030,Gato,Pelo Corto,153,3.1,Baño,68,5,350,1,1
+1621,PET-0031,Perro,Pelo Corto,64,33.5,Inyeccion/Vacuna,417,1,850,0,1
+1622,PET-0293,Perro,Pelo Largo,82,8.6,Vitaminas,141,3,600,0,1
+1623,PET-0173,Perro,Pelo Largo,9,17.6,Baño,37,10,550,0,1
+1624,PET-0128,Gato,Mestizo,28,5.9,Vitaminas,88,4,600,1,0
+1625,PET-0086,Perro,Pelo Largo,53,20.3,Vitaminas,89,4,400,0,0
+1626,PET-0315,Perro,Pelo Largo,147,19.3,Vitaminas,132,3,600,0,1
+1627,PET-0028,Perro,Pelo Largo,92,15,Inyeccion/Vacuna,426,1,300,0,1
+1628,PET-0122,Perro,Mestizo,87,15.3,Baño,34,11,350,1,0
+1629,PET-0251,Perro,Mestizo,17,32.8,Inyeccion/Vacuna,408,1,500,1,1
+1630,PET-0403,Perro,Pelo Corto,67,22.2,Inyeccion/Vacuna,437,1,500,1,1
+1631,PET-0443,Gato,Mestizo,6,4.3,Baño,29,13,550,0,0
+1632,PET-0272,Perro,Pelo Largo,83,34.3,Vitaminas,94,4,400,1,0
+1633,PET-0113,Perro,Pelo Corto,132,34.5,Baño,44,8,550,0,1
+1634,PET-0394,Gato,Pelo Corto,119,3,Inyeccion/Vacuna,272,1,850,1,0
+1635,PET-0019,Gato,Pelo Corto,82,3.3,Vitaminas,118,3,600,1,1
+1636,PET-0465,Perro,Pelo Corto,71,3.4,Baño,21,16,550,1,0
+1637,PET-0191,Perro,Mestizo,116,20.3,Baño,52,7,450,1,1
+1638,PET-0493,Perro,Pelo Largo,8,34.3,Vitaminas,169,2,280,0,1
+1639,PET-0163,Gato,Pelo Corto,51,2.9,Baño,27,14,350,0,0
+1640,PET-0295,Gato,Pelo Corto,143,6.1,Baño,17,16,550,0,0
+1641,PET-0073,Perro,Pelo Largo,112,13.2,Baño,35,10,450,0,0
+1642,PET-0309,Gato,Mestizo,48,5.6,Baño,34,11,450,0,0
+1643,PET-0302,Perro,Pelo Corto,113,18.1,Baño,47,8,550,0,1
+1644,PET-0308,Perro,Pelo Corto,44,28.3,Baño,41,9,350,1,0
+1645,PET-0124,Perro,Mestizo,92,34.3,Baño,33,11,550,0,0
+1646,PET-0261,Gato,Pelo Corto,30,1.9,Vitaminas,107,3,600,1,0
+1647,PET-0195,Perro,Pelo Corto,129,9.8,Vitaminas,71,5,600,1,0
+1648,PET-0351,Gato,Pelo Largo,134,7.3,Baño,50,7,550,0,1
+1649,PET-0489,Gato,Pelo Largo,97,6.7,Baño,62,6,350,0,1
+1650,PET-0200,Perro,Mestizo,118,7.8,Vitaminas,69,5,600,0,0
+1651,PET-0508,Perro,Mestizo,71,5.7,Baño,14,16,550,1,0
+1652,PET-0446,Perro,Pelo Corto,131,22.5,Baño,31,12,450,0,0
+1653,PET-0080,Perro,Mestizo,71,6.5,Baño,19,16,350,0,0
+1654,PET-0469,Perro,Pelo Largo,111,7.4,Inyeccion/Vacuna,303,1,500,1,0
+1655,PET-0442,Perro,Pelo Largo,133,13.2,Inyeccion/Vacuna,295,1,500,0,0
+1656,PET-0272,Gato,Pelo Corto,57,4.9,Inyeccion/Vacuna,368,1,300,1,0
+1657,PET-0343,Perro,Pelo Largo,90,24,Vitaminas,92,4,280,0,0
+1658,PET-0124,Perro,Pelo Corto,138,31.5,Vitaminas,116,3,600,1,1
+1659,PET-0223,Perro,Pelo Corto,132,29.5,Baño,29,13,450,1,0
+1660,PET-0490,Perro,Mestizo,101,11.8,Vitaminas,68,5,400,1,0
+1661,PET-0297,Perro,Pelo Corto,130,11.2,Baño,37,10,550,0,1
+1662,PET-0119,Perro,Pelo Corto,58,36.8,Vitaminas,73,5,280,0,0
+1663,PET-0076,Gato,Mestizo,145,3.1,Inyeccion/Vacuna,410,1,500,1,1
+1664,PET-0258,Perro,Pelo Largo,52,33.7,Vitaminas,55,7,400,0,0
+1665,PET-0532,Gato,Pelo Largo,113,7.3,Baño,10,16,450,0,0
+1666,PET-0351,Gato,Mestizo,105,6.8,Baño,13,16,350,1,0
+1667,PET-0277,Perro,Mestizo,128,14.7,Vitaminas,92,4,280,0,0
+1668,PET-0255,Gato,Mestizo,56,3.5,Vitaminas,96,4,280,0,1
+1669,PET-0264,Perro,Pelo Largo,2,27.6,Inyeccion/Vacuna,388,1,300,1,1
+1670,PET-0029,Gato,Pelo Largo,91,4.8,Baño,29,13,450,0,0
+1671,PET-0467,Perro,Pelo Largo,54,13.8,Inyeccion/Vacuna,329,1,500,0,0
+1672,PET-0035,Gato,Pelo Corto,74,4.9,Vitaminas,147,2,600,1,1
+1673,PET-0294,Gato,Pelo Largo,109,1.8,Inyeccion/Vacuna,450,1,500,1,1
+1674,PET-0203,Gato,Pelo Corto,151,3.6,Vitaminas,134,3,280,0,1
+1675,PET-0068,Gato,Mestizo,9,3.1,Vitaminas,114,3,280,1,1
+1676,PET-0131,Perro,Pelo Largo,43,18.8,Vitaminas,116,3,280,1,1
+1677,PET-0111,Perro,Pelo Largo,26,7.2,Vitaminas,80,5,600,0,0
+1678,PET-0524,Perro,Pelo Corto,39,26.1,Inyeccion/Vacuna,388,1,500,0,1
+1679,PET-0288,Perro,Mestizo,86,20.3,Baño,23,16,350,0,0
+1680,PET-0043,Perro,Pelo Corto,153,17.9,Baño,22,16,450,1,0
+1681,PET-0294,Perro,Mestizo,25,9.5,Inyeccion/Vacuna,282,1,500,1,0
+1682,PET-0285,Gato,Pelo Corto,61,4.9,Vitaminas,117,3,400,0,1
+1683,PET-0019,Perro,Mestizo,112,20.3,Vitaminas,109,3,400,1,1
+1684,PET-0507,Gato,Pelo Corto,67,5.3,Baño,33,11,350,1,0
+1685,PET-0547,Perro,Pelo Corto,143,4.3,Baño,31,12,350,0,0
+1686,PET-0048,Gato,Mestizo,54,4.9,Inyeccion/Vacuna,270,1,500,1,0
+1687,PET-0219,Gato,Pelo Largo,107,7.1,Vitaminas,112,3,280,0,1
+1688,PET-0188,Perro,Pelo Corto,97,27.7,Baño,33,11,350,1,0
+1689,PET-0031,Perro,Pelo Largo,40,20.3,Baño,51,7,350,0,1
+1690,PET-0259,Gato,Pelo Largo,43,3.5,Inyeccion/Vacuna,388,1,850,0,1
+1691,PET-0344,Perro,Mestizo,112,20.6,Baño,48,8,350,1,1
+1692,PET-0308,Perro,Pelo Corto,105,19,Inyeccion/Vacuna,379,1,300,0,1
+1693,PET-0071,Perro,Mestizo,78,36.3,Baño,40,9,350,1,0
+1694,PET-0307,Perro,Pelo Largo,9,36,Vitaminas,132,3,280,0,1
+1695,PET-0099,Perro,Pelo Largo,27,30.2,Inyeccion/Vacuna,368,1,850,1,0
+1696,PET-0021,Perro,Pelo Largo,141,23.9,Vitaminas,119,3,280,0,1
+1697,PET-0006,Perro,Mestizo,44,18.7,Baño,31,12,450,0,0
+1698,PET-0231,Perro,Pelo Corto,111,15.1,Vitaminas,101,4,400,1,0
+1699,PET-0082,Gato,Mestizo,101,5,Baño,61,6,350,1,1
+1700,PET-0217,Perro,Pelo Largo,64,20.3,Baño,47,8,450,1,0
+1701,PET-0335,Gato,Pelo Corto,50,3.7,Inyeccion/Vacuna,347,1,850,1,0
+1702,PET-0459,Perro,Pelo Corto,116,20.3,Inyeccion/Vacuna,405,1,850,0,1
+1703,PET-0087,Perro,Pelo Largo,138,4.2,Vitaminas,66,6,600,0,0
+1704,PET-0515,Perro,Mestizo,66,36.1,Baño,34,11,450,0,0
+1705,PET-0513,Perro,Mestizo,72,13.6,Baño,23,16,350,0,0
+1706,PET-0478,Perro,Mestizo,8,18.2,Baño,44,8,550,1,0
+1707,PET-0498,Perro,Mestizo,81,6.6,Vitaminas,99,4,280,1,0
+1708,PET-0449,Perro,Pelo Largo,68,32.2,Inyeccion/Vacuna,397,1,500,0,1
+1709,PET-0260,Perro,Pelo Largo,139,3.5,Vitaminas,128,3,600,1,1
+1710,PET-0537,Perro,Mestizo,102,32.1,Inyeccion/Vacuna,352,1,500,1,0
+1711,PET-0200,Perro,Pelo Largo,96,7.5,Baño,31,12,450,1,0
+1712,PET-0463,Perro,Mestizo,88,34,Baño,37,10,450,0,1
+1713,PET-0094,Gato,Pelo Corto,92,6.7,Baño,25,15,350,0,0
+1714,PET-0352,Perro,Pelo Corto,104,8.3,Baño,37,10,350,1,0
+1715,PET-0108,Perro,Mestizo,127,22.6,Baño,38,10,450,1,0
+1716,PET-0355,Gato,Pelo Corto,114,6.7,Inyeccion/Vacuna,393,1,850,0,1
+1717,PET-0469,Perro,Pelo Largo,5,8.8,Baño,44,8,450,1,0
+1718,PET-0095,Perro,Pelo Largo,89,33,Inyeccion/Vacuna,283,1,850,0,0
+1719,PET-0091,Gato,Pelo Corto,152,3.8,Baño,18,16,550,0,0
+1720,PET-0044,Perro,Pelo Largo,4,16.6,Inyeccion/Vacuna,309,1,500,1,0
+1721,PET-0456,Perro,Pelo Largo,92,8.5,Vitaminas,107,3,400,0,1
+1722,PET-0384,Perro,Mestizo,4,16.1,Inyeccion/Vacuna,362,1,850,0,0
+1723,PET-0023,Perro,Mestizo,82,33.4,Baño,10,16,450,0,0
+1724,PET-0023,Perro,Pelo Largo,139,15.4,Vitaminas,163,2,400,0,1
+1725,PET-0234,Perro,Pelo Corto,95,36.3,Inyeccion/Vacuna,260,1,500,0,0
+1726,PET-0311,Perro,Mestizo,127,36.1,Baño,38,10,350,0,1
+1727,PET-0417,Perro,Pelo Largo,114,7.6,Baño,46,8,350,1,0
+1728,PET-0333,Gato,Pelo Corto,150,4.3,Baño,27,14,550,1,0
+1729,PET-0103,Gato,Pelo Corto,101,4.4,Inyeccion/Vacuna,418,1,300,0,1
+1730,PET-0500,Perro,Pelo Corto,54,16.4,Vitaminas,74,5,400,0,0
+1731,PET-0483,Perro,Pelo Largo,88,2.7,Vitaminas,110,3,600,1,1
+1732,PET-0189,Perro,Mestizo,90,12.2,Baño,10,16,550,1,0
+1733,PET-0460,Perro,Pelo Corto,55,23.7,Baño,55,7,350,0,1
+1734,PET-0189,Perro,Pelo Corto,21,30.9,Inyeccion/Vacuna,380,1,300,0,1
+1735,PET-0351,Perro,Pelo Largo,114,7.2,Baño,14,16,450,0,0
+1736,PET-0114,Gato,Pelo Largo,50,2,Vitaminas,123,3,600,0,1
+1737,PET-0104,Perro,Pelo Corto,136,35.2,Inyeccion/Vacuna,477,1,850,0,1
+1738,PET-0508,Perro,Mestizo,30,29.2,Baño,24,15,550,1,0
+1739,PET-0345,Perro,Mestizo,49,23.4,Vitaminas,98,4,280,1,0
+1740,PET-0021,Perro,Pelo Corto,14,29.8,Baño,30,12,450,1,0
+1741,PET-0387,Gato,Mestizo,4,4,Vitaminas,81,5,400,0,0
+1742,PET-0209,Gato,Pelo Largo,3,3.8,Baño,24,15,450,1,0
+1743,PET-0483,Gato,Mestizo,17,3.9,Vitaminas,85,4,280,0,0
+1744,PET-0473,Perro,Pelo Largo,95,11.2,Baño,29,13,550,0,0
+1745,PET-0393,Perro,Pelo Largo,103,28.4,Baño,32,11,450,1,0
+1746,PET-0516,Perro,Pelo Largo,135,17.4,Vitaminas,92,4,400,0,0
+1747,PET-0188,Perro,Pelo Corto,46,37.3,Baño,49,7,450,0,1
+1748,PET-0346,Perro,Pelo Corto,72,14.9,Vitaminas,125,3,400,0,1
+1749,PET-0352,Gato,Mestizo,134,4.5,Baño,14,16,450,1,0
+1750,PET-0541,Perro,Mestizo,57,35.6,Vitaminas,87,4,280,0,0
+1751,PET-0047,Perro,Mestizo,128,11.1,Baño,56,7,450,1,1
+1752,PET-0077,Perro,Mestizo,33,30.8,Vitaminas,113,3,400,1,1
+1753,PET-0343,Perro,Pelo Largo,50,17.9,Baño,43,8,450,1,0
+1754,PET-0191,Perro,Pelo Corto,14,35.1,Baño,41,9,550,0,1
+1755,PET-0543,Gato,Mestizo,26,5,Baño,34,11,350,0,0
+1756,PET-0036,Gato,Pelo Corto,61,6.9,Vitaminas,103,4,600,0,1
+1757,PET-0424,Gato,Pelo Largo,60,7.3,Baño,31,12,450,0,0
+1758,PET-0351,Perro,Pelo Largo,59,10.6,Inyeccion/Vacuna,431,1,300,1,1
+1759,PET-0188,Perro,Pelo Corto,21,9.6,Inyeccion/Vacuna,356,1,850,0,0
+1760,PET-0527,Perro,Mestizo,134,17.6,Baño,36,10,450,1,0
+1761,PET-0334,Perro,Pelo Largo,58,29.3,Vitaminas,127,3,280,0,1
+1762,PET-0483,Gato,Mestizo,55,4.4,Baño,33,11,550,1,0
+1763,PET-0216,Perro,Pelo Corto,113,26.9,Baño,36,10,450,0,1
+1764,PET-0158,Perro,Pelo Largo,87,12.5,Vitaminas,94,4,600,0,0
+1765,PET-0241,Perro,Pelo Corto,38,19.6,Vitaminas,102,4,280,1,0
+1766,PET-0296,Perro,Pelo Largo,85,4.1,Vitaminas,95,4,400,0,0
+1767,PET-0462,Gato,Pelo Corto,49,2.9,Baño,29,13,350,0,0
+1768,PET-0045,Perro,Pelo Corto,119,37.6,Baño,27,14,450,0,0
+1769,PET-0495,Perro,Pelo Largo,49,16.9,Baño,35,10,550,0,0
+1770,PET-0175,Perro,Pelo Largo,113,2.9,Vitaminas,135,3,400,1,1
+1771,PET-0346,Perro,Pelo Corto,111,8.5,Vitaminas,123,3,280,1,1
+1772,PET-0056,Gato,Pelo Largo,7,3.1,Vitaminas,57,6,280,0,0
+1773,PET-0341,Gato,Pelo Corto,79,6.9,Baño,31,12,450,0,0
+1774,PET-0108,Gato,Pelo Largo,24,2.1,Baño,28,13,450,1,0
+1775,PET-0214,Gato,Pelo Corto,127,2.8,Baño,14,16,450,1,0
+1776,PET-0499,Perro,Mestizo,85,29.6,Baño,42,9,450,1,0
+1777,PET-0397,Perro,Mestizo,14,26.9,Baño,36,10,550,1,0
+1778,PET-0497,Perro,Pelo Corto,48,14,Inyeccion/Vacuna,501,1,500,0,1
+1779,PET-0173,Perro,Pelo Corto,45,21.9,Inyeccion/Vacuna,359,1,850,0,0
+1780,PET-0105,Gato,Pelo Corto,106,7.4,Vitaminas,81,5,280,0,0
+1781,PET-0479,Perro,Pelo Corto,155,18.6,Baño,24,15,450,0,0
+1782,PET-0399,Gato,Pelo Corto,15,3.9,Baño,31,12,450,1,0
+1783,PET-0434,Perro,Pelo Largo,122,17.5,Inyeccion/Vacuna,415,1,850,0,1
+1784,PET-0194,Perro,Mestizo,37,32.3,Baño,48,8,350,1,1
+1785,PET-0466,Perro,Mestizo,9,23.5,Inyeccion/Vacuna,555,1,500,0,1
+1786,PET-0341,Gato,Mestizo,151,5.5,Baño,19,16,350,1,0
+1787,PET-0059,Perro,Pelo Corto,17,23.1,Baño,39,9,450,0,1
+1788,PET-0538,Perro,Pelo Corto,92,20.5,Inyeccion/Vacuna,338,1,850,0,0
+1789,PET-0478,Perro,Pelo Largo,121,16.7,Baño,43,8,550,0,1
+1790,PET-0103,Perro,Mestizo,61,6.7,Vitaminas,146,2,400,1,1
+1791,PET-0533,Perro,Pelo Largo,11,17.3,Vitaminas,130,3,600,0,1
+1792,PET-0322,Gato,Pelo Largo,154,2,Baño,19,16,350,1,0
+1793,PET-0549,Perro,Pelo Corto,32,6,Baño,48,8,550,0,1
+1794,PET-0014,Perro,Mestizo,22,17.3,Vitaminas,41,9,280,0,0
+1795,PET-0456,Perro,Pelo Largo,82,13.3,Vitaminas,33,11,280,1,0
+1796,PET-0221,Perro,Pelo Corto,34,35.4,Baño,34,11,550,0,0
+1797,PET-0391,Perro,Pelo Corto,32,15.8,Inyeccion/Vacuna,416,1,300,0,1
+1798,PET-0173,Perro,Pelo Largo,150,29.4,Baño,43,8,450,0,1
+1799,PET-0081,Perro,Pelo Largo,37,21.3,Baño,66,6,550,1,1
+1800,PET-0336,Perro,Pelo Corto,133,27.5,Baño,39,9,450,0,1
+1801,PET-0225,Gato,Pelo Corto,69,3.1,Baño,36,10,550,0,1
+1802,PET-0035,Gato,Pelo Corto,91,6.6,Baño,55,7,350,0,1
+1803,PET-0188,Perro,Mestizo,133,21.3,Inyeccion/Vacuna,357,1,850,0,0
+1804,PET-0224,Perro,Mestizo,10,32,Baño,43,8,350,0,1
+1805,PET-0494,Perro,Pelo Largo,31,15.5,Baño,44,8,550,1,0
+1806,PET-0311,Gato,Pelo Corto,116,3.8,Baño,23,16,450,1,0
+1807,PET-0521,Perro,Pelo Corto,46,26.4,Vitaminas,116,3,280,0,1
+1808,PET-0540,Perro,Pelo Largo,5,2.8,Inyeccion/Vacuna,511,1,850,1,1
+1809,PET-0369,Perro,Pelo Largo,70,19.4,Baño,55,7,550,1,1
+1810,PET-0475,Perro,Pelo Largo,24,9.3,Baño,25,15,350,1,0
+1811,PET-0031,Perro,Pelo Corto,17,24.8,Baño,73,5,350,0,1
+1812,PET-0232,Gato,Mestizo,23,3.5,Baño,48,8,550,0,1
+1813,PET-0497,Perro,Pelo Largo,73,19,Baño,44,8,350,1,0
+1814,PET-0175,Perro,Pelo Corto,49,20.3,Baño,36,10,350,0,1
+1815,PET-0298,Perro,Pelo Largo,108,20.5,Baño,48,8,550,0,1
+1816,PET-0365,Gato,Pelo Corto,134,3.7,Vitaminas,108,3,400,1,1
+1817,PET-0086,Perro,Pelo Corto,8,35.5,Baño,38,10,550,0,1
+1818,PET-0089,Gato,Pelo Largo,52,6.7,Inyeccion/Vacuna,372,1,500,0,1
+1819,PET-0054,Perro,Mestizo,66,30.4,Inyeccion/Vacuna,438,1,300,0,1
+1820,PET-0361,Perro,Pelo Corto,10,13,Vitaminas,130,3,600,1,1
+1821,PET-0476,Perro,Pelo Corto,83,21.8,Baño,35,10,350,0,0
+1822,PET-0229,Perro,Pelo Corto,46,20.3,Baño,15,16,350,1,0
+1823,PET-0534,Perro,Mestizo,123,18.3,Baño,38,10,350,0,1
+1824,PET-0373,Gato,Pelo Largo,153,3.1,Vitaminas,83,4,400,0,0
+1825,PET-0469,Perro,Pelo Largo,11,20.3,Baño,30,12,450,0,0
+1826,PET-0420,Perro,Pelo Largo,74,34.3,Inyeccion/Vacuna,372,1,300,0,1
+1827,PET-0532,Perro,Pelo Corto,49,17.2,Inyeccion/Vacuna,316,1,500,0,0
+1828,PET-0400,Gato,Pelo Corto,88,6.5,Baño,13,16,350,0,0
+1829,PET-0184,Gato,Pelo Corto,112,2.9,Vitaminas,113,3,400,1,1
+1830,PET-0090,Perro,Pelo Largo,17,8.7,Baño,38,10,350,0,1
+1831,PET-0383,Gato,Mestizo,54,5.2,Baño,37,10,550,0,1
+1832,PET-0369,Perro,Mestizo,41,3.4,Baño,45,8,550,0,1
+1833,PET-0074,Perro,Mestizo,101,16.7,Baño,28,13,550,1,0
+1834,PET-0269,Gato,Pelo Corto,21,4.2,Inyeccion/Vacuna,399,1,850,0,1
+1835,PET-0015,Gato,Mestizo,70,6.5,Baño,58,6,450,0,1
+1836,PET-0329,Perro,Pelo Largo,46,17.5,Baño,34,11,550,1,0
+1837,PET-0392,Perro,Mestizo,7,13.4,Vitaminas,161,2,600,0,1
+1838,PET-0434,Perro,Pelo Largo,40,34.6,Vitaminas,106,3,400,0,1
+1839,PET-0344,Gato,Pelo Largo,103,3.4,Baño,25,15,550,0,0
+1840,PET-0195,Perro,Pelo Corto,131,10.9,Inyeccion/Vacuna,430,1,300,1,1
+1841,PET-0036,Perro,Pelo Corto,108,5.4,Vitaminas,101,4,280,0,1
+1842,PET-0205,Perro,Pelo Largo,40,24.8,Baño,53,7,450,0,1
+1843,PET-0057,Perro,Pelo Corto,119,14.4,Baño,44,8,450,1,0
+1844,PET-0110,Perro,Pelo Corto,150,26.4,Baño,33,11,350,0,0
+1845,PET-0496,Gato,Mestizo,83,5.1,Inyeccion/Vacuna,471,1,850,1,1
+1846,PET-0225,Perro,Pelo Corto,55,7.2,Vitaminas,90,4,280,0,0
+1847,PET-0386,Perro,Mestizo,111,26.9,Inyeccion/Vacuna,250,1,850,0,0
+1848,PET-0064,Perro,Pelo Corto,13,10,Baño,51,7,550,0,1
+1849,PET-0352,Gato,Pelo Corto,111,4.3,Baño,43,8,450,0,1
+1850,PET-0463,Perro,Pelo Largo,39,4.6,Baño,57,6,350,1,1
+1851,PET-0320,Perro,Pelo Corto,144,10.1,Baño,24,15,450,0,0
+1852,PET-0357,Gato,Mestizo,8,3.2,Vitaminas,97,4,600,0,1
+1853,PET-0093,Gato,Mestizo,79,3.7,Inyeccion/Vacuna,358,1,500,1,0
+1854,PET-0300,Gato,Mestizo,66,4.5,Baño,52,7,450,0,1
+1855,PET-0494,Gato,Pelo Corto,103,2,Baño,47,8,550,1,0
+1856,PET-0389,Perro,Pelo Largo,102,24.2,Baño,41,9,550,1,0
+1857,PET-0434,Gato,Pelo Corto,45,5.7,Baño,41,9,350,1,0
+1858,PET-0102,Perro,Pelo Corto,32,13.7,Baño,20,16,550,1,0
+1859,PET-0378,Gato,Pelo Corto,78,6.7,Baño,49,7,450,0,1
+1860,PET-0338,Gato,Pelo Largo,49,5.8,Baño,49,7,450,1,1
+1861,PET-0492,Gato,Pelo Corto,83,1.8,Baño,72,5,450,1,1
+1862,PET-0060,Perro,Pelo Corto,128,22.3,Baño,45,8,350,1,0
+1863,PET-0509,Perro,Pelo Corto,85,23,Baño,47,8,350,0,1
+1864,PET-0392,Perro,Pelo Largo,11,8.4,Vitaminas,119,3,400,1,1
+1865,PET-0119,Gato,Pelo Largo,30,7.5,Baño,27,14,450,1,0
+1866,PET-0471,Gato,Pelo Corto,49,4.8,Inyeccion/Vacuna,454,1,300,1,1
+1867,PET-0328,Perro,Pelo Corto,117,16.7,Baño,37,10,350,0,1
+1868,PET-0021,Perro,Pelo Corto,14,29.5,Baño,35,10,350,0,0
+1869,PET-0097,Perro,Pelo Corto,48,19.6,Baño,35,10,350,1,0
+1870,PET-0513,Gato,Pelo Largo,104,6.7,Baño,37,10,450,0,1
+1871,PET-0350,Gato,Pelo Corto,92,2.8,Inyeccion/Vacuna,350,1,850,0,0
+1872,PET-0132,Perro,Pelo Largo,54,17.3,Baño,41,9,550,1,0
+1873,PET-0546,Perro,Pelo Largo,93,30.4,Inyeccion/Vacuna,374,1,850,0,1
+1874,PET-0032,Gato,Mestizo,78,5.9,Inyeccion/Vacuna,369,1,500,0,1
+1875,PET-0259,Gato,Pelo Corto,45,3.9,Vitaminas,119,3,400,0,1
+1876,PET-0476,Perro,Pelo Corto,3,4.4,Vitaminas,107,3,600,0,1
+1877,PET-0033,Perro,Pelo Largo,102,16.7,Vitaminas,88,4,600,0,0
+1878,PET-0388,Perro,Mestizo,58,12.1,Baño,26,14,550,0,0
+1879,PET-0456,Perro,Pelo Corto,58,38,Vitaminas,107,3,280,0,1
+1880,PET-0144,Perro,Pelo Largo,35,13.4,Baño,26,14,450,0,0
+1881,PET-0224,Perro,Pelo Corto,59,33.9,Baño,25,15,550,1,0
+1882,PET-0217,Gato,Pelo Largo,36,2.7,Baño,25,15,550,0,0
+1883,PET-0156,Perro,Mestizo,76,14.6,Vitaminas,112,3,280,0,1
+1884,PET-0520,Gato,Mestizo,34,2.5,Inyeccion/Vacuna,451,1,850,0,1
+1885,PET-0036,Perro,Mestizo,116,32.3,Baño,43,8,350,1,0
+1886,PET-0009,Perro,Mestizo,76,33.9,Inyeccion/Vacuna,433,1,500,1,1
+1887,PET-0040,Perro,Mestizo,74,20.3,Baño,36,10,450,0,1
+1888,PET-0469,Perro,Pelo Corto,79,14.6,Baño,40,9,450,0,1
+1889,PET-0179,Gato,Mestizo,10,5.2,Baño,62,6,450,0,1
+1890,PET-0501,Gato,Pelo Corto,49,4.6,Baño,50,7,450,1,1
+1891,PET-0373,Perro,Mestizo,68,23.7,Baño,52,7,350,0,1
+1892,PET-0068,Perro,Pelo Corto,120,32.8,Vitaminas,97,4,600,0,1
+1893,PET-0424,Gato,Pelo Corto,134,6,Inyeccion/Vacuna,379,1,850,1,1
+1894,PET-0515,Perro,Pelo Corto,120,28.8,Baño,44,8,450,1,0
+1895,PET-0364,Perro,Mestizo,87,24.8,Baño,28,13,450,0,0
+1896,PET-0451,Gato,Pelo Corto,107,4.5,Inyeccion/Vacuna,238,2,500,1,0
+1897,PET-0516,Perro,Pelo Largo,77,7.5,Vitaminas,116,3,280,0,1
+1898,PET-0329,Perro,Mestizo,41,27.7,Baño,52,7,450,1,1
+1899,PET-0370,Perro,Pelo Corto,20,32.8,Baño,38,10,450,0,1
+1900,PET-0387,Gato,Pelo Largo,48,4.1,Inyeccion/Vacuna,344,1,300,0,0
+1901,PET-0547,Perro,Pelo Corto,66,3.1,Vitaminas,95,4,600,1,0
+1902,PET-0114,Perro,Pelo Corto,147,10.2,Baño,10,16,350,0,0
+1903,PET-0038,Gato,Pelo Corto,31,6.7,Baño,33,11,450,0,0
+1904,PET-0545,Perro,Pelo Largo,127,22.7,Inyeccion/Vacuna,313,1,300,0,0
+1905,PET-0377,Gato,Pelo Corto,67,6.7,Baño,27,14,450,0,0
+1906,PET-0399,Perro,Pelo Corto,6,6.4,Inyeccion/Vacuna,310,1,850,0,0
+1907,PET-0203,Gato,Pelo Corto,94,3.4,Baño,18,16,350,1,0
+1908,PET-0202,Perro,Pelo Largo,98,22.2,Inyeccion/Vacuna,319,1,850,0,0
+1909,PET-0100,Perro,Pelo Corto,95,27,Baño,47,8,350,0,1
+1910,PET-0398,Perro,Pelo Largo,107,37,Baño,30,12,550,0,0
+1911,PET-0450,Perro,Pelo Largo,134,5.5,Inyeccion/Vacuna,313,1,850,0,0
+1912,PET-0118,Gato,Mestizo,86,4,Baño,49,7,350,0,1
+1913,PET-0421,Gato,Pelo Largo,59,3.5,Vitaminas,108,3,600,0,1
+1914,PET-0243,Perro,Mestizo,80,16.5,Baño,10,16,450,0,0
+1915,PET-0541,Perro,Mestizo,9,32.7,Baño,52,7,450,0,1
+1916,PET-0227,Gato,Pelo Corto,13,3.9,Baño,39,9,450,1,0
+1917,PET-0501,Gato,Mestizo,150,6.4,Vitaminas,128,3,600,0,1
+1918,PET-0213,Perro,Pelo Largo,95,23.6,Baño,34,11,450,0,0
+1919,PET-0113,Perro,Pelo Corto,92,27.6,Baño,62,6,450,0,1
+1920,PET-0373,Perro,Mestizo,34,32.1,Baño,32,11,550,1,0
+1921,PET-0299,Perro,Mestizo,155,6.8,Vitaminas,25,15,400,0,0
+1922,PET-0019,Perro,Pelo Corto,101,31.3,Vitaminas,78,5,600,1,0
+1923,PET-0011,Perro,Mestizo,16,19.6,Baño,45,8,550,0,1
+1924,PET-0008,Perro,Pelo Largo,115,18.5,Baño,40,9,350,0,1
+1925,PET-0153,Gato,Pelo Corto,130,5.7,Inyeccion/Vacuna,372,1,850,1,0
+1926,PET-0135,Perro,Pelo Largo,12,20.6,Baño,23,16,450,1,0
+1927,PET-0373,Perro,Pelo Corto,56,20.3,Inyeccion/Vacuna,381,1,850,0,1
+1928,PET-0461,Perro,Pelo Corto,3,22,Inyeccion/Vacuna,379,1,300,0,1
+1929,PET-0235,Perro,Pelo Corto,66,36.3,Inyeccion/Vacuna,378,1,300,0,1
+1930,PET-0255,Perro,Pelo Largo,17,8.9,Baño,46,8,450,1,0
+1931,PET-0328,Perro,Mestizo,151,28.2,Inyeccion/Vacuna,390,1,850,1,1
+1932,PET-0362,Perro,Pelo Largo,107,31.3,Inyeccion/Vacuna,364,1,850,0,0
+1933,PET-0374,Perro,Pelo Corto,147,26.6,Vitaminas,74,5,600,0,0
+1934,PET-0209,Perro,Pelo Largo,31,24,Baño,58,6,350,0,1
+1935,PET-0267,Perro,Pelo Largo,11,22.6,Baño,67,5,350,0,1
+1936,PET-0506,Gato,Pelo Largo,63,2.9,Baño,64,6,350,0,1
+1937,PET-0421,Perro,Pelo Corto,86,31.7,Vitaminas,125,3,280,1,1
+1938,PET-0308,Gato,Pelo Corto,135,2.3,Vitaminas,54,7,400,0,0
+1939,PET-0137,Perro,Pelo Largo,68,32.6,Baño,11,16,550,0,0
+1940,PET-0419,Perro,Pelo Corto,42,17.2,Baño,29,13,550,0,0
+1941,PET-0195,Perro,Mestizo,19,11.5,Baño,37,10,350,0,1
+1942,PET-0095,Perro,Mestizo,59,33.4,Vitaminas,102,4,400,0,1
+1943,PET-0490,Gato,Pelo Corto,61,5,Inyeccion/Vacuna,391,1,850,0,1
+1944,PET-0258,Perro,Pelo Corto,89,31.2,Baño,17,16,550,0,0
+1945,PET-0025,Gato,Mestizo,28,4.2,Baño,62,6,350,1,1
+1946,PET-0232,Perro,Pelo Largo,69,2.6,Baño,60,6,350,1,1
+1947,PET-0332,Perro,Pelo Corto,23,20.1,Vitaminas,65,6,400,0,0
+1948,PET-0221,Perro,Pelo Corto,153,6.1,Vitaminas,49,7,400,0,0
+1949,PET-0297,Perro,Pelo Largo,41,29.3,Inyeccion/Vacuna,374,1,300,0,1
+1950,PET-0203,Perro,Pelo Largo,110,12.3,Baño,56,7,350,0,1
+1951,PET-0343,Perro,Pelo Largo,75,18.2,Inyeccion/Vacuna,378,1,850,0,1
+1952,PET-0205,Perro,Mestizo,67,5.6,Baño,41,9,450,0,1
+1953,PET-0077,Perro,Mestizo,7,12.7,Vitaminas,91,4,400,0,0
+1954,PET-0042,Gato,Pelo Largo,113,4.9,Baño,40,9,350,0,1
+1955,PET-0455,Gato,Pelo Corto,19,6.3,Inyeccion/Vacuna,436,1,850,1,1
+1956,PET-0182,Gato,Pelo Largo,82,3.6,Vitaminas,117,3,600,1,1
+1957,PET-0195,Perro,Mestizo,103,35.1,Vitaminas,122,3,280,1,1
+1958,PET-0388,Perro,Pelo Corto,111,26.6,Inyeccion/Vacuna,280,1,500,0,0
+1959,PET-0141,Perro,Pelo Largo,31,31.3,Baño,70,5,350,1,1
+1960,PET-0027,Gato,Mestizo,123,2.7,Baño,13,16,350,1,0
+1961,PET-0315,Perro,Pelo Corto,150,20.3,Inyeccion/Vacuna,389,1,300,1,1
+1962,PET-0321,Perro,Pelo Corto,63,34.3,Baño,35,10,450,0,0
+1963,PET-0448,Gato,Pelo Corto,139,6.2,Baño,36,10,550,1,0
+1964,PET-0293,Perro,Pelo Corto,121,25.2,Baño,51,7,450,0,1
+1965,PET-0236,Perro,Pelo Largo,108,26.1,Vitaminas,83,4,600,0,0
+1966,PET-0457,Perro,Mestizo,142,17.2,Baño,31,12,550,0,0
+1967,PET-0067,Perro,Pelo Largo,77,4.1,Baño,20,16,350,1,0
+1968,PET-0176,Perro,Pelo Largo,10,30.3,Baño,54,7,450,1,1
+1969,PET-0510,Perro,Pelo Corto,40,26.6,Baño,41,9,350,0,1
+1970,PET-0091,Perro,Pelo Corto,25,19.3,Inyeccion/Vacuna,418,1,500,0,1
+1971,PET-0166,Perro,Mestizo,126,34.4,Inyeccion/Vacuna,428,1,850,0,1
+1972,PET-0438,Gato,Pelo Corto,119,7,Vitaminas,164,2,280,0,1
+1973,PET-0051,Perro,Pelo Largo,35,12.9,Baño,65,6,450,0,1
+1974,PET-0266,Perro,Mestizo,62,33.5,Inyeccion/Vacuna,399,1,850,0,1
+1975,PET-0521,Perro,Pelo Largo,134,30.8,Vitaminas,109,3,400,1,1
+1976,PET-0087,Gato,Mestizo,80,5,Baño,30,12,350,0,0
+1977,PET-0052,Perro,Pelo Corto,51,7.1,Inyeccion/Vacuna,424,1,500,0,1
+1978,PET-0179,Perro,Pelo Corto,133,20.3,Inyeccion/Vacuna,422,1,500,1,1
+1979,PET-0278,Gato,Pelo Largo,52,7.2,Vitaminas,83,4,600,1,0
+1980,PET-0239,Gato,Pelo Largo,53,2.9,Vitaminas,126,3,600,1,1
+1981,PET-0339,Perro,Mestizo,123,32.2,Baño,53,7,550,0,1
+1982,PET-0072,Gato,Pelo Corto,9,4.5,Baño,21,16,550,1,0
+1983,PET-0374,Perro,Pelo Largo,114,31.1,Vitaminas,110,3,280,0,1
+1984,PET-0517,Perro,Pelo Largo,46,15.9,Baño,37,10,550,1,0
+1985,PET-0238,Perro,Mestizo,89,30.5,Baño,37,10,550,1,0
+1986,PET-0466,Perro,Mestizo,29,15,Inyeccion/Vacuna,322,1,850,1,0
+1987,PET-0121,Gato,Pelo Largo,120,5.7,Inyeccion/Vacuna,270,1,500,0,0
+1988,PET-0413,Perro,Pelo Corto,108,3.7,Baño,26,14,550,0,0
+1989,PET-0043,Perro,Pelo Largo,28,16.2,Inyeccion/Vacuna,326,1,300,1,0
+1990,PET-0504,Gato,Mestizo,82,5,Inyeccion/Vacuna,401,1,300,1,1
+1991,PET-0197,Gato,Pelo Corto,102,6.9,Vitaminas,116,3,400,0,1
+1992,PET-0072,Perro,Pelo Largo,63,9.8,Baño,42,9,550,1,0
+1993,PET-0091,Perro,Mestizo,63,36.9,Baño,17,16,550,0,0
+1994,PET-0549,Perro,Pelo Largo,27,3.4,Baño,21,16,450,0,0
+1995,PET-0491,Gato,Pelo Corto,122,6.1,Baño,28,13,450,1,0
+1996,PET-0383,Perro,Pelo Corto,25,13.9,Baño,38,10,450,0,1
+1997,PET-0466,Gato,Pelo Largo,40,4.2,Baño,32,11,450,0,0
+1998,PET-0154,Perro,Pelo Corto,125,35.1,Baño,42,9,450,1,0
+1999,PET-0170,Perro,Pelo Corto,22,7.5,Inyeccion/Vacuna,438,1,300,0,1
+2000,PET-0272,Perro,Pelo Largo,95,22.1,Baño,23,16,350,0,0
