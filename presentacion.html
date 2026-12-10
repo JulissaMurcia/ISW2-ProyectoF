@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PatitasSanas — Presentación del Producto y Manual de Uso</title>
+  <style>
+    :root {
+      --primary: #1f8a70;
+      --primary-dark: #146350;
+      --secondary: #12322d;
+      --bg: #f4f8f7;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #526461;
+      --border: #d9e6e3;
+      --accent: #e6f4f1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      color: #fff;
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 0.6rem; }
+    header p { max-width: 760px; margin: 0 auto 1.4rem; opacity: 0.95; font-size: 1.05rem; }
+    .cta-group { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.3rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-light { background: #fff; color: var(--secondary); }
+    .btn-outline { border: 2px solid #fff; color: #fff; }
+    nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.9rem;
+    }
+    nav a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    nav a:hover { color: var(--primary); }
+    main { max-width: 960px; margin: 2rem auto; padding: 0 1.2rem; display: grid; gap: 1.8rem; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.8rem;
+      box-shadow: 0 4px 16px rgba(18, 50, 45, 0.04);
+    }
+    h2 {
+      color: var(--secondary);
+      font-size: 1.45rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 0.45rem;
+    }
+    h3 { color: var(--primary-dark); font-size: 1.1rem; margin: 1rem 0 0.4rem; }
+    p { margin-bottom: 0.85rem; }
+    ul, ol { margin-left: 1.4rem; margin-bottom: 0.9rem; }
+    li { margin-bottom: 0.4rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .box {
+      background: var(--accent);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      border-left: 4px solid var(--primary);
+    }
+    .visual-wrap {
+      margin: 1.2rem 0;
+      background: #fafdfc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+    }
+    .visual-wrap svg { max-width: 100%; height: auto; }
+    .caption { font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--primary-dark);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin: 0.2rem;
+    }
+    .token-box {
+      background: #12322d;
+      color: #a7f3d0;
+      font-family: monospace;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      word-break: break-all;
+      margin-top: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>PatitasSanas — Gestión Integral y Seguimiento Preventivo de Mascotas</h1>
+  <p>Plataforma web progresiva diseñada para centralizar el historial clínico básico, control de baños, administración de vitaminas, vacunas y citas veterinarias de perros y gatos en un entorno ágil, seguro y accesible.</p>
+  <div class="cta-group">
+    <a class="btn btn-light" href="https://isw2-proyectof-4hfxyvpht-paola30jpmc-9104s-projects.vercel.app" target="_blank" rel="noopener noreferrer">Abrir Producto en Vivo</a>
+    <a class="btn btn-outline" href="https://github.com/JulissaMurcia/ISW2-ProyectoF" target="_blank" rel="noopener noreferrer">Ver Repositorio en GitHub</a>
+  </div>
+</header>
+
+<nav aria-label="Navegación de secciones">
+  <a href="#problema">1. Problema</a>
+  <a href="#solucion">2. Solución</a>
+  <a href="#funcionalidades">3. Funcionalidades</a>
+  <a href="#arquitectura">4. Arquitectura</a>
+  <a href="#tecnologias">5. Tecnologías</a>
+  <a href="#manual">6. Manual de Uso</a>
+  <a href="#cliente">7. Cliente</a>
+  <a href="#autor">8. Autor</a>
+</nav>
+
+<main>
+
+  <section id="problema">
+    <h2>1. Problema</h2>
+    <p>En la atención diaria de mascotas y servicios veterinarios de barrio o farmacias especializadas, la mayoría de los sistemas actuales se limitan únicamente a agendar una fecha de cita, dejando fuera el control preventivo histórico del animal. Los tutores suelen olvidar cuándo fue el último baño medicado, qué dosis de vitaminas se administró o en qué fecha vence el refuerzo de una vacuna esencial.</p>
+    <p>Esta fragmentación de información entre libretas físicas, mensajes dispersos de WhatsApp y recordatorios informales provoca retrasos en los esquemas de inmunización, duplicidad de tratamientos y falta de trazabilidad cuando la mascota es atendida por distintos profesionales. Sin un registro estructurado de edad, peso y especie, la toma de decisiones preventivas pierde precisión y aumenta el riesgo de complicaciones evitables en la salud animal.</p>
+  </section>
+
+  <section id="solucion">
+    <h2>2. Solución</h2>
+    <p><strong>PatitasSanas</strong> resuelve esta brecha mediante una aplicación web ligera, responsiva y preparada para operar incluso con conectividad intermitente gracias a su arquitectura Progressive Web App (PWA). La plataforma combina un portal público informativo y de autogestión para dueños de mascotas con un módulo administrativo autenticado para el registro controlado de expedientes.</p>
+    <p>Al unificar el perfil biométrico de cada mascota (nombre, especie, raza, edad, peso y fecha de nacimiento) con sus eventos preventivos y citas programadas, el sistema ofrece visibilidad inmediata del estado de salud y bienestar, eliminando la dependencia de registros en papel y asegurando consistencia en cada consulta.</p>
+
+    <div class="visual-wrap">
+      <svg viewBox="0 0 720 180" role="img" aria-label="Flujo de valor de PatitasSanas">
+        <rect x="15" y="30" width="195" height="110" rx="12" fill="#e6f4f1" stroke="#1f8a70" stroke-width="2"/>
+        <text x="112" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#12322d">1. Registro de Mascota</text>
+        <text x="112" y="96" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Especie, edad, peso y perfil</text>
+
+        <line x1="215" y1="85" x2="255" y2="85" stroke="#1f8a70" stroke-width="3"/>
+        <polygon points="255,79 268,85 255,91" fill="#1f8a70"/>
+
+        <rect x="270" y="30" width="195" height="110" rx="12" fill="#e6f4f1" stroke="#1f8a70" stroke-width="2"/>
+        <text x="367" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#12322d">2. Control Preventivo</text>
+        <text x="367" y="96" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Baños, vitaminas y vacunas</text>
+
+        <line x1="470" y1="85" x2="510" y2="85" stroke="#1f8a70" stroke-width="3"/>
+        <polygon points="510,79 523,85 510,91" fill="#1f8a70"/>
+
+        <rect x="525" y="30" width="180" height="110" rx="12" fill="#12322d"/>
+        <text x="615" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">3. Trazabilidad</text>
+        <text x="615" y="96" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#a7f3d0">Historial y citas al día</text>
+      </svg>
+      <div class="caption">Figura 1. Flujo operativo integrado desde el alta del paciente hasta el seguimiento preventivo.</div>
+    </div>
+  </section>
+
+  <section id="funcionalidades">
+    <h2>3. Funcionalidades Principales</h2>
+    <div class="grid-2">
+      <div class="box">
+        <h3>Gestión de Expedientes de Mascotas</h3>
+        <p>Alta, validación y listado de perros, gatos, aves y otras especies, controlando rangos válidos de edad (0 a 30 años) y peso positivo para prevenir errores de captura.</p>
+      </div>
+      <div class="box">
+        <h3>Agenda y Estado de Citas</h3>
+        <p>Programación de citas clínicas vinculadas a cada mascota registrada y veterinario disponible, con soporte para confirmación y cancelación controlada.</p>
+      </div>
+      <div class="box">
+        <h3>Directorio Veterinario y Consejos</h3>
+        <p>Buscador dinámico de clínicas y especialistas por nombre o especialidad, acompañado de guías prácticas filtrables por especie para el cuidado preventivo en casa.</p>
+      </div>
+      <div class="box">
+        <h3>Panel Privado Autenticado</h3>
+        <p>Acceso restringido mediante credenciales institucionales en <code>login.html</code> y <code>admin.html</code> para administrar registros persistentes en la nube.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="arquitectura">
+    <h2>4. Arquitectura del Sistema</h2>
+    <p>El sistema implementa una arquitectura cliente-servidor desacoplada orientada a la nube y respaldada por un pipeline automatizado de integración continua y análisis estático de calidad:</p>
+    <ul>
+      <li><strong>Capa de Presentación (Frontend PWA):</strong> Construida con HTML5 semántico, CSS3 responsivo y JavaScript modular, apoyada por un Service Worker (<code>sw.js</code>) y manifiesto web (<code>manifest.json</code>) para caché offline.</li>
+      <li><strong>Capa de Servicios y Persistencia (BaaS / API):</strong> Integración con Supabase para autenticación de administradores y almacenamiento relacional, complementada con funciones serverless en <code>/api</code> desplegadas en Vercel.</li>
+      <li><strong>Capa de Calidad y CI/CD:</strong> Pruebas unitarias automatizadas con Jest (100 % de cobertura de líneas en <code>src/</code>), ejecución en GitHub Actions y validación continua de seguridad, fiabilidad y mantenibilidad en SonarCloud.</li>
+    </ul>
+
+    <div class="visual-wrap">
+      <svg viewBox="0 0 720 220" role="img" aria-label="Diagrama de arquitectura de PatitasSanas">
+        <rect x="20" y="20" width="200" height="175" rx="10" fill="#ffffff" stroke="#12322d" stroke-width="2"/>
+        <rect x="20" y="20" width="200" height="34" rx="8" fill="#12322d"/>
+        <text x="120" y="42" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#fff">Cliente Web / PWA</text>
+        <text x="120" y="78" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">index.html (Portal Público)</text>
+        <text x="120" y="105" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">login.html / admin.html</text>
+        <text x="120" y="132" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">sw.js (Service Worker)</text>
+        <text x="120" y="159" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1f8a70" font-weight="bold">Responsive + Offline Ready</text>
+
+        <line x1="220" y1="105" x2="265" y2="105" stroke="#1f8a70" stroke-width="2.5"/>
+        <polygon points="265,100 276,105 265,110" fill="#1f8a70"/>
+
+        <rect x="278" y="20" width="200" height="175" rx="10" fill="#ffffff" stroke="#1f8a70" stroke-width="2"/>
+        <rect x="278" y="20" width="200" height="34" rx="8" fill="#1f8a70"/>
+        <text x="378" y="42" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#fff">Cloud &amp; Backend</text>
+        <text x="378" y="78" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">Vercel Edge Hosting</text>
+        <text x="378" y="105" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">Supabase Auth &amp; Postgres</text>
+        <text x="378" y="132" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">Serverless Endpoints (/api)</text>
+        <text x="378" y="159" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1f8a70" font-weight="bold">HTTPS + SRI Integrity</text>
+
+        <line x1="478" y1="105" x2="520" y2="105" stroke="#12322d" stroke-width="2.5"/>
+        <polygon points="520,100 531,105 520,110" fill="#12322d"/>
+
+        <rect x="533" y="20" width="168" height="175" rx="10" fill="#e6f4f1" stroke="#12322d" stroke-width="2"/>
+        <rect x="533" y="20" width="168" height="34" rx="8" fill="#146350"/>
+        <text x="617" y="42" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#fff">Calidad CI/CD</text>
+        <text x="617" y="78" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">GitHub Actions</text>
+        <text x="617" y="105" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">Jest (100% Coverage)</text>
+        <text x="617" y="132" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">SonarCloud Quality Gate</text>
+        <text x="617" y="159" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#146350" font-weight="bold">0 Bugs · 0 Smells</text>
+      </svg>
+      <div class="caption">Figura 2. Arquitectura desacoplada de despliegue continuo y aseguramiento de calidad.</div>
+    </div>
+  </section>
+
+  <section id="tecnologias">
+    <h2>5. Stack Tecnológico</h2>
+    <p>Cada herramienta del proyecto fue seleccionada para garantizar velocidad de entrega, facilidad de mantenimiento y verificabilidad automatizada:</p>
+    <div>
+      <span class="badge">HTML5 Semántico &amp; WCAG</span>
+      <span class="badge">CSS3 Grid &amp; Flexbox</span>
+      <span class="badge">JavaScript ES6+</span>
+      <span class="badge">Service Workers (PWA)</span>
+      <span class="badge">Supabase JS v2</span>
+      <span class="badge">Vercel Deployment</span>
+      <span class="badge">Node.js 20 &amp; Jest 29</span>
+      <span class="badge">GitHub Actions CI</span>
+      <span class="badge">SonarCloud Static Analysis</span>
+    </div>
+  </section>
+
+  <section id="manual">
+    <h2>6. Manual de Uso Paso a Paso</h2>
+    <ol>
+      <li><strong>Acceso al Portal Público:</strong> Ingrese a la URL principal de PatitasSanas en Vercel desde cualquier navegador móvil o de escritorio. En la pantalla inicial podrá visualizar el resumen de mascotas registradas y acceder a las secciones de navegación superior.</li>
+      <li><strong>Registro de una Nueva Mascota:</strong> Seleccione la opción para agregar mascota, complete el nombre, seleccione la especie (Perro, Gato, Ave u Otro), ingrese la edad en años (entre 0 y 30) y el peso en kilogramos mayor a 0. Presione guardar para validar los datos e incorporarla al listado activo.</li>
+      <li><strong>Programación de Citas Veterinarias:</strong> Diríjase a la pestaña de citas, elija la mascota previamente registrada, seleccione el especialista veterinario, defina la fecha y hora de atención y confirme la reserva.</li>
+      <li><strong>Consulta de Veterinarios y Consejos:</strong> Utilice el directorio para filtrar clínicas por nombre o especialidad médica, o revise los consejos preventivos filtrando por especie.</li>
+      <li><strong>Administración Privada:</strong> Para gestión avanzada en base de datos, abra <code>/login.html</code>, inicie sesión con su cuenta autorizada de administrador y gestione el inventario de pacientes desde <code>/admin.html</code>.</li>
+    </ol>
+
+    <div class="visual-wrap">
+      <svg viewBox="0 0 720 150" role="img" aria-label="Métricas de calidad del software en PatitasSanas">
+        <rect x="20" y="20" width="210" height="110" rx="10" fill="#12322d"/>
+        <text x="125" y="68" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#34d399">100%</text>
+        <text x="125" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#ffffff">Cobertura de Líneas (Jest)</text>
+
+        <rect x="255" y="20" width="210" height="110" rx="10" fill="#1f8a70"/>
+        <text x="360" y="68" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#ffffff">0 / 0 / 0</text>
+        <text x="360" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#e6f4f1">Bugs · Vulnerab. · Smells</text>
+
+        <rect x="490" y="20" width="210" height="110" rx="10" fill="#146350"/>
+        <text x="595" y="68" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold" fill="#a7f3d0">OK</text>
+        <text x="595" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#ffffff">SonarCloud Quality Gate</text>
+      </svg>
+      <div class="caption">Figura 3. Indicadores verificados de calidad de software y pruebas automatizadas del producto.</div>
+    </div>
+  </section>
+
+  <section id="cliente">
+    <h2>7. Cliente y Público Objetivo</h2>
+    <p>El producto está dirigido a dos segmentos complementarios dentro del ecosistema de salud animal en Honduras:</p>
+    <ul>
+      <li><strong>Clínicas Veterinarias y Centros de Atención Preventiva (como Economascotas):</strong> Equipos de atención al cliente y médicos veterinarios que necesitan digitalizar el seguimiento de baños medicados, vitaminas y vacunas sin incurrir en costos altos de licenciamiento.</li>
+      <li><strong>Tutores y Dueños de Mascotas:</strong> Personas que buscan mantener organizado el historial sanitario de sus perros y gatos desde el teléfono móvil, con acceso rápido a recomendaciones preventivas y directorio de clínicas cercanas.</li>
+    </ul>
+  </section>
+
+  <section id="autor">
+    <h2>8. Autoría y Verificación</h2>
+    <p><strong>Desarrollado por:</strong> Julissa Paola Murcia Cantarero — Estudiante de Ingeniería en Informática, CEUTEC (UNITEC), San Pedro Sula, Honduras.</p>
+    <p><strong>Proyecto Académico:</strong> Ingeniería de Software II — Reto Aplicado Final (<code>ISW2-ProyectoF</code>).</p>
+    <p><strong>Enlaces Oficiales:</strong></p>
+    <ul>
+      <li>Producto desplegado en vivo: <a href="https://isw2-proyectof-4hfxyvpht-paola30jpmc-9104s-projects.vercel.app" target="_blank" rel="noopener noreferrer">https://isw2-proyectof-4hfxyvpht-paola30jpmc-9104s-projects.vercel.app</a></li>
+      <li>Código fuente y pipeline CI/CD: <a href="https://github.com/JulissaMurcia/ISW2-ProyectoF" target="_blank" rel="noopener noreferrer">https://github.com/JulissaMurcia/ISW2-ProyectoF</a></li>
+    </ul>
+    <p><strong>Código de verificación de autoría:</strong></p>
+    <div class="token-box">PEGA_AQUI_TU_CODIGO_DE_VERIFICACION</div>
+  </section>
+
+</main>
+
+<footer>
+  <p>PatitasSanas © 2026 — Documentación autocontenida generada para validación de Ingeniería de Software II.</p>
+</footer>
+
+</body>
+</html>
