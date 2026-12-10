@@ -21,8 +21,8 @@ jobs:
           node-version: '20'
 
      - name: Instalar dependencias
-     run: npm ci --ignore-scripts
-
+    run: npm ci --ignore-scripts || npm install --ignore-scripts --no-audit
+    
       - name: Ejecutar pruebas y generar cobertura
         run: npm run test:coverage
 
