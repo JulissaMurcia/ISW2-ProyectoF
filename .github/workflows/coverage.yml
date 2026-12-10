@@ -20,13 +20,8 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Instalar dependencias y generar lockfile
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci --ignore-scripts
-          else
-            npm install --ignore-scripts --no-audit
-          fi
+     - name: Instalar dependencias
+     run: npm ci --ignore-scripts
 
       - name: Ejecutar pruebas y generar cobertura
         run: npm run test:coverage
